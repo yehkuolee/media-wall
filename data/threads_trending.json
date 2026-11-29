@@ -1,23 +1,47 @@
 {
-  "updated_at": "2026-11-30T03:05:17.405436+08:00",
+  "updated_at": "2026-11-30T04:05:13.434921+08:00",
   "topics": [
     {
-      "title": "蘿莉塔談候選人性向刪文致歉",
-      "description": "藝人蘿莉塔發布涉及候選人性向貼文後刪除致歉，表示自身發言內容遭到誤解",
+      "title": "蘿莉塔刪除性向言論並致歉",
+      "description": "藝人蘿莉塔公開發表涉及他人性向言論後刪文致歉，表示自身發言遭到誤解",
       "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%98%BF%E8%8E%89%E5%A1%94&serp_type=trends&trend_fbid=1476396633839785"
+      "link": "https://www.threads.com/search?q=%E8%98%BF%E8%8E%89%E5%A1%94&serp_type=trends&trend_fbid=1880730326415855"
     },
     {
-      "title": "雲林驗票傳名冊用餘票短少",
-      "description": "劉建國在雲林縣長選舉險勝，張嘉郡聲請驗票清點查封時傳出選舉人名冊與用餘票短少",
+      "title": "雲林縣長驗票查出選票短少",
+      "description": "劉建國以173票險勝雲林縣長，張嘉郡聲請驗票時法院發現斗六部分名冊與選票短少",
       "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9B%B2%E6%9E%97%E9%A9%97%E7%A5%A8&serp_type=trends&trend_fbid=1825043652150427"
+      "link": "https://www.threads.com/search?q=%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7&serp_type=trends&trend_fbid=1459016735743344"
     },
     {
-      "title": "兵工廠2比2戰平曼城",
-      "description": "兵工廠在英超主場迎戰曼城，靠著廷伯關鍵進球以2比2握手言和",
-      "count": "328 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%B5%E5%B7%A5%E5%BB%A0&serp_type=trends&trend_fbid=3367938366710116"
+      "title": "高雄駁二動漫祭12月登場",
+      "description": "2026高雄駁二動漫祭12月5日登場，創作者與Cosplayer公開參展資訊",
+      "count": "68 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%A7%81%E4%BA%8C%E5%8B%95%E6%BC%AB%E7%A5%AD&serp_type=trends&trend_fbid=2592044381317739"
+    },
+    {
+      "title": "李四川當選新北市長",
+      "description": "國民黨籍李四川在2026年地方選舉中擊敗蘇巧慧當選新北市長",
+      "count": "2 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E5%9B%9B%E5%B7%9D&serp_type=trends&trend_fbid=1164593922965372"
+    },
+    {
+      "title": "沈伯洋將延續《加開零食會》",
+      "description": "沈伯洋表示將持續開直播並規劃形式，觀眾也期盼他與吳沛憶及黃捷合體開播",
+      "count": "647 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8A%A0%E9%96%8B%E9%9B%B6%E9%A3%9F%E6%9C%83&serp_type=trends&trend_fbid=1695403022021629"
+    },
+    {
+      "title": "支持者選後持續聲援沈伯洋",
+      "description": "台北市長選舉落幕後，支持者發送洋流周邊並參與車掃活動力挺沈伯洋",
+      "count": "24 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1813499723212938"
+    },
+    {
+      "title": "林襄分享美圖秀秀濾鏡技巧",
+      "description": "林襄推薦在美圖秀秀套用閃光G7×2濾鏡，調至約20%強度可修飾瑕疵增加立體感",
+      "count": "663 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9E%97%E8%A5%84&serp_type=trends&trend_fbid=1696276201905872"
     },
     {
       "title": "《百變智多星》澄清蘿莉塔非主持",
@@ -26,70 +50,46 @@
       "link": "https://www.threads.com/search?q=%E7%99%BE%E8%AE%8A%E6%99%BA%E5%A4%9A%E6%98%9F&serp_type=trends&trend_fbid=1135074976029795"
     },
     {
-      "title": "蔡易餘當選嘉義縣長",
-      "description": "民進黨立委蔡易餘當選嘉義縣長，原立委席次依法須在三個月內完成補選投票",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%94%A1%E6%98%93%E9%A4%98&serp_type=trends&trend_fbid=2338966866854219"
+      "title": "兵工廠2比2戰平曼城",
+      "description": "兵工廠在英超主場迎戰曼城，靠著廷伯關鍵進球以2比2握手言和",
+      "count": "358 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%85%B5%E5%B7%A5%E5%BB%A0&serp_type=trends&trend_fbid=3367938366710116"
     },
     {
-      "title": "沈伯洋支持者選後互相打氣",
-      "description": "台北市長選後沈伯洋支持者發送周邊相互打氣，相約未來持續相挺",
-      "count": "24 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2050303826373249"
-    },
-    {
-      "title": "顏蔚慈第一高票連任新北市議員",
-      "description": "新北市議員顏蔚慈在三重及蘆洲選區以第一高票成功連任，問政與服務表現獲支持者肯定",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%A1%8F%E8%94%9A%E6%85%88&serp_type=trends&trend_fbid=1164355239281661"
-    },
-    {
-      "title": "台北寵物展展出自動洗狗機",
-      "description": "台北寵物展開放體驗自動洗狗機，密閉噴水洗滌過程造成寵物極度恐慌",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%87%AA%E5%8B%95%E6%B4%97%E7%8B%97%E6%A9%9F&serp_type=trends&trend_fbid=1389887913050504"
-    },
-    {
-      "title": "林襄分享美圖秀秀濾鏡技巧",
-      "description": "林襄推薦在美圖秀秀套用閃光G7×2濾鏡，調至約20%強度可修飾瑕疵增加立體感",
-      "count": "662 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9E%97%E8%A5%84&serp_type=trends&trend_fbid=1696276201905872"
-    },
-    {
-      "title": "民眾黨全台議員席次增至34席",
-      "description": "2026年九合一選舉民眾黨縣市議員席次增加20席，總席次由14席成長至34席",
+      "title": "民眾黨議員席次增至34席",
+      "description": "九合一選舉落幕，民眾黨全台議員席次大增，陳世軒奪全台最高票連任",
       "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B0%91%E7%9C%BE%E9%BB%A8&serp_type=trends&trend_fbid=4700896920138803"
+      "link": "https://www.threads.com/search?q=%E6%B0%91%E7%9C%BE%E9%BB%A8&serp_type=trends&trend_fbid=1899302517895886"
     },
     {
-      "title": "蘇巧慧落選後展開車掃謝票",
-      "description": "在新北市長選舉落選後，蘇巧慧展開車隊掃街謝票，沿途獲許多支持者加油打氣",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%98%87%E5%B7%A7%E6%85%A7&serp_type=trends&trend_fbid=1552591080024083"
-    },
-    {
-      "title": "高虹安成功連任新竹市長",
-      "description": "2026年九合一選舉揭曉，高虹安獲高票支持連任新竹市長並創得票紀錄",
-      "count": "9 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%AB%98%E8%99%B9%E5%AE%89&serp_type=trends&trend_fbid=1538485458120934"
+      "title": "海外圓夢基金首梯報名截止",
+      "description": "教育部青年百億海外圓夢基金首梯報名截止，青年趕在期限前完成送件",
+      "count": "68 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B5%B7%E5%A4%96%E5%9C%93%E5%A4%A2%E5%9F%BA%E9%87%91&serp_type=trends&trend_fbid=1821118235776408"
     },
     {
       "title": "童子瑋基隆車隊謝票",
       "description": "基隆市長選後童子瑋展開全市車隊謝票，支持者沿途揮手比讚打氣",
       "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%AB%A5%E5%AD%90%E7%91%8B&serp_type=trends&trend_fbid=893523913824085"
+      "link": "https://www.threads.com/search?q=%E7%AB%A5%E5%AD%90%E7%91%8B&serp_type=trends&trend_fbid=1704791211058646"
     },
     {
-      "title": "吳建豪登大巨蛋開唱",
-      "description": "在台北大巨蛋演唱會中，吳建豪攜手言承旭等人演出《流星雨》與個人唱跳",
-      "count": "479 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%90%B3%E5%BB%BA%E8%B1%AA&serp_type=trends&trend_fbid=2315107725998080"
-    },
-    {
-      "title": "法拉利卡達站進站失誤影響名次",
-      "description": "法拉利在F1卡達站出現策略與換胎失誤，勒克萊爾換胎耗時12.3秒影響名次",
+      "title": "顏蔚慈第一高票連任新北市議員",
+      "description": "新北市議員顏蔚慈在三重及蘆洲選區以第一高票成功連任，問政與服務表現獲支持者肯定",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B3%95%E6%8B%89%E5%88%A9&serp_type=trends&trend_fbid=2285015455771703"
+      "link": "https://www.threads.com/search?q=%E9%A1%8F%E8%94%9A%E6%85%88&serp_type=trends&trend_fbid=1164355239281661"
+    },
+    {
+      "title": "Wing Stars辦畢業典禮",
+      "description": "台鋼啦啦隊Wing Stars舉辦畢業活動，歡送一粒與李樂等七位成員登台演出",
+      "count": "402 則貼文",
+      "link": "https://www.threads.com/search?q=Wing%20Stars&serp_type=trends&trend_fbid=2666798070502161"
+    },
+    {
+      "title": "AAA高雄場取票湧現降價讓票",
+      "description": "2026年AAA將於高雄登場，開放取票後各區座位出現大量降價讓票資訊",
+      "count": "653 則貼文",
+      "link": "https://www.threads.com/search?q=AAA%E9%96%80%E7%A5%A8&serp_type=trends&trend_fbid=2334634153776206"
     }
   ]
 }
