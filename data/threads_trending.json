@@ -1,16 +1,34 @@
 {
-  "updated_at": "2026-11-30T05:05:14.009791+08:00",
+  "updated_at": "2026-11-30T06:05:16.729379+08:00",
   "topics": [
+    {
+      "title": "于北辰連任桃園市議員失利",
+      "description": "桃園市議員于北辰以些微差距連任失利，支持者盼其未來持續發揮國防軍事專業",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%8E%E5%8C%97%E8%BE%B0&serp_type=trends&trend_fbid=1007340389089310"
+    },
     {
       "title": "段宜恩發手寫信宣布結婚",
       "description": "GOT7成員段宜恩宣布將與伴侶攜手共度餘生，並由衷感謝粉絲多年來的支持",
-      "count": "463 則貼文",
+      "count": "919 則貼文",
       "link": "https://www.threads.com/search?q=%E6%AE%B5%E5%AE%9C%E6%81%A9&serp_type=trends&trend_fbid=1452218733183169"
+    },
+    {
+      "title": "鍾小平競選市議員連任落選",
+      "description": "台北市議員鍾小平在地方選舉中連任失利，同為資深議員的秦慧珠也未能當選",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%8D%BE%E5%B0%8F%E5%B9%B3&serp_type=trends&trend_fbid=1142126418582877"
+    },
+    {
+      "title": "李正皓評沈伯洋選戰策略",
+      "description": "李正皓指出選戰不能只靠網路宣傳，沈伯洋面對抹黑應強力反擊兼顧傳統手法",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E6%AD%A3%E7%9A%93&serp_type=trends&trend_fbid=1138481805635447"
     },
     {
       "title": "蘿莉塔刪除性向言論並致歉",
       "description": "藝人蘿莉塔公開發表涉及他人性向言論後刪文致歉，表示自身發言遭到誤解",
-      "count": "4 千則貼文",
+      "count": "5 千則貼文",
       "link": "https://www.threads.com/search?q=%E8%98%BF%E8%8E%89%E5%A1%94&serp_type=trends&trend_fbid=1511460520847321"
     },
     {
@@ -20,22 +38,28 @@
       "link": "https://www.threads.com/search?q=%E9%99%B3%E4%B8%96%E8%BB%92&serp_type=trends&trend_fbid=1788367798935032"
     },
     {
-      "title": "蔣萬安換銀白髮造型亮相",
-      "description": "台北市長蔣萬安換上一頭銀白髮走訪公開行程，晚間也以此造型參與艋舺青山王祭",
+      "title": "杉林溪迎秋冬賞景人潮",
+      "description": "南投杉林溪楓葉與黃金水杉轉色，山林步道及瀑布景致吸引民眾前往踏青",
+      "count": "356 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%89%E6%9E%97%E6%BA%AA&serp_type=trends&trend_fbid=1477427397692609"
+    },
+    {
+      "title": "民進黨拿下10縣市長席次",
+      "description": "民進黨在2026年縣市長選舉贏得10席，並取得台中、台南及高雄3直轄市首長",
       "count": "18 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=1672586581546267"
+      "link": "https://www.threads.com/search?q=%E6%B0%91%E9%80%B2%E9%BB%A8&serp_type=trends&trend_fbid=1642744417700450"
     },
     {
-      "title": "劉建國險勝張嘉郡聲請驗票",
-      "description": "民進黨劉建國以173票險勝雲林縣長，國民黨張嘉郡聲請驗票時發現選票短少",
-      "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7&serp_type=trends&trend_fbid=984723251017810"
+      "title": "張嘉郡聲請雲林縣長重計票",
+      "description": "民進黨劉建國險勝雲林縣長，張嘉郡聲請重新計票，查封清點一度短少之選票已尋獲",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89&serp_type=trends&trend_fbid=2364194014119282"
     },
     {
-      "title": "沈伯洋選後展開車掃謝票",
-      "description": "台北市長選舉落幕後沈伯洋進行車隊掃街，眾多支持者沿途相迎表達堅定相挺",
-      "count": "23 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1671151197783796"
+      "title": "蔣萬安化身5號練習生謝票",
+      "description": "台北市長蔣萬安兌現承諾，頂著一日限定銀白髮造型展開車掃並出席活動",
+      "count": "18 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=983935331103756"
     },
     {
       "title": "駁二動漫祭12月5日登場",
@@ -44,52 +68,28 @@
       "link": "https://www.threads.com/search?q=%E9%A7%81%E4%BA%8C%E5%8B%95%E6%BC%AB%E7%A5%AD&serp_type=trends&trend_fbid=1100398169686247"
     },
     {
-      "title": "林襄分享美圖秀秀濾鏡技巧",
-      "description": "林襄推薦在美圖秀秀套用閃光G7×2濾鏡，調至約20%強度可修飾瑕疵增加立體感",
-      "count": "659 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9E%97%E8%A5%84&serp_type=trends&trend_fbid=1466608965560739"
+      "title": "Wing Stars辦畢業典禮",
+      "description": "Wing Stars舉辦畢業典禮，七位成員正式畢業並帶來舞蹈與歌唱演出",
+      "count": "411 則貼文",
+      "link": "https://www.threads.com/search?q=Wing%20Stars&serp_type=trends&trend_fbid=1854882485852978"
+    },
+    {
+      "title": "Verstappen獲F1亞軍",
+      "description": "卡達站以第四名完賽後，紅牛車隊車手Max Verstappen正式鎖定F1賽季年度亞軍",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Max%20Verstappen&serp_type=trends&trend_fbid=1038626225947327"
+    },
+    {
+      "title": "歌迷重溫SUGA高雄演唱會舞台",
+      "description": "BTS結束高雄巡演後，粉絲持續分享成員SUGA的舞台直拍並讚賞其現場魅力",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=SUGA&serp_type=trends&trend_fbid=1717304163294172"
     },
     {
       "title": "蔣萬安連任台北市長",
       "description": "2026年九合一選舉落幕，蔣萬安連任台北市長，沈伯洋掀起洋流應援效應",
       "count": "6 千則貼文",
       "link": "https://www.threads.com/search?q=%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89&serp_type=trends&trend_fbid=1678094443966276"
-    },
-    {
-      "title": "海外圓夢基金首梯報名截止",
-      "description": "教育部青年百億海外圓夢基金首梯報名截止，青年趕在期限前完成送件",
-      "count": "71 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B5%B7%E5%A4%96%E5%9C%93%E5%A4%A2%E5%9F%BA%E9%87%91&serp_type=trends&trend_fbid=2411185386283619"
-    },
-    {
-      "title": "童子瑋基隆車隊謝票",
-      "description": "基隆市長選後童子瑋展開全市車隊謝票，支持者沿途揮手比讚打氣",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%AB%A5%E5%AD%90%E7%91%8B&serp_type=trends&trend_fbid=1091569183906381"
-    },
-    {
-      "title": "兵工廠2比2戰平曼城",
-      "description": "英超兵工廠與曼城以2比2踢平，比賽出現拉扯頭髮與補時疑似手球但未獲判罰",
-      "count": "368 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%B5%E5%B7%A5%E5%BB%A0&serp_type=trends&trend_fbid=2104894296897992"
-    },
-    {
-      "title": "Wing Stars辦畢業典禮",
-      "description": "台鋼啦啦隊Wing Stars舉辦畢業活動，歡送一粒與李樂等七位成員登台演出",
-      "count": "406 則貼文",
-      "link": "https://www.threads.com/search?q=Wing%20Stars&serp_type=trends&trend_fbid=2970560546643788"
-    },
-    {
-      "title": "沈伯洋將延續《加開零食會》",
-      "description": "沈伯洋表示將持續開直播並規劃形式，觀眾也期盼他與吳沛憶及黃捷合體開播",
-      "count": "650 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8A%A0%E9%96%8B%E9%9B%B6%E9%A3%9F%E6%9C%83&serp_type=trends&trend_fbid=1695403022021629"
-    },
-    {
-      "title": "Young K完成台北個人巡演",
-      "description": "DAY6成員Young K在TICC開唱，帶來多首代表作並走入觀眾席互動",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=Young%20K&serp_type=trends&trend_fbid=2398214491000100"
     }
   ]
 }
