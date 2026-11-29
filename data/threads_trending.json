@@ -1,17 +1,23 @@
 {
-  "updated_at": "2026-11-29T08:05:17.343770+08:00",
+  "updated_at": "2026-11-29T09:05:13.317471+08:00",
   "topics": [
     {
-      "title": "民眾促何欣純兌現普發5萬",
-      "description": "台中市長選後部分民眾要求何欣純兌現普發5萬元，亦有人澄清其未曾承諾該金額",
-      "count": "4 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=2286114275292482"
+      "title": "李四川勝選掀周子瑜過往言論",
+      "description": "在新北市長選舉結束後，李四川過往歸咎周子瑜敗選言論被重新檢視，政治與追星立場成焦點",
+      "count": "564 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%91%A8%E5%AD%90%E7%91%9C&serp_type=trends&trend_fbid=2086949171999480"
     },
     {
-      "title": "沈伯洋得票率創民進黨北市次高",
-      "description": "民進黨沈伯洋在台北市長選舉獲66萬餘票，得票率45.69%僅次於陳水扁",
-      "count": "29 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1666979075169667"
+      "title": "蔣萬安勝選連任台北市長",
+      "description": "台北市長選舉由蔣萬安勝選連任，市府後續將處理基泰大直受災戶與夏莉絲幼兒園等案件",
+      "count": "20 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=2160894017844112"
+    },
+    {
+      "title": "黃尤美27票險勝斗六市長",
+      "description": "雲林斗六市長選舉開票翻盤，國民黨黃尤美以27票之差擊敗民進黨尹令瑛勝出",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%97%E5%85%AD%E5%B8%82%E9%95%B7&serp_type=trends&trend_fbid=1719859662984216"
     },
     {
       "title": "選後聚焦普發2萬政見兌現",
@@ -20,10 +26,40 @@
       "link": "https://www.threads.com/search?q=%E6%99%AE%E7%99%BC2%E8%90%AC&serp_type=trends&trend_fbid=1130810769581497"
     },
     {
-      "title": "Alex Vesia加盟大都會",
-      "description": "自由球員左投Alex Vesia與紐約大都會達成協議，將簽下3年3900萬美元合約",
-      "count": "214 則貼文",
-      "link": "https://www.threads.com/search?q=Alex%20Vesia&serp_type=trends&trend_fbid=1691704072626418"
+      "title": "沈伯洋未當選台北市長",
+      "description": "台北市長選舉結果揭曉，沈伯洋未能當選，支持者小水滴與團隊成員互相打氣",
+      "count": "30 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1162365963442392"
+    },
+    {
+      "title": "劉建國173票險勝雲林縣長",
+      "description": "雲林縣長選舉開票完成，民進黨劉建國以173票差距險勝國民黨張嘉郡",
+      "count": "3 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8A%89%E5%BB%BA%E5%9C%8B&serp_type=trends&trend_fbid=1952187916152757"
+    },
+    {
+      "title": "南投選舉藍營維持勝選",
+      "description": "南投縣選舉結果出爐由藍營勝出，名間鄉焚化爐興建與石虎保育成選後焦點",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8D%97%E6%8A%95%E9%81%B8%E8%88%89&serp_type=trends&trend_fbid=1857825545251176"
+    },
+    {
+      "title": "何欣純當選台中市長",
+      "description": "民進黨奪回台中執政權，何欣純勝選後普發五萬政見受檢視",
+      "count": "4 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=2339783443523844"
+    },
+    {
+      "title": "Garmin Run台北路跑登場",
+      "description": "跑者在清晨低溫中參與Garmin Run台北賽事，挑戰10K與半馬刷新PB",
+      "count": "517 則貼文",
+      "link": "https://www.threads.com/search?q=Garmin%20Run&serp_type=trends&trend_fbid=1131647806170752"
+    },
+    {
+      "title": "曾聖凱當選竹北市長",
+      "description": "民進黨曾聖凱擊敗吳旭智與邱臣遠，順利當選竹北市長並守住席次",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9B%BE%E8%81%96%E5%87%B1&serp_type=trends&trend_fbid=29423267250643682"
     },
     {
       "title": "北市中正萬華選舉結果出爐",
@@ -32,64 +68,28 @@
       "link": "https://www.threads.com/search?q=%E4%B8%AD%E6%AD%A3%E8%90%AC%E8%8F%AF&serp_type=trends&trend_fbid=1888656068970720"
     },
     {
-      "title": "桃園市議員于北辰連任失利",
-      "description": "桃園市無黨籍議員于北辰於地方選舉落選，發文向選民致謝並證實未能連任",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%8E%E5%8C%97%E8%BE%B0&serp_type=trends&trend_fbid=1971864793813473"
-    },
-    {
-      "title": "曾聖凱宣布當選竹北市長",
-      "description": "民進黨候選人曾聖凱擊敗吳旭智與邱臣遠，在新竹縣竹北市長選舉中勝出",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9B%BE%E8%81%96%E5%87%B1&serp_type=trends&trend_fbid=1483143427085687"
-    },
-    {
       "title": "陳素月當選彰化縣長",
       "description": "民進黨在九合一選舉中翻轉彰化縣政權，由陳素月當選新任縣長實現政黨輪替",
       "count": "1 千則貼文",
       "link": "https://www.threads.com/search?q=%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%95%B7&serp_type=trends&trend_fbid=1788350479124371"
     },
     {
-      "title": "徐巧芯引用《島嶼天光》歌詞",
-      "description": "立委徐巧芯在勝選感謝文中，開頭引用歌曲《島嶼天光》歌詞「天色漸漸光」",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BE%90%E5%B7%A7%E8%8A%AF&serp_type=trends&trend_fbid=1168659465659857"
+      "title": "桃園市議員于北辰連任失利",
+      "description": "桃園市無黨籍議員于北辰於地方選舉落選，發文向選民致謝並證實未能連任",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%8E%E5%8C%97%E8%BE%B0&serp_type=trends&trend_fbid=1971864793813473"
     },
     {
-      "title": "陳亭妃當選台南首位女市長",
-      "description": "民進黨陳亭妃擊敗謝龍介勝選台南市長，黃偉哲親赴總部致賀並承諾交接政務",
-      "count": "2 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E4%BA%AD%E5%A6%83&serp_type=trends&trend_fbid=1942568243390881"
+      "title": "蔣萬安文山區得票率逾六成",
+      "description": "台北市長選舉蔣萬安在文山區大幅領先，民眾呼籲尊重投票結果並停止地域攻擊",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%87%E5%B1%B1%E5%8D%80&serp_type=trends&trend_fbid=2216766408909309"
     },
     {
-      "title": "梁育慈競選屏東市長落選",
-      "description": "屏東市長選舉結果揭曉，候選人梁育慈宣布落選並發文致謝支持者且祝賀周佳琪",
-      "count": "735 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A2%81%E8%82%B2%E6%85%88&serp_type=trends&trend_fbid=1660200809236408"
-    },
-    {
-      "title": "蔣萬安連任台北市長",
-      "description": "台北市長選舉結果出爐，國民黨籍蔣萬安擊敗民進黨候選人沈伯洋順利連任",
-      "count": "19 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=1671106111178156"
-    },
-    {
-      "title": "Young K台北辦個人演唱會",
-      "description": "DAY6成員Young K在台北舉行巡演，歌迷積極參與合唱與手幅應援",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=Young%20K&serp_type=trends&trend_fbid=1404958108145703"
-    },
-    {
-      "title": "蘇巧慧新北落選後謝票",
-      "description": "民進黨新北市長候選人蘇巧慧未能當選，隨後展開車隊掃街向鄉親謝票",
-      "count": "4 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%98%87%E5%B7%A7%E6%85%A7&serp_type=trends&trend_fbid=1117130814692278"
-    },
-    {
-      "title": "政壇布局2028總統大選",
-      "description": "九合一選舉落幕後，各方評估賴清德連任前景與盧秀燕、蔣萬安等藍營布局",
-      "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=2028%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8&serp_type=trends&trend_fbid=1016271770883151"
+      "title": "徐巧芯引《島嶼天光》慶勝選",
+      "description": "徐巧芯開票後引用《島嶼天光》歌詞發文，寫下「我們贏了」感謝台北市民",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BE%90%E5%B7%A7%E8%8A%AF&serp_type=trends&trend_fbid=1147829947996230"
     }
   ]
 }
