@@ -1,35 +1,53 @@
 {
-  "updated_at": "2026-11-30T10:05:17.359390+08:00",
+  "updated_at": "2026-11-30T11:05:16.918655+08:00",
   "topics": [
     {
-      "title": "秦慧珠稱國民黨2028沒幾張牌",
-      "description": "台北市議員秦慧珠連任失利後登上政論節目，直言國民黨2028年已「沒有幾張牌了」",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%A7%A6%E6%85%A7%E7%8F%A0&serp_type=trends&trend_fbid=1518401056795824"
-    },
-    {
-      "title": "蘿莉塔調侃同志言論遭要求道歉",
-      "description": "藝人蘿莉塔因調侃性向與同志議題刪文，遭外界要求出面道歉並面臨抵制",
-      "count": "8 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%98%BF%E8%8E%89%E5%A1%94&serp_type=trends&trend_fbid=2235441973671118"
-    },
-    {
-      "title": "何欣純回應普發現金政見",
-      "description": "何欣純表示上任台中市長後將盤點財政，於市議會第一會期提出追加預算依法推動",
-      "count": "5 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=29803289862643234"
-    },
-    {
-      "title": "杉林溪秋冬轉色吸踏青人潮",
-      "description": "南投杉林溪進入山林轉色期，遊客漫步園區步道欣賞楓樹、銀杏與金黃水杉景致",
-      "count": "460 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%89%E6%9E%97%E6%BA%AA&serp_type=trends&trend_fbid=3272876632911185"
-    },
-    {
-      "title": "《百日謊言》迎來大結局",
-      "description": "韓劇《百日謊言》正式完結，劇中深刻台詞與主演金裕貞的精湛演技獲觀眾讚賞",
+      "title": "《百變智多星》停止與蘿莉塔合作",
+      "description": "蘿莉塔發文標註《百變智多星》，製作單位澄清其非主持人並宣布停止一切通告合作",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80&serp_type=trends&trend_fbid=1146345677810656"
+      "link": "https://www.threads.com/search?q=%E7%99%BE%E8%AE%8A%E6%99%BA%E5%A4%9A%E6%98%9F&serp_type=trends&trend_fbid=2637893983300060"
+    },
+    {
+      "title": "何欣純普發5萬政見獲澄清",
+      "description": "台中市長選後部分民眾要求發放5萬元，支持者澄清何欣純僅提財政有餘裕才推動",
+      "count": "5 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=1487409923533088"
+    },
+    {
+      "title": "台中環團表態遭指標準不一",
+      "description": "何欣純當選後台中環團迅速發聲，民眾對比盧秀燕執政時期指其監督雙標",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E7%92%B0%E5%9C%98&serp_type=trends&trend_fbid=1165903695897299"
+    },
+    {
+      "title": "蘿莉塔揣測沈伯洋性向發文道歉",
+      "description": "藝人蘿莉塔公開揣測沈伯洋性向，遭品牌中止合作後刪文並公開道歉",
+      "count": "9 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%98%BF%E8%8E%89%E5%A1%94&serp_type=trends&trend_fbid=1480644394157055"
+    },
+    {
+      "title": "秦慧珠連任失利談黨內布局",
+      "description": "國民黨台北市議員秦慧珠連任失利，直言黨內2028年大選布局已沒有幾張牌",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%A7%A6%E6%85%A7%E7%8F%A0&serp_type=trends&trend_fbid=1676626284010314"
+    },
+    {
+      "title": "蔣萬安化身5號練習生謝票",
+      "description": "台北市長蔣萬安連任後換上銀白髮造型展開謝票，並前往西門町出席艋舺青山王祭扶轎",
+      "count": "18 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=1666107981621704"
+    },
+    {
+      "title": "LISANI台北動漫音樂會登場",
+      "description": "動漫音樂會LISANI於台北舉辦，多位日本聲優與歌手登台演出精彩歌舞",
+      "count": "102 則貼文",
+      "link": "https://www.threads.com/search?q=LISANI%20TAIPEI&serp_type=trends&trend_fbid=4519705441650216"
+    },
+    {
+      "title": "支持者喻沈伯洋為南方勇者",
+      "description": "台北市長選戰落幕，支持者將敗選的沈伯洋比喻為逆風開路的動漫角色南方勇者",
+      "count": "22 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1147942831288984"
     },
     {
       "title": "民眾黨全台議員斬獲34席",
@@ -38,58 +56,40 @@
       "link": "https://www.threads.com/search?q=%E6%B0%91%E7%9C%BE%E9%BB%A8&serp_type=trends&trend_fbid=1850035692853137"
     },
     {
-      "title": "蔣萬安換銀白髮造型謝票",
-      "description": "台北市長蔣萬安兌現承諾換上銀白髮造型，化身5號練習生謝票並出席青山王接駕",
-      "count": "18 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=1465792172400207"
-    },
-    {
-      "title": "沈伯洋接受鄭弘儀專訪",
-      "description": "沈伯洋在台北市長選後受訪，分析選戰勝敗關鍵並回顧參選心路歷程",
-      "count": "23 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1474324268233085"
-    },
-    {
-      "title": "張嘉郡聲請驗票查出名冊遺失",
-      "description": "張嘉郡在雲林縣長選舉落選後聲請驗票，法院清點時發現兩本名冊及三袋用餘票遺失",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E5%98%89%E9%83%A1&serp_type=trends&trend_fbid=2453986752076208"
-    },
-    {
-      "title": "街頭搭訕偷拍作為課程宣傳",
-      "description": "街頭隨機搭訕偷拍女性作為課程宣傳，民眾分享遭遇尾隨時的自保與報警方式",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%90%AD%E8%A8%95%E5%81%B7%E6%8B%8D&serp_type=trends&trend_fbid=1834191291253346"
-    },
-    {
-      "title": "桃園市議員于北辰連任失利",
-      "description": "在2026年九合一選舉中，桃園市議員于北辰競選連任失利，鍾小平與秦慧珠等人亦落選",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%8E%E5%8C%97%E8%BE%B0&serp_type=trends&trend_fbid=1155035953683320"
-    },
-    {
       "title": "K-WONDER演唱會高雄登場",
-      "description": "韓流演唱會K-WONDER於高雄巨蛋登場，集結MISAMO與VIVIZ等陣容",
+      "description": "韓流拼盤演唱會K-WONDER在高雄開唱，集結VIVIZ與MISAMO等陣容",
       "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=K-WONDER&serp_type=trends&trend_fbid=1474634044855279"
+      "link": "https://www.threads.com/search?q=K-WONDER&serp_type=trends&trend_fbid=4131987743773966"
     },
     {
-      "title": "賈永婕現身沈伯洋車隊力挺",
-      "description": "台北101董事長賈永婕在選後跟隨沈伯洋謝票車隊奔跑，喊話公開表達力挺",
+      "title": "賈永婕現身沈伯洋謝票車掃",
+      "description": "台北101董事長賈永婕跟隨沈伯洋車隊奔跑落淚，公開表達力挺之意",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B3%88%E6%B0%B8%E5%A9%95&serp_type=trends&trend_fbid=1661352952126108"
+      "link": "https://www.threads.com/search?q=%E8%B3%88%E6%B0%B8%E5%A9%95&serp_type=trends&trend_fbid=1709969957312249"
     },
     {
-      "title": "西班牙大選右派過半總理敗選",
-      "description": "保守派人民黨與極右民聲黨取得過半席次，西班牙總理桑切斯承認敗選",
-      "count": "524 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8&serp_type=trends&trend_fbid=2500381647157498"
+      "title": "紀錄片《袒裎相見》上映",
+      "description": "導演內森費爾德執導《袒裎相見》，聚焦伊莉莎白霍姆斯言行並探討真相界線",
+      "count": "196 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%A2%92%E8%A3%8E%E7%9B%B8%E8%A6%8B%E3%80%8B&serp_type=trends&trend_fbid=1161714793020491"
     },
     {
-      "title": "花蓮地院裁准縣長選舉驗票",
-      "description": "花蓮縣長選舉張峻與游淑貞差357票，花蓮地院裁准聲請並查封選票",
-      "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%B1%E8%93%AE%E9%A9%97%E7%A5%A8&serp_type=trends&trend_fbid=1804148557550630"
+      "title": "張嘉郡聲請雲林縣長重新計票",
+      "description": "劉建國以173票險勝雲林縣長，張嘉郡聲請重新計票，法院啟動查封並將於20日內驗票",
+      "count": "7 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E5%98%89%E9%83%A1&serp_type=trends&trend_fbid=29875978555341322"
+    },
+    {
+      "title": "英超兵工廠2比2戰平曼城",
+      "description": "兵工廠在英超主場以2比2戰平曼城，補時階段禁區手球未判罰點球",
+      "count": "428 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%85%B5%E5%B7%A5%E5%BB%A0&serp_type=trends&trend_fbid=1717532433281254"
+    },
+    {
+      "title": "Verstappen鎖定亞軍",
+      "description": "Red Bull車手Max Verstappen於卡達站獲第4名，鎖定F1年度車手亞軍",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=Red%20Bull&serp_type=trends&trend_fbid=1471990497602813"
     }
   ]
 }
