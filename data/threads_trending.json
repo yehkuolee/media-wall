@@ -1,53 +1,65 @@
 {
-  "updated_at": "2026-12-02T14:05:17.638096+08:00",
+  "updated_at": "2026-12-02T15:05:16.640220+08:00",
   "topics": [
-    {
-      "title": "虎噗食多為長者麻糬言論致歉",
-      "description": "台北餐盒品牌虎噗食多針對讓長者吃麻糬言論承認失言並致歉，同時開啟貼文留言限制",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%99%8E%E5%99%97%E9%A3%9F%E5%A4%9A&serp_type=trends&trend_fbid=1103127432772776"
-    },
     {
       "title": "陳柏惟拍片模仿黃國昌",
       "description": "前立委陳柏惟在影片中模仿黃國昌等多位政治人物，生動搞笑的演出獲得大量轉發",
-      "count": "805 則貼文",
+      "count": "819 則貼文",
       "link": "https://www.threads.com/search?q=%E9%99%B3%E6%9F%8F%E6%83%9F&serp_type=trends&trend_fbid=1925082105178067"
+    },
+    {
+      "title": "陳世軒「我處理」口號獲聲援",
+      "description": "民眾黨新北市議員陳世軒以最高票連任，支持者肯定其「我處理」選服模式與民生服務成效",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%B3%E4%B8%96%E8%BB%92&serp_type=trends&trend_fbid=4367320083400917"
+    },
+    {
+      "title": "黃國昌否認加入國民黨傳言",
+      "description": "黃國昌駁斥加入國民黨不分區傳言並揚言提告，造謠者隨後已公開致歉",
+      "count": "2 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%9C%8B%E6%98%8C&serp_type=trends&trend_fbid=1153510873990501"
     },
     {
       "title": "Pingu與三麗鷗推聯名周邊",
       "description": "Pingu與三麗鷗合作推出毛絨吊飾等商品，結合帕恰狗與酷企鵝等多款角色造型開賣",
-      "count": "812 則貼文",
+      "count": "836 則貼文",
       "link": "https://www.threads.com/search?q=Pingu&serp_type=trends&trend_fbid=2949734562078871"
     },
     {
-      "title": "陳世軒遭選後攻擊稱保持善良",
-      "description": "新北市議員陳世軒遭遇未即時回覆陳情指控，發文表示面對選後攻擊將保持善良",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E4%B8%96%E8%BB%92&serp_type=trends&trend_fbid=1441740881455336"
+      "title": "Karina穿聖誕裝登台亮相",
+      "description": "aespa成員Karina在粉絲見面會身穿聖誕裝登台演出",
+      "count": "7 千則貼文",
+      "link": "https://www.threads.com/search?q=Karina&serp_type=trends&trend_fbid=1160933473087555"
     },
     {
-      "title": "Karina聖誕女郎造型亮相",
-      "description": "aespa成員Karina身穿紅色聖誕洋裝登台，演出直拍影像在網路廣泛流傳",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=Karina&serp_type=trends&trend_fbid=1231436069404745"
+      "title": "張雨軒涉東京推女大生落軌遭捕",
+      "description": "中國籍留學生張雨軒在東京馬喰町站涉嫌將女大生推落軌道致死，遭警方依殺人罪逮捕",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E9%9B%A8%E8%BB%92&serp_type=trends&trend_fbid=1672018947629589"
+    },
+    {
+      "title": "游盈隆稱無完美選舉遭促下台",
+      "description": "針對選務與開票缺失，中選會主委游盈隆稱世上沒有完美選舉，遭指失職並被要求辭職下台",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B8%B8%E7%9B%88%E9%9A%86&serp_type=trends&trend_fbid=40470686859242695"
     },
     {
       "title": "周映君評黃國昌面相非好相",
       "description": "命理師周映君指黃國昌面相非好相，當朋友或仇人都可怕且應避而遠之",
-      "count": "961 則貼文",
+      "count": "892 則貼文",
       "link": "https://www.threads.com/search?q=%E5%91%A8%E6%98%A0%E5%90%9B&serp_type=trends&trend_fbid=29905910832348155"
     },
     {
-      "title": "陳其邁將卸任高雄市長",
-      "description": "高雄市長陳其邁即將卸任，各界回顧其從政歷程並聚焦未來是否接任行政院長",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E5%85%B6%E9%82%81&serp_type=trends&trend_fbid=1849808646214530"
+      "title": "寶可夢GO Tour門票開賣",
+      "description": "高雄與洛杉磯2027年登場，《Pokémon GO》阿羅拉活動門票正式開賣",
+      "count": "853 則貼文",
+      "link": "https://www.threads.com/search?q=Pok%C3%A9mon%20GO&serp_type=trends&trend_fbid=1856959255352138"
     },
     {
-      "title": "《新楓之谷》玩家談判遭刺傷",
-      "description": "兩名玩家因道具租借相約台北談判，一人遭持刀刺傷頸部送醫搶救後恢復生命跡象",
-      "count": "541 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%96%B0%E6%A5%93%E4%B9%8B%E8%B0%B7&serp_type=trends&trend_fbid=1670354157803862"
+      "title": "鍾東錦檢討選情提洋流效應",
+      "description": "苗栗縣長鍾東錦檢討地方選情，指出竹南與頭份受外溢效應影響致頭份落敗",
+      "count": "624 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%8D%BE%E6%9D%B1%E9%8C%A6&serp_type=trends&trend_fbid=1142571375247488"
     },
     {
       "title": "李四川當選新北市長",
@@ -56,40 +68,28 @@
       "link": "https://www.threads.com/search?q=%E6%9D%8E%E5%9B%9B%E5%B7%9D&serp_type=trends&trend_fbid=1800335981262538"
     },
     {
+      "title": "聽眾期盼Spotify回顧上線",
+      "description": "使用者等待Spotify 2026年度回顧上線，以查看年度歌曲與歌手排行榜",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Spotify%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%A7&serp_type=trends&trend_fbid=2708483996289482"
+    },
+    {
+      "title": "NEXZ台北演唱會門票售罄",
+      "description": "男團NEXZ巡演台北場門票開賣即秒殺，粉絲反映場地過小且搶票不易",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=NEXZ&serp_type=trends&trend_fbid=2900433843671207"
+    },
+    {
       "title": "米高肯恩辭世享耆壽93歲",
       "description": "曾飾演管家阿福的英國資深演員米高肯恩在倫敦安詳辭世，享耆壽93歲",
       "count": "2 千則貼文",
       "link": "https://www.threads.com/search?q=%E7%B1%B3%E9%AB%98%E8%82%AF%E6%81%A9&serp_type=trends&trend_fbid=1450677703902935"
     },
     {
-      "title": "Spotify年度回顧未上線",
-      "description": "Spotify尚未釋出2026年度回顧，許多用戶紛紛詢問推出時間並預測個人排行",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Spotify%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%A7&serp_type=trends&trend_fbid=2690112188116137"
-    },
-    {
-      "title": "寶可夢GO Tour門票開賣",
-      "description": "高雄與洛杉磯2027年登場，《Pokémon GO》阿羅拉活動門票正式開賣",
-      "count": "851 則貼文",
-      "link": "https://www.threads.com/search?q=Pok%C3%A9mon%20GO&serp_type=trends&trend_fbid=1856959255352138"
-    },
-    {
-      "title": "《百獸王》真人電影釋出預告",
-      "description": "亨利卡維爾參演的《百獸王》真人電影公開首支預告，預計2027年5月在串流平台推出",
-      "count": "285 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%99%BE%E7%8D%B8%E7%8E%8B&serp_type=trends&trend_fbid=1912046733307085"
-    },
-    {
-      "title": "NEXZ台北演唱會門票售罄",
-      "description": "男團NEXZ巡演台北場門票開賣即秒殺，粉絲反映場地過小且搶票不易",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=NEXZ&serp_type=trends&trend_fbid=1402630888419454"
-    },
-    {
-      "title": "Pantone公布2027代表色",
-      "description": "Pantone宣布2027年度代表色為水漾藍，結合藍綠色調象徵適應與更新",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=Pantone&serp_type=trends&trend_fbid=1159297213733956"
+      "title": "MyGO台語配音版免費上線",
+      "description": "教育部臺灣台語動畫網推出動畫《MyGO!!!!!》台語配音版，開放免費線上觀看",
+      "count": "871 則貼文",
+      "link": "https://www.threads.com/search?q=MyGO&serp_type=trends&trend_fbid=2250944355464654"
     }
   ]
 }
