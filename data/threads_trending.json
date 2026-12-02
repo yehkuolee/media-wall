@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-03T06:05:14.259874+08:00",
+  "updated_at": "2026-12-03T07:05:13.198008+08:00",
   "topics": [
     {
-      "title": "Spotify年度回顧漏計盧廣仲",
-      "description": "Spotify 2026年度回顧疑現統計異常，未將盧廣仲作品計入用戶個人榜單",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9B%A7%E5%BB%A3%E4%BB%B2&serp_type=trends&trend_fbid=2037610166921469"
+      "title": "Spotify釋出年度回顧",
+      "description": "用戶可透過應用程式查看個人收聽數據並分享年度歌手排行",
+      "count": "20 萬則貼文",
+      "link": "https://www.threads.com/search?q=Spotify&serp_type=trends&trend_fbid=1176572998178719"
+    },
+    {
+      "title": "張以理致歉並解僱涉性騷幕僚",
+      "description": "高雄市議員當選人張以理為聘用涉性騷網紅致歉，宣布已立即解僱該名幕僚",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E4%BB%A5%E7%90%86&serp_type=trends&trend_fbid=4468552976733172"
     },
     {
       "title": "民眾踴躍申請加入民進黨",
@@ -14,40 +20,22 @@
       "link": "https://www.threads.com/search?q=%E6%B0%91%E9%80%B2%E9%BB%A8&serp_type=trends&trend_fbid=2130513178337197"
     },
     {
-      "title": "贊助老人吃麻糬店家遭抵制",
-      "description": "贊助老人吃麻糬賽事的店家遭抵制洗版，立委沈伯洋發文制止並呼籲注意長者進食安全",
+      "title": "永和瓦斯氣爆釀7人受傷",
+      "description": "新北永和大新街下水道施工疑挖損管線引發氣爆火警，造成施工人員及消防員等7人受傷",
+      "count": "495 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B0%B8%E5%92%8C%E6%B0%A3%E7%88%86&serp_type=trends&trend_fbid=1193444413123820"
+    },
+    {
+      "title": "提議長者吃麻糬大賽店家致歉",
+      "description": "選後網路流傳長者吃麻糬大賽言論，表態贊助的店家遭抵制後相繼發文致歉",
       "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%80%81%E4%BA%BA%E5%90%83%E9%BA%BB%E7%B3%AC&serp_type=trends&trend_fbid=2920321651675161"
+      "link": "https://www.threads.com/search?q=%E5%90%83%E9%BA%BB%E7%B3%AC%E5%A4%A7%E8%B3%BD&serp_type=trends&trend_fbid=2168129757911094"
     },
     {
-      "title": "YoungLee歌迷拋售門票",
-      "description": "饒舌歌手YoungLee留言附和反對返鄉投票，歌迷拋售巡演門票與專輯",
-      "count": "254 則貼文",
-      "link": "https://www.threads.com/search?q=YoungLee&serp_type=trends&trend_fbid=1821221752501131"
-    },
-    {
-      "title": "台中9區15日起停水46小時",
-      "description": "配合管線工程，台中9區預計自12月15日起停水46小時，影響約29.8萬戶",
-      "count": "929 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%81%9C%E6%B0%B4&serp_type=trends&trend_fbid=1352294016964019"
-    },
-    {
-      "title": "新北永和工程氣爆釀7傷",
-      "description": "新北市永和區下水道工程搶修管線時發生氣爆起火，造成7人受傷送醫",
-      "count": "486 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B0%B8%E5%92%8C%E6%B0%A3%E7%88%86&serp_type=trends&trend_fbid=1648354279522439"
-    },
-    {
-      "title": "50嵐宣布全面調漲價格",
-      "description": "因應經營成本增加，連鎖手搖飲50嵐宣布自12月30日起調漲售價，多數品項漲5元以上",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=50%E5%B5%90&serp_type=trends&trend_fbid=1145278914791772"
-    },
-    {
-      "title": "政府擴大癌症標靶藥物給付",
-      "description": "台灣政府12月起透過癌症新藥基金擴大標靶藥物給付範圍，以減輕癌友負擔",
-      "count": "123 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%99%8C%E7%97%87%E8%97%A5%E7%89%A9%E7%B5%A6%E4%BB%98&serp_type=trends&trend_fbid=1794766932490552"
+      "title": "Spotify回顧漏計盧廣仲",
+      "description": "聽眾反映Spotify年度回顧出現統計異常，盧廣仲播放數據未被正常計入",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9B%A7%E5%BB%A3%E4%BB%B2&serp_type=trends&trend_fbid=2070125167469828"
     },
     {
       "title": "陳世軒選後湧入數萬則陳情",
@@ -56,22 +44,28 @@
       "link": "https://www.threads.com/search?q=%E9%99%B3%E4%B8%96%E8%BB%92&serp_type=trends&trend_fbid=1153266754021777"
     },
     {
-      "title": "野獸國《馴龍高手》盲盒掀熱潮",
-      "description": "野獸國推出《馴龍高手》系列盲盒，沒牙與光煞等熱門角色成為開箱與交易焦點",
-      "count": "146 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%A6%B4%E9%BE%8D%E9%AB%98%E6%89%8B&serp_type=trends&trend_fbid=1886306359049823"
+      "title": "蔡依林演唱會購票採實名抽選",
+      "description": "官網會員通過實名驗證即可登記抽籤，每人各場次合計最多中選4張門票",
+      "count": "762 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%94%A1%E4%BE%9D%E6%9E%97&serp_type=trends&trend_fbid=3329179117289421"
     },
     {
-      "title": "Spotify推出年度回顧",
-      "description": "Spotify正式推出年度回顧，許多人查看並分享個人過去一年的音樂聆聽數據與榜單",
-      "count": "19 萬則貼文",
-      "link": "https://www.threads.com/search?q=Spotify&serp_type=trends&trend_fbid=1183222797977518"
+      "title": "《沙丘：第三部》即將在台上映",
+      "description": "影迷為《沙丘：第三部》相約前往美麗華與大遠百看IMAX，並規劃變裝出席",
+      "count": "135 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%99%E4%B8%98%E7%AC%AC%E4%B8%89%E9%83%A8&serp_type=trends&trend_fbid=1775440586879923"
     },
     {
-      "title": "蔡依林巡演台北站公布購票規則",
-      "description": "蔡依林巡演會員優先購票採實名登記抽選，可依日期或票價排定順位",
-      "count": "755 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%94%A1%E4%BE%9D%E6%9E%97&serp_type=trends&trend_fbid=1838505374064405"
+      "title": "日本獼猴胖奇推出官方新書",
+      "description": "市川市動植物園推出人氣獼猴胖奇官方記錄書，收錄其成長歷程與日常生活",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=982739034593431"
+    },
+    {
+      "title": "YoungLee歌迷拋售門票",
+      "description": "饒舌歌手YoungLee留言附和反對返鄉投票，歌迷拋售巡演門票與專輯",
+      "count": "255 則貼文",
+      "link": "https://www.threads.com/search?q=YoungLee&serp_type=trends&trend_fbid=2443913686419493"
     },
     {
       "title": "顏社推出21週年紀念單曲",
@@ -80,16 +74,22 @@
       "link": "https://www.threads.com/search?q=%E9%A1%8F%E7%A4%BE&serp_type=trends&trend_fbid=1577773014392342"
     },
     {
-      "title": "《沙丘：第三部》即將在台上映",
-      "description": "影迷為《沙丘：第三部》相約前往美麗華與大遠百看IMAX，並規劃變裝出席",
-      "count": "136 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%99%E4%B8%98%E7%AC%AC%E4%B8%89%E9%83%A8&serp_type=trends&trend_fbid=1775440586879923"
+      "title": "野獸國《馴龍高手》盲盒掀熱潮",
+      "description": "野獸國推出《馴龍高手》系列盲盒，沒牙與光煞等熱門角色成為開箱與交易焦點",
+      "count": "151 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%A6%B4%E9%BE%8D%E9%AB%98%E6%89%8B&serp_type=trends&trend_fbid=1886306359049823"
     },
     {
-      "title": "「有沒有想偶」迷因台詞掀風潮",
-      "description": "洗腦台詞「有沒有想偶」掀風潮，常與李四川、奶昔大哥及Ace連結",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9C%89%E6%B2%92%E6%9C%89%E6%83%B3%E5%81%B6&serp_type=trends&trend_fbid=4485728815009573"
+      "title": "政府擴大癌症標靶藥物給付",
+      "description": "台灣政府12月起透過癌症新藥基金擴大標靶藥物給付範圍，以減輕癌友負擔",
+      "count": "128 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%99%8C%E7%97%87%E8%97%A5%E7%89%A9%E7%B5%A6%E4%BB%98&serp_type=trends&trend_fbid=1794766932490552"
+    },
+    {
+      "title": "Pokémon GO門票開賣",
+      "description": "《Pokémon GO》阿羅拉巡迴活動高雄與洛杉磯實體場次門票開放購票",
+      "count": "868 則貼文",
+      "link": "https://www.threads.com/search?q=Pok%C3%A9mon%20GO&serp_type=trends&trend_fbid=1177126484760450"
     }
   ]
 }
