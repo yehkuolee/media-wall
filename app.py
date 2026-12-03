@@ -1277,7 +1277,7 @@ def keyword_cloud_html(kws: list[str]) -> str:
     return out
 
 
-def ticker_html(items: list) -> str:
+def ticker_html(items: list, label: str = "📡 熱門快訊") -> str:
     """翻頁式跑馬燈：每則停 4 秒後往上翻；最後補一份第一則，翻回開頭才不會跳。純 CSS，深色模式自動套用。"""
     hold, flip = 4.0, 0.5
     n = len(items)
@@ -1301,7 +1301,7 @@ def ticker_html(items: list) -> str:
     .ticker-list {{ animation: ticker-flip {total:.1f}s ease-in-out infinite; }}
     </style>
     <div class="ticker-wrap">
-        <span class="ticker-label">📡 熱門快訊</span>
+        <span class="ticker-label">{html_mod.escape(label)}</span>
         <div class="ticker-window"><div class="ticker-list">{rows}</div></div>
     </div>"""
 
@@ -1508,7 +1508,8 @@ def main():
     threads_topics = threads_data.get("topics", [])
     threads_updated = threads_data.get("updated_at")
 
-    # 「熱門快訊」跑馬燈 2026-12-03 移除（ticker_html 函式與 CSS 保留，要恢復就加回呼叫）
+    # ── Ticker 位子：內容＝網頁通知功能的通知（暴衝／ETtoday 未寫…），算完通知再填 ──
+    ticker_slot = st.empty()
 
     st.segmented_control("分類", ["全部"] + tp.CATS, key="cat_pick", on_change=_sync_cat_url,
                          format_func=lambda c: c if c == "全部" else f"{tp.CAT_ICON[c]} {c}",
@@ -1672,7 +1673,16 @@ def main():
             et_map = ettoday_recheck(facts_topics, ettoday_matches([{"title": t["title"], "link": t["link"]} for t in facts_topics]))
             for t in facts_topics:
                 t["et"] = et_map.get(t["title"])
-        components.html(notify.script_html(notify.build_facts(detect_surges(), facts_topics, category_topics())), height=0)
+        facts = notify.build_facts(detect_surges(), facts_topics, category_topics())
+        components.html(notify.script_html(facts), height=0)
+        # 橫幅顯示目前符合通知規則的內容（用預設門檻；個人門檻存在各人瀏覽器，伺服器端看不到）
+        alerts, seen_ids = [], set()
+        for a in notify.evaluate(facts, notify.merged_cfg({})):
+            if a["id"] not in seen_ids:
+                seen_ids.add(a["id"])
+                alerts.append({"title": a["body"], "link": a["link"], "source": a["title"]})
+        if alerts:
+            ticker_slot.markdown(ticker_html(alerts[:12], "🔔 網頁通知"), unsafe_allow_html=True)
     except Exception as e:  # 通知壞了不能拖垮整個網站
         print("notify error:", e)
 
