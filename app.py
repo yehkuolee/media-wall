@@ -11,6 +11,7 @@ from pathlib import Path
 import pytz
 import re
 import threading
+from concurrent.futures import ThreadPoolExecutor
 import html as html_mod
 from urllib.parse import quote
 
@@ -635,6 +636,18 @@ def fetch_cna_flash() -> list[dict]:
                 items.append({"title": title, "link": href, "source": "CNA 中央社", "pub": None, "push": True})
     except Exception:
         pass
+
+    def _pub(it):  # 文章頁 article:published_time＝發稿時間；失敗就留空
+        try:
+            html = requests.get(it["link"], headers=headers, timeout=8).text
+            m = re.search(r'article:published_time"\s+content="([^"]+)"', html)
+            if m:
+                it["pub"] = datetime.fromisoformat(m.group(1)).astimezone(TW_TZ)
+        except Exception:
+            pass
+    if items:
+        with ThreadPoolExecutor(max_workers=5) as ex:
+            list(ex.map(_pub, items))
     return items
 
 
@@ -667,11 +680,13 @@ def fetch_news() -> list[dict]:
     flash = fetch_cna_flash()
     if flash:
         flash_ids = {_cna_id(f["link"]) for f in flash}
-        scraped = [dict(n, push=True) if (n["source"] == "CNA 中央社" and _cna_id(n["link"]) in flash_ids) else n
+        pub_by_id = {_cna_id(f["link"]): f["pub"] for f in flash}
+        scraped = [dict(n, push=True, pub=pub_by_id.get(_cna_id(n["link"]))) if (n["source"] == "CNA 中央社" and _cna_id(n["link"]) in flash_ids) else n
                    for n in scraped]
         listed = {_cna_id(n["link"]) for n in scraped if n["source"] == "CNA 中央社"}
         extra = [f for f in flash if _cna_id(f["link"]) not in listed]
         cna_pushed = extra + [n for n in scraped if n.get("push")]
+        cna_pushed.sort(key=lambda n: n["pub"].timestamp() if n.get("pub") else 0, reverse=True)  # 最新推播在最上面
         cna_rest = [n for n in scraped if n["source"] == "CNA 中央社" and not n.get("push")]
         scraped = cna_pushed + cna_rest + [n for n in scraped if n["source"] != "CNA 中央社"]
     return rss_items + scraped
@@ -1579,6 +1594,8 @@ def main():
                 et_html = et_tag_html(et_map.get(news["title"]))
                 if news.get("push"):
                     et_html = '<span class="push-tag">中央社推播</span>' + et_html
+                    if news.get("pub"):
+                        ago_html = f' · {news["pub"].strftime("%H:%M")} 發稿（{html_mod.escape(ago)}）'
                 st.markdown(f"""
                 <div class="news-card">
                     <div class="news-rank {rc}">{rank_num}</div>
