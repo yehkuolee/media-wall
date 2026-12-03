@@ -1277,7 +1277,7 @@ def keyword_cloud_html(kws: list[str]) -> str:
     return out
 
 
-def ticker_html(items: list) -> str:
+def ticker_html(items: list, label: str = "📡 熱門快訊") -> str:
     """翻頁式跑馬燈：每則停 4 秒後往上翻；最後補一份第一則，翻回開頭才不會跳。純 CSS，深色模式自動套用。"""
     hold, flip = 4.0, 0.5
     n = len(items)
@@ -1293,6 +1293,8 @@ def ticker_html(items: list) -> str:
         title = html_mod.escape(n_["title"] or "")
         link = html_mod.escape(n_.get("link") or "#")
         src = html_mod.escape(n_["source"])
+        if n_.get("push") and n_.get("pub"):
+            src = f'CNA {n_["pub"].strftime("%H:%M")}'
         rows += (f'<a class="ticker-item" href="{link}" target="_blank" rel="noopener" title="{title}">'
                  f'<span class="ticker-src">📌 {src}</span>{title}</a>')
     return f"""
@@ -1301,7 +1303,7 @@ def ticker_html(items: list) -> str:
     .ticker-list {{ animation: ticker-flip {total:.1f}s ease-in-out infinite; }}
     </style>
     <div class="ticker-wrap">
-        <span class="ticker-label">📡 熱門快訊</span>
+        <span class="ticker-label">{html_mod.escape(label)}</span>
         <div class="ticker-window"><div class="ticker-list">{rows}</div></div>
     </div>"""
 
@@ -1508,7 +1510,10 @@ def main():
     threads_topics = threads_data.get("topics", [])
     threads_updated = threads_data.get("updated_at")
 
-    # 「熱門快訊」跑馬燈 2026-12-03 移除（ticker_html 函式與 CSS 保留，要恢復就加回呼叫）
+    # ── Ticker：放在標題列下方，翻頁式；內容＝中央社紅 bar 推播（最新在前）─────
+    ticker_items = [n for n in all_news if n.get("push")]
+    if ticker_items:
+        st.markdown(ticker_html(ticker_items, "🔴 中央社推播"), unsafe_allow_html=True)
 
     st.segmented_control("分類", ["全部"] + tp.CATS, key="cat_pick", on_change=_sync_cat_url,
                          format_func=lambda c: c if c == "全部" else f"{tp.CAT_ICON[c]} {c}",
