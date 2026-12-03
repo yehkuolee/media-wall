@@ -617,6 +617,12 @@ def _cna_id(link: str) -> str:
     return m.group(1) if m else ""
 
 
+@st.cache_resource
+def _cna_push_log() -> dict:
+    """所有訪客共用：{文章ID: (第一次在紅 bar 被看到的時間, 是否為開機基準)}；重啟會歸零"""
+    return {"seen": {}}
+
+
 def fetch_cna_flash() -> list[dict]:
     """中央社首頁紅色快訊 bar（編輯台人工推播）；失敗回空清單，不影響其他來源"""
     headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
@@ -681,12 +687,25 @@ def fetch_news() -> list[dict]:
     if flash:
         flash_ids = {_cna_id(f["link"]) for f in flash}
         pub_by_id = {_cna_id(f["link"]): f["pub"] for f in flash}
-        scraped = [dict(n, push=True, pub=pub_by_id.get(_cna_id(n["link"]))) if (n["source"] == "CNA 中央社" and _cna_id(n["link"]) in flash_ids) else n
+        # 紅 bar 新出現的稿記下第一次看到的時間；第一次抓（開機基準）的只當起點，不顯示「上推播」
+        seen, now_ts = _cna_push_log()["seen"], time.time()
+        baseline = not seen
+        for f in flash:
+            seen.setdefault(_cna_id(f["link"]), (now_ts, baseline))
+        for f in flash:
+            ts, base = seen[_cna_id(f["link"])]
+            f["push_ts"] = ts
+            f["push_at"] = None if base else ts
+        at_by_id = {_cna_id(f["link"]): (f["push_ts"], f["push_at"]) for f in flash}
+        scraped = [dict(n, push=True, pub=pub_by_id.get(_cna_id(n["link"])),
+                        push_ts=at_by_id[_cna_id(n["link"])][0], push_at=at_by_id[_cna_id(n["link"])][1])
+                   if (n["source"] == "CNA 中央社" and _cna_id(n["link"]) in flash_ids) else n
                    for n in scraped]
         listed = {_cna_id(n["link"]) for n in scraped if n["source"] == "CNA 中央社"}
         extra = [f for f in flash if _cna_id(f["link"]) not in listed]
         cna_pushed = extra + [n for n in scraped if n.get("push")]
-        cna_pushed.sort(key=lambda n: n["pub"].timestamp() if n.get("pub") else 0, reverse=True)  # 最新推播在最上面
+        # 最新上紅 bar 的在最上面；同時間（如剛開機）再比發稿時間
+        cna_pushed.sort(key=lambda n: (n.get("push_ts", 0), n["pub"].timestamp() if n.get("pub") else 0), reverse=True)
         cna_rest = [n for n in scraped if n["source"] == "CNA 中央社" and not n.get("push")]
         scraped = cna_pushed + cna_rest + [n for n in scraped if n["source"] != "CNA 中央社"]
     return rss_items + scraped
@@ -1596,6 +1615,8 @@ def main():
                     et_html = '<span class="push-tag">中央社推播</span>' + et_html
                     if news.get("pub"):
                         ago_html = f' · {news["pub"].strftime("%H:%M")} 發稿（{html_mod.escape(ago)}）'
+                    if news.get("push_at"):
+                        ago_html += f' · {datetime.fromtimestamp(news["push_at"], TW_TZ).strftime("%H:%M")} 上推播'
                 st.markdown(f"""
                 <div class="news-card">
                     <div class="news-rank {rc}">{rank_num}</div>
