@@ -302,6 +302,7 @@ html, body, .stApp, [data-testid="stAppViewContainer"], .stMarkdown, button {
 .news-title-link:hover { color: #e94c15; }
 .news-meta       { color: #aaa; font-size: .64rem; margin-top: 2px; }
 .news-src        { color: #888; font-weight: 600; }
+.push-tag        { color: #fff; background: #d32f2f; font-weight: 600; border-radius: 3px; padding: 0 4px; margin-left: 4px; }
 .et-tag          { color: #fff; background: #e94c15; font-weight: 600; border-radius: 3px; padding: 0 4px; margin-left: 4px; }
 .et-link         { color: #e94c15; text-decoration: none; }
 .et-link:hover   { text-decoration: underline; }
@@ -476,6 +477,7 @@ html.mw-dark .news-rank.silv  { color: #ff9466; }
 html.mw-dark .news-rank.brnz  { color: #ffb08a; }
 html.mw-dark .news-meta, html.mw-dark .threads-count { color: #6f6f6f; }
 html.mw-dark .news-src, html.mw-dark .threads-desc { color: #8a8a8a; }
+html.mw-dark .push-tag { background: #ff5252; color: #000; }
 html.mw-dark .et-tag  { background: #ff7a3d; color: #000; }
 html.mw-dark .et-link { color: #ff7a3d; }
 html.mw-dark .surge-why { color: #ff7a3d; }
@@ -609,6 +611,33 @@ def fetch_scraped_news() -> list[dict]:
     return items
 
 
+def _cna_id(link: str) -> str:
+    m = re.search(r'/(\d{12})\.aspx', link or "")
+    return m.group(1) if m else ""
+
+
+def fetch_cna_flash() -> list[dict]:
+    """中央社首頁紅色快訊 bar（編輯台人工推播）；失敗回空清單，不影響其他來源"""
+    headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
+    items: list[dict] = []
+    try:
+        r = requests.get("https://www.cna.com.tw/", headers=headers, timeout=10)
+        soup = BeautifulSoup(r.text, "html.parser")
+        seen: set[str] = set()
+        for a in soup.select("div.instant-wrapper.marguee div.wrapper a"):
+            title = a.get_text(strip=True)
+            href = a.get("href", "")
+            if href.startswith("/"):
+                href = "https://www.cna.com.tw" + href
+            key = _cna_id(href) or href
+            if len(title) >= 8 and "/news/" in href and key not in seen:
+                seen.add(key)
+                items.append({"title": title, "link": href, "source": "CNA 中央社", "pub": None, "push": True})
+    except Exception:
+        pass
+    return items
+
+
 @st.cache_data(ttl=300, show_spinner=False)
 def fetch_news() -> list[dict]:
     headers = {"User-Agent": "Mozilla/5.0 (compatible; MediaWallBot/1.0)"}
@@ -634,6 +663,17 @@ def fetch_news() -> list[dict]:
     rss_items = [n for n in all_items if n["pub"]]
     rss_items.sort(key=lambda x: x["pub"], reverse=True)
     scraped = fetch_scraped_news()
+    # 中央社紅 bar 推播：排在中央社最前面；列表裡已有同一篇就標記、不重複
+    flash = fetch_cna_flash()
+    if flash:
+        flash_ids = {_cna_id(f["link"]) for f in flash}
+        scraped = [dict(n, push=True) if (n["source"] == "CNA 中央社" and _cna_id(n["link"]) in flash_ids) else n
+                   for n in scraped]
+        listed = {_cna_id(n["link"]) for n in scraped if n["source"] == "CNA 中央社"}
+        extra = [f for f in flash if _cna_id(f["link"]) not in listed]
+        cna_pushed = extra + [n for n in scraped if n.get("push")]
+        cna_rest = [n for n in scraped if n["source"] == "CNA 中央社" and not n.get("push")]
+        scraped = cna_pushed + cna_rest + [n for n in scraped if n["source"] != "CNA 中央社"]
     return rss_items + scraped
 
 
@@ -1131,11 +1171,13 @@ def topic_card_html(i: int, t: dict) -> str:
 # ── Helpers ────────────────────────────────────────────────────────
 
 def round_robin_top(all_news: list, n: int = 15) -> list:
-    """各來源輪流各取一篇，確保 Top N 不被單一媒體佔據"""
+    """中央社推播先全部上榜，其餘名額各來源輪流各取一篇，確保 Top N 不被單一媒體佔據"""
+    pushed = [it for it in all_news if it.get("push")][:n]
     by_source: dict[str, list] = {}
     for item in all_news:
-        by_source.setdefault(item["source"], []).append(item)
-    result: list = []
+        if not item.get("push"):
+            by_source.setdefault(item["source"], []).append(item)
+    result: list = list(pushed)
     sources = list(by_source.keys())
     ptrs = {s: 0 for s in sources}
     while len(result) < n:
@@ -1535,6 +1577,8 @@ def main():
                 ago = time_ago(news["pub"])
                 ago_html = f' · {html_mod.escape(ago)}' if ago else ''
                 et_html = et_tag_html(et_map.get(news["title"]))
+                if news.get("push"):
+                    et_html = '<span class="push-tag">中央社推播</span>' + et_html
                 st.markdown(f"""
                 <div class="news-card">
                     <div class="news-rank {rc}">{rank_num}</div>
