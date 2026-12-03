@@ -1508,11 +1508,7 @@ def main():
     threads_topics = threads_data.get("topics", [])
     threads_updated = threads_data.get("updated_at")
 
-    # ── Ticker：放在標題列下方，翻頁式 ─────────────────────────
-    # 各媒體輪流取，跳過中間 Top 15 已出現的（第 16–35 則）
-    ticker_items = round_robin_top(all_news, 35)[15:] or all_news[:20]
-    if ticker_items:
-        st.markdown(ticker_html(ticker_items), unsafe_allow_html=True)
+    # 「熱門快訊」跑馬燈 2026-12-03 移除（ticker_html 函式與 CSS 保留，要恢復就加回呼叫）
 
     st.segmented_control("分類", ["全部"] + tp.CATS, key="cat_pick", on_change=_sync_cat_url,
                          format_func=lambda c: c if c == "全部" else f"{tp.CAT_ICON[c]} {c}",
