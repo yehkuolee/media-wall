@@ -1,47 +1,35 @@
 {
-  "updated_at": "2026-12-04T10:05:13.454537+08:00",
+  "updated_at": "2026-12-04T11:05:13.779531+08:00",
   "topics": [
     {
-      "title": "政客爽臉書粉專無預警消失",
-      "description": "政治粉專政客爽頁面無預警無法瀏覽，疑似遭到平台封鎖或停權處置",
-      "count": "794 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%94%BF%E5%AE%A2%E7%88%BD&serp_type=trends&trend_fbid=1952564472789434"
+      "title": "政客爽粉專傳遭關閉",
+      "description": "政治評論粉專政客爽頁面無預警無法查看，傳出帳號遭封鎖或關閉",
+      "count": "849 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%94%BF%E5%AE%A2%E7%88%BD&serp_type=trends&trend_fbid=1017200648111976"
     },
     {
-      "title": "涉老人吃麻糬大賽店家醫師致歉",
-      "description": "針對鼓吹老人吃麻糬大賽言論，涉事店家與醫師已出面致歉並呼籲重視長者安全",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%80%81%E4%BA%BA%E5%90%83%E9%BA%BB%E7%B3%AC%E5%A4%A7%E8%B3%BD&serp_type=trends&trend_fbid=1170113745412981"
-    },
-    {
-      "title": "後量子密碼帶動台美資安股大漲",
-      "description": "美國國安局與科技巨擘呼籲升級後量子密碼標準，推動美股及台股資安概念股同步大漲",
+      "title": "NSA警告激勵美台資安股大漲",
+      "description": "美國國安局呼籲轉向後量子密碼，帶動美股與台股多檔資安概念股強勁上揚",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B3%87%E5%AE%89%E8%82%A1&serp_type=trends&trend_fbid=2092782578044392"
+      "link": "https://www.threads.com/search?q=%E8%B3%87%E5%AE%89%E8%82%A1&serp_type=trends&trend_fbid=1072762969111830"
+    },
+    {
+      "title": "店家與診所澄清老人吃麻糬大賽",
+      "description": "針對涉及長者進食安全的吃麻糬大賽言論，被指響應的店家與相關診所陸續發布聲明澄清",
+      "count": "990 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%80%81%E4%BA%BA%E5%90%83%E9%BA%BB%E7%B3%AC%E5%A4%A7%E8%B3%BD&serp_type=trends&trend_fbid=2323920381783480"
     },
     {
       "title": "浪花男子抵台出席AAA",
       "description": "為出席12月5日高雄AAA典禮，日本男團浪花男子抵台引來大批粉絲接機",
-      "count": "247 則貼文",
+      "count": "245 則貼文",
       "link": "https://www.threads.com/search?q=%E6%B5%AA%E8%8A%B1%E7%94%B7%E5%AD%90&serp_type=trends&trend_fbid=906362079188536"
     },
     {
       "title": "顧立雄認阿帕契模擬器案疏失",
-      "description": "國防部長顧立雄坦承阿帕契模擬器案有專案管理疏失將檢討處分，並強調經費勻支未違法",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%A1%A7%E7%AB%8B%E9%9B%84&serp_type=trends&trend_fbid=29703044559326786"
-    },
-    {
-      "title": "劉建國當選雲林縣長展開謝票",
-      "description": "民進黨籍劉建國走訪古坑與莿桐等鄉鎮掃街致謝，支持者前往總部合影祝賀",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8A%89%E5%BB%BA%E5%9C%8B&serp_type=trends&trend_fbid=1134516239191183"
-    },
-    {
-      "title": "光德國中為癱瘓生賴廷文募款",
-      "description": "賴廷文考上台中一中後突發腦出血癱瘓，母校光德國中發起急難募款獲各界善心響應",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B3%B4%E5%BB%B7%E6%96%87&serp_type=trends&trend_fbid=1504525875112988"
+      "description": "國防部長顧立雄說明阿帕契模擬器維持案款項支付過程，坦承專案管理有行政疏失",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%A1%A7%E7%AB%8B%E9%9B%84&serp_type=trends&trend_fbid=1503969681643174"
     },
     {
       "title": "花蓮縣長選舉展開重新驗票",
@@ -56,40 +44,52 @@
       "link": "https://www.threads.com/search?q=%E9%BB%83%E5%9C%8B%E6%98%8C&serp_type=trends&trend_fbid=1672936807574398"
     },
     {
-      "title": "強生先生搭訕手法被指騷擾",
-      "description": "網紅強生先生街頭搭訕手法被指騷擾，相關影片與課程遭呼籲檢舉下架",
-      "count": "928 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B7%E7%94%9F%E5%85%88%E7%94%9F&serp_type=trends&trend_fbid=1818217252780287"
+      "title": "台北101推史努比無人機秀",
+      "description": "信義區夜空上演史努比與聖誕燈光秀，吸引民眾前往台北101觀賞",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8C%97101&serp_type=trends&trend_fbid=1123877530468573"
     },
     {
-      "title": "秀泰開賣庫洛魔法使特別場",
-      "description": "《庫洛魔法使》劇場版在台重映推出國語特別場，秀泰影城附贈獨家海報等特典",
-      "count": "516 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BA%AB%E6%B4%9B%E9%AD%94%E6%B3%95%E4%BD%BF&serp_type=trends&trend_fbid=1432497895361789"
+      "title": "北市信義區設置8座遮陽傘",
+      "description": "台北市在信義區設置8座固定式遮陽傘，總經費約5957萬且包含地基與耐震工程",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BF%A1%E7%BE%A9%E5%8D%80%E9%81%AE%E9%99%BD%E5%82%98&serp_type=trends&trend_fbid=4672611386283528"
+    },
+    {
+      "title": "台版《我們的藍調時光》上線",
+      "description": "柴智屏監製的台版影集《我們的藍調時光》全劇15集已在Netflix上線播出",
+      "count": "741 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89&serp_type=trends&trend_fbid=976491235309434"
+    },
+    {
+      "title": "雲林縣長驗票前傳名冊短少",
+      "description": "雲林地院清查縣長選舉票袋雖尋回部分用餘票，仍有名冊未尋獲，7日如期驗票",
+      "count": "603 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7%E9%A9%97%E7%A5%A8&serp_type=trends&trend_fbid=3253787918145989"
+    },
+    {
+      "title": "ITZY將出席高雄AAA盛典",
+      "description": "韓國女團ITZY即將在高雄世運出席AAA盛典，歌迷展開背口號與發放小卡等應援活動",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=ITZY&serp_type=trends&trend_fbid=29747431338186517"
     },
     {
       "title": "民眾籲台中購物節檢討或停辦",
       "description": "台中購物節投入大量預算，部分民眾指忽視捷運等重大建設並呼籲停辦",
-      "count": "360 則貼文",
+      "count": "378 則貼文",
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80&serp_type=trends&trend_fbid=1123754637390275"
     },
     {
-      "title": "史努比無人機秀台北101登場",
-      "description": "台北101推出史努比主題無人機表演，結合聖誕元素與經典角色照亮夜空",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B2%E5%8A%AA%E6%AF%94&serp_type=trends&trend_fbid=1851371515912744"
+      "title": "強生先生搭訕手法被指騷擾",
+      "description": "網紅強生先生街頭搭訕手法被指騷擾，相關影片與課程遭呼籲檢舉下架",
+      "count": "846 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B7%E7%94%9F%E5%85%88%E7%94%9F&serp_type=trends&trend_fbid=1818217252780287"
     },
     {
-      "title": "《我們的藍調時光》全集上線",
-      "description": "台版影集《我們的藍調時光》全集上線，由周渝民與鍾欣凌主演",
-      "count": "703 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89&serp_type=trends&trend_fbid=1574573081146569"
-    },
-    {
-      "title": "亞洲明星盛典高雄登場",
-      "description": "亞洲明星盛典將於高雄國家體育場登場，提早抵達的多組韓星現身市區",
-      "count": "599 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%9E%E6%B4%B2%E6%98%8E%E6%98%9F%E7%9B%9B%E5%85%B8&serp_type=trends&trend_fbid=2277403036144022"
+      "title": "光德國中為癱瘓生賴廷文募款",
+      "description": "賴廷文考上台中一中後突發腦出血癱瘓，母校光德國中發起急難募款獲各界善心響應",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%B3%B4%E5%BB%B7%E6%96%87&serp_type=trends&trend_fbid=1504525875112988"
     }
   ]
 }
