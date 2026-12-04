@@ -409,35 +409,18 @@ html.mw-dark .st-key-cat_unwritten p { color: #ff7a3d !important; }
 .topic-links a { color: #888; text-decoration: none; margin-right: 10px; }
 .topic-links a:hover { color: #e94c15; text-decoration: underline; }
 
-/* ── Ticker（翻頁式，一次一則，滑鼠移上去暫停）── */
-.ticker-wrap {
-    display: flex;
-    align-items: center;
-    background: #2e266f;
-    border: none;
-    border-radius: 0;
-    height: 34px;
-    overflow: hidden;
-    margin: 0 0 14px 0;
-    white-space: nowrap;
-}
-.ticker-label { color: #ffffff; background: #e94c15; align-self: stretch; display: flex; align-items: center; font-size: .72rem; font-weight: 700; padding: 0 14px; letter-spacing: 1px; flex-shrink: 0; margin-right: 12px; }
-.ticker-window { flex: 1; height: 34px; overflow: hidden; min-width: 0; }
-.ticker-list { display: block; }
-.ticker-wrap:hover .ticker-list { animation-play-state: paused; }
-.ticker-item {
-    display: block;
-    height: 34px;
-    line-height: 34px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    color: #cccccc !important;
-    font-size: .8rem;
-    text-decoration: none !important;
-    padding-right: 12px;
-}
-.ticker-item:hover { color: #ffffff !important; text-decoration: underline !important; }
-.ticker-src { color: #888888; margin-right: 8px; }
+/* ── 網頁通知下拉選單（點標題列展開／收合）── */
+.notify-dd { margin: 0 0 14px 0; background: #2e266f; }
+.notify-dd summary { display: flex; align-items: center; height: 34px; cursor: pointer; list-style: none; user-select: none; }
+.notify-dd summary::-webkit-details-marker { display: none; }
+.notify-label { color: #ffffff; background: #e94c15; align-self: stretch; display: flex; align-items: center; font-size: .72rem; font-weight: 700; padding: 0 14px; letter-spacing: 1px; flex-shrink: 0; margin-right: 12px; }
+.notify-latest { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #cccccc; font-size: .8rem; }
+.notify-arrow { color: #ffffff; font-size: .8rem; padding: 0 14px; flex-shrink: 0; transition: transform .2s; }
+.notify-dd[open] .notify-arrow { transform: rotate(180deg); }
+.notify-list { max-height: 360px; overflow-y: auto; border-top: 1px solid rgba(255,255,255,.18); }
+.stMarkdown a.notify-item { display: block; padding: 8px 14px; color: #eeeeee; font-size: .82rem; line-height: 1.5; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.10); }
+.stMarkdown a.notify-item:hover { color: #ffffff; background: rgba(255,255,255,.08); text-decoration: underline; }
+.notify-src { color: #a9a6c9; margin-right: 8px; white-space: nowrap; }
 
 /* ── Footer ── */
 .mw-footer { text-align:center; color:#bbb; font-size:.62rem; margin-top:8px; }
@@ -502,11 +485,11 @@ html.mw-dark .topic-why, html.mw-dark .topic-desc, html.mw-dark .topic-links a {
 html.mw-dark .topic-links a:hover { color: #ff7a3d; }
 html.mw-dark .topic-news a { color: #c8c8c8; }
 html.mw-dark .topic-news a:hover { color: #ff7a3d; }
-html.mw-dark .ticker-wrap { background: #000000; border-top: 1px solid #222222; border-bottom: 1px solid #222222; }
-html.mw-dark .ticker-label { color: #ffffff; }
-html.mw-dark .ticker-item  { color: #f5c542 !important; }
-html.mw-dark .ticker-item:hover { color: #ffd76a !important; }
-html.mw-dark .ticker-src   { color: #8a8a8a; }
+html.mw-dark .notify-dd { background: #000000; border-top: 1px solid #222222; border-bottom: 1px solid #222222; }
+html.mw-dark .notify-latest, html.mw-dark .stMarkdown a.notify-item { color: #f5c542; }
+html.mw-dark .stMarkdown a.notify-item:hover { color: #ffd76a; }
+html.mw-dark .notify-list, html.mw-dark .stMarkdown a.notify-item { border-color: #222222; }
+html.mw-dark .notify-src { color: #8a8a8a; }
 html.mw-dark .stMarkdown a.news-title-link, html.mw-dark .stMarkdown a.threads-title, html.mw-dark .stMarkdown a.ptt-title { color: #e6e6e6; }
 html.mw-dark .stMarkdown a.news-title-link:hover, html.mw-dark .stMarkdown a.threads-title:hover, html.mw-dark .stMarkdown a.ptt-title:hover { color: #ff7a3d; }
 html.mw-dark .stMarkdown a.et-link, html.mw-dark .stMarkdown a.src-back { color: #ff7a3d; }
@@ -1277,33 +1260,19 @@ def keyword_cloud_html(kws: list[str]) -> str:
     return out
 
 
-def ticker_html(items: list, label: str = "📡 熱門快訊") -> str:
-    """翻頁式跑馬燈：每則停 4 秒後往上翻；最後補一份第一則，翻回開頭才不會跳。純 CSS，深色模式自動套用。"""
-    hold, flip = 4.0, 0.5
-    n = len(items)
-    total = n * (hold + flip)
-    frames = []
-    for i in range(n):
-        start = i * (hold + flip) / total * 100
-        end = (i * (hold + flip) + hold) / total * 100
-        frames.append(f"{start:.3f}%,{end:.3f}% {{ transform: translateY(-{i * 34}px); }}")
-    frames.append(f"100% {{ transform: translateY(-{n * 34}px); }}")
-    rows = ""
-    for n_ in items + items[:1]:
-        title = html_mod.escape(n_["title"] or "")
-        link = html_mod.escape(n_.get("link") or "#")
-        src = html_mod.escape(n_["source"])
-        rows += (f'<a class="ticker-item" href="{link}" target="_blank" rel="noopener" title="{title}">'
-                 f'<span class="ticker-src">📌 {src}</span>{title}</a>')
-    return f"""
-    <style>
-    @keyframes ticker-flip {{ {" ".join(frames)} }}
-    .ticker-list {{ animation: ticker-flip {total:.1f}s ease-in-out infinite; }}
-    </style>
-    <div class="ticker-wrap">
-        <span class="ticker-label">{html_mod.escape(label)}</span>
-        <div class="ticker-window"><div class="ticker-list">{rows}</div></div>
-    </div>"""
+def notify_dropdown_html(items: list) -> str:
+    """網頁通知下拉選單：收合時顯示則數＋第一則，點開列出全部。原生 <details>，不用 JS。
+    HTML 不能縮排或空行，否則 st.markdown 會當成程式碼區塊。"""
+    esc = html_mod.escape
+    rows = "".join(
+        f'<a class="notify-item" href="{esc(n.get("link") or "#")}" target="_blank" rel="noopener">'
+        f'<span class="notify-src">{esc(n["source"])}</span>{esc(n["title"] or "")}</a>'
+        for n in items)
+    return ('<details class="notify-dd"><summary>'
+            f'<span class="notify-label">🔔 網頁通知（{len(items)}）</span>'
+            f'<span class="notify-latest">{esc(items[0]["title"] or "")}</span>'
+            '<span class="notify-arrow">▼</span></summary>'
+            f'<div class="notify-list">{rows}</div></details>')
 
 
 MASTHEAD_CSS = """
@@ -1508,8 +1477,8 @@ def main():
     threads_topics = threads_data.get("topics", [])
     threads_updated = threads_data.get("updated_at")
 
-    # ── Ticker 位子：內容＝網頁通知功能的通知（暴衝／ETtoday 未寫…），算完通知再填 ──
-    ticker_slot = st.empty()
+    # ── 通知下拉選單位子：內容＝網頁通知功能的通知（暴衝／ETtoday 未寫…），算完通知再填 ──
+    notify_slot = st.empty()
 
     st.segmented_control("分類", ["全部"] + tp.CATS, key="cat_pick", on_change=_sync_cat_url,
                          format_func=lambda c: c if c == "全部" else f"{tp.CAT_ICON[c]} {c}",
@@ -1675,14 +1644,14 @@ def main():
                 t["et"] = et_map.get(t["title"])
         facts = notify.build_facts(detect_surges(), facts_topics, category_topics())
         components.html(notify.script_html(facts), height=0)
-        # 橫幅顯示目前符合通知規則的內容（用預設門檻；個人門檻存在各人瀏覽器，伺服器端看不到）
+        # 下拉選單顯示目前符合通知規則的內容（用預設門檻；個人門檻存在各人瀏覽器，伺服器端看不到）
         alerts, seen_ids = [], set()
         for a in notify.evaluate(facts, notify.merged_cfg({})):
             if a["id"] not in seen_ids:
                 seen_ids.add(a["id"])
                 alerts.append({"title": a["body"], "link": a["link"], "source": a["title"]})
         if alerts:
-            ticker_slot.markdown(ticker_html(alerts[:12], "🔔 網頁通知"), unsafe_allow_html=True)
+            notify_slot.markdown(notify_dropdown_html(alerts[:12]), unsafe_allow_html=True)
     except Exception as e:  # 通知壞了不能拖垮整個網站
         print("notify error:", e)
 
