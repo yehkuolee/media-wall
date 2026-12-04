@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:05:16.562038+08:00",
+  "updated_at": "2026-12-05T03:05:13.561560+08:00",
   "topics": [
     {
       "title": "台版《我們的藍調時光》上線",
@@ -8,22 +8,22 @@
       "link": "https://www.threads.com/search?q=%E3%80%8A%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89%E3%80%8B&serp_type=trends&trend_fbid=1622279542985159"
     },
     {
-      "title": "攜手BTS柾國推新曲登榜",
-      "description": "Code Kunst攜手柾國推新曲，上架15小時以逾377萬播放量登全球第8名",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Code%20Kunst&serp_type=trends&trend_fbid=1142664225175565"
-    },
-    {
-      "title": "全國高中學生技藝競賽落幕",
-      "description": "115學年度全國高中學生技藝競賽落幕，選手與師長紛紛回顧備賽歷程並分享得獎捷報",
-      "count": "305 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%8A%80%E8%97%9D%E7%AB%B6%E8%B3%BD&serp_type=trends&trend_fbid=1130472623145457"
-    },
-    {
       "title": "誠意奶茶掀全台搶購潮",
       "description": "原茶製所誠意奶茶在販賣機與餐飲通路熱銷，民眾發起團購尋找現貨",
       "count": "1 千則貼文",
       "link": "https://www.threads.com/search?q=%E8%AA%A0%E6%84%8F%E5%A5%B6%E8%8C%B6&serp_type=trends&trend_fbid=2259159384813946"
+    },
+    {
+      "title": "全國高中技藝競賽落幕",
+      "description": "115學年度全國學生技藝競賽成績揭曉，各校選手與師長分享金手獎佳績",
+      "count": "304 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%8A%80%E8%97%9D%E7%AB%B6%E8%B3%BD&serp_type=trends&trend_fbid=1712267940509804"
+    },
+    {
+      "title": "攜手BTS柾國推新曲登榜",
+      "description": "Code Kunst攜手柾國推新曲，上架15小時以逾377萬播放量登全球第8名",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Code%20Kunst&serp_type=trends&trend_fbid=1142664225175565"
     },
     {
       "title": "花蓮縣長驗票首日現選務瑕疵",
@@ -34,26 +34,14 @@
     {
       "title": "北市設單座744萬行人遮陽傘",
       "description": "台北市政府在信義區規劃8座遮陽傘，總經費達5957萬元包含抗震結構與管線遷移",
-      "count": "353 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%A1%8C%E4%BA%BA%E9%81%AE%E9%99%BD%E5%82%98&serp_type=trends&trend_fbid=1139449389012964"
+      "count": "364 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%A1%8C%E4%BA%BA%E9%81%AE%E9%99%BD%E5%82%98&serp_type=trends&trend_fbid=1842534273602864"
     },
     {
-      "title": "賴廷文醫療募款達標停收",
-      "description": "光德國中為小腦出血學生賴廷文募得2400萬元，宣布達上限即日起停止接受捐款",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B3%B4%E5%BB%B7%E6%96%87&serp_type=trends&trend_fbid=1687317216273966"
-    },
-    {
-      "title": "ITZY高雄AAA彩排曲目曝光",
-      "description": "韓國女團ITZY前往高雄參加亞洲明星盛典，彩排多首曲目為正式演出準備",
+      "title": "ITZY彩排AAA舞台曲目曝光",
+      "description": "ITZY在AAA活動彩排多首曲目，現場舞台表演方向皆面向A區",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=ITZY&serp_type=trends&trend_fbid=1491256296528172"
-    },
-    {
-      "title": "華倫巴菲特辭世享壽96歲",
-      "description": "波克夏海瑟威證實投資大師華倫巴菲特安詳離世，享壽96歲，各界深表悼念",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B7%B4%E8%8F%B2%E7%89%B9&serp_type=trends&trend_fbid=1128139270055062"
+      "link": "https://www.threads.com/search?q=ITZY&serp_type=trends&trend_fbid=1540085511357979"
     },
     {
       "title": "馬文君提266案刪凍國防預算",
@@ -62,9 +50,21 @@
       "link": "https://www.threads.com/search?q=%E9%A6%AC%E6%96%87%E5%90%9B&serp_type=trends&trend_fbid=1239098068449240"
     },
     {
+      "title": "賴廷文醫療募款達標停收",
+      "description": "光德國中為小腦出血學生賴廷文募得2400萬元，宣布達上限即日起停止接受捐款",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%B3%B4%E5%BB%B7%E6%96%87&serp_type=trends&trend_fbid=1687317216273966"
+    },
+    {
+      "title": "投資家巴菲特辭世享年96歲",
+      "description": "波克夏宣布巴菲特於12月1日安詳辭世，各界紛紛發文悼念並回顧其投資哲學",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B7%B4%E8%8F%B2%E7%89%B9&serp_type=trends&trend_fbid=1672539264380110"
+    },
+    {
       "title": "多組韓星抵高雄掀追星潮",
       "description": "金秀賢與ATEEZ等明星現身高雄街頭與商圈，吸引大批粉絲拍照追星",
-      "count": "22 則貼文",
+      "count": "23 則貼文",
       "link": "https://www.threads.com/search?q=%E9%9F%93%E6%98%9F%E6%8A%B5%E9%AB%98%E9%9B%84&serp_type=trends&trend_fbid=2310136749532668"
     },
     {
@@ -74,22 +74,22 @@
       "link": "https://www.threads.com/search?q=%E6%AF%94%E7%89%B9%E5%B9%A3&serp_type=trends&trend_fbid=1478361091168831"
     },
     {
-      "title": "拉亞漢堡聯名手標泰茶推新品",
-      "description": "拉亞漢堡推出泰奶乳酪貝果等8款手標泰茶聯名餐點，吸引民眾前往門市嚐鮮",
-      "count": "259 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%8B%89%E4%BA%9E%E6%BC%A2%E5%A0%A1&serp_type=trends&trend_fbid=2293828877830279"
-    },
-    {
       "title": "白敬亭節目即興說唱回懟范丞丞",
       "description": "白敬亭在《現在就出發》車內與范丞丞互調侃主演新劇，並以幽默說唱即興回應",
-      "count": "317 則貼文",
+      "count": "308 則貼文",
       "link": "https://www.threads.com/search?q=%E7%99%BD%E6%95%AC%E4%BA%AD&serp_type=trends&trend_fbid=1840198567260382"
     },
     {
       "title": "政客爽粉專申訴成功恢復運作",
       "description": "臉書粉專政客爽在短暫遭停權後申訴成功恢復運作，強調未來將持續監督政府",
-      "count": "822 則貼文",
+      "count": "809 則貼文",
       "link": "https://www.threads.com/search?q=%E6%94%BF%E5%AE%A2%E7%88%BD&serp_type=trends&trend_fbid=1494438989538252"
+    },
+    {
+      "title": "拉亞漢堡聯名手標泰茶推新品",
+      "description": "拉亞漢堡推出泰奶乳酪貝果等8款手標泰茶聯名餐點，吸引民眾前往門市嚐鮮",
+      "count": "258 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%8B%89%E4%BA%9E%E6%BC%A2%E5%A0%A1&serp_type=trends&trend_fbid=2293828877830279"
     }
   ]
 }
