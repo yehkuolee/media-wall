@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-05T14:05:14.277599+08:00",
+  "updated_at": "2026-12-05T15:05:14.644797+08:00",
   "topics": [
+    {
+      "title": "比特幣重挫跌破4.5萬美元",
+      "description": "加密貨幣市場重挫，比特幣一度逼近4.1萬美元，主流幣種同步走低引發大規模爆倉",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%AF%94%E7%89%B9%E5%B9%A3&serp_type=trends&trend_fbid=1373155448118567"
+    },
+    {
+      "title": "周子瑜首度主持AAA盛典",
+      "description": "周子瑜現身高雄國家體育場，首度擔任AAA亞洲明星盛典主持人並公開準備畫面",
+      "count": "742 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%91%A8%E5%AD%90%E7%91%9C&serp_type=trends&trend_fbid=2204537496940616"
+    },
     {
       "title": "Google搜尋AI導入新模型",
       "description": "Google搜尋AI模式正式導入Gemini 4 Neon模型，開放訂閱用戶選用",
@@ -22,20 +34,26 @@
     {
       "title": "文昌宮線上點燈系統癱瘓",
       "description": "台北文昌宮點燈系統因流量過大當機，廟方搶修後線上名額已全數額滿",
-      "count": "350 則貼文",
+      "count": "354 則貼文",
       "link": "https://www.threads.com/search?q=%E6%96%87%E6%98%8C%E5%AE%AE&serp_type=trends&trend_fbid=2191211024803971"
     },
     {
-      "title": "沈伯洋競總最後開放湧人潮",
-      "description": "沈伯洋競總迎來最後開放日，人潮排至周邊巷弄並發放文宣紀念品",
-      "count": "864 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E7%AB%B6%E7%B8%BD&serp_type=trends&trend_fbid=1704199344449626"
+      "title": "BOOKOFF台灣首店西門開幕",
+      "description": "日本二手連鎖品牌BOOKOFF台北西門店開幕，湧現排隊人潮選購二手書籍與動漫周邊",
+      "count": "207 則貼文",
+      "link": "https://www.threads.com/search?q=BOOKOFF&serp_type=trends&trend_fbid=2061492701217126"
     },
     {
-      "title": "白沙屯媽祖赴三峽鶯歌贊境",
-      "description": "白沙屯媽祖展開三峽與鶯歌贊境賜福，吸引大批信眾隨行並排隊鑽轎底",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96&serp_type=trends&trend_fbid=2329464374495979"
+      "title": "G-EIGHT遊戲展湧現人潮",
+      "description": "2026 G-EIGHT獨立遊戲展進入第二天展期，台北花博湧現大量排隊試玩人潮",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=G-EIGHT&serp_type=trends&trend_fbid=1167068735897925"
+    },
+    {
+      "title": "台鐵電車線脫落善化永康停駛",
+      "description": "新市至永康間電車線脫落造成停駛延誤，台鐵已啟動公路接駁車協助疏運旅客",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5&serp_type=trends&trend_fbid=1128704689972108"
     },
     {
       "title": "總統府年終開放湧排隊人潮",
@@ -44,52 +62,34 @@
       "link": "https://www.threads.com/search?q=%E7%B8%BD%E7%B5%B1%E5%BA%9C&serp_type=trends&trend_fbid=4482314358699061"
     },
     {
-      "title": "台鐵電車線脫落善化永康停駛",
-      "description": "新市至永康間電車線脫落造成停駛延誤，台鐵已啟動公路接駁車協助疏運旅客",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5&serp_type=trends&trend_fbid=1128704689972108"
-    },
-    {
-      "title": "BOOKOFF台灣首店西門開幕",
-      "description": "日本二手連鎖品牌BOOKOFF台北西門店開幕，湧現排隊人潮選購二手書籍與動漫周邊",
-      "count": "197 則貼文",
-      "link": "https://www.threads.com/search?q=BOOKOFF&serp_type=trends&trend_fbid=2061492701217126"
-    },
-    {
-      "title": "比特幣重挫失守5萬美元",
-      "description": "加密貨幣市場面臨沉重賣壓，比特幣盤中閃崩下探至4.1萬美元區間",
-      "count": "8 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%AF%94%E7%89%B9%E5%B9%A3&serp_type=trends&trend_fbid=1462312132719611"
+      "title": "白沙屯媽祖赴三峽鶯歌贊境",
+      "description": "白沙屯媽祖展開三峽與鶯歌贊境賜福，吸引大批信眾隨行並排隊鑽轎底",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96&serp_type=trends&trend_fbid=1635796588288116"
     },
     {
       "title": "星街彗星台北見面會門票開賣",
       "description": "星街彗星將於台北國際會議中心辦見面會，活動門票開賣吸引大批粉絲熱烈搶購",
-      "count": "128 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%98%9F%E8%A1%97%E5%BD%97%E6%98%9F&serp_type=trends&trend_fbid=1643866480399924"
+      "count": "122 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%98%9F%E8%A1%97%E5%BD%97%E6%98%9F&serp_type=trends&trend_fbid=1472684731715655"
     },
     {
-      "title": "76人遭老鷹逆轉無緣四強",
-      "description": "NBA盃八強賽76人末節進攻當機，終場以98比107不敵老鷹遭淘汰",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=76%E4%BA%BA&serp_type=trends&trend_fbid=1133289332945382"
+      "title": "沈伯洋競總湧入排隊人潮",
+      "description": "沈伯洋競選總部最後開放週末吸引支持者到場，人潮一路延伸至周邊路段",
+      "count": "634 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8&serp_type=trends&trend_fbid=1165584439502634"
     },
     {
-      "title": "Stray Kids香港開唱",
-      "description": "Stray Kids於啟德體育園開唱，部分粉絲當天在網路以原價或低價轉讓門票",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=Stray%20Kids&serp_type=trends&trend_fbid=1154662637531411"
+      "title": "娜璉登高雄夢想音樂節繞場",
+      "description": "TWICE成員娜璉登高雄夢想音樂節演出，走入觀眾席近距離與歌迷繞場互動",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A8%9C%E7%92%89&serp_type=trends&trend_fbid=1628403378592492"
     },
     {
-      "title": "YOASOBI東京巨蛋巡演開跑",
-      "description": "日本組合YOASOBI展開超惑星巡演，東京巨蛋現場吸引大批歌迷排隊購買周邊",
+      "title": "YOASOBI東京巨蛋開唱",
+      "description": "YOASOBI於東京巨蛋舉行演唱會，吸引大批歌迷到場購買周邊商品與交換扭蛋",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=YOASOBI&serp_type=trends&trend_fbid=1187433107041473"
-    },
-    {
-      "title": "G-EIGHT遊戲展湧現人潮",
-      "description": "2026 G-EIGHT遊戲展適逢週末，花博現場湧現大批排隊入場與試玩人潮",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=G-EIGHT&serp_type=trends&trend_fbid=2495723694164622"
+      "link": "https://www.threads.com/search?q=YOASOBI&serp_type=trends&trend_fbid=1092852873784717"
     }
   ]
 }
