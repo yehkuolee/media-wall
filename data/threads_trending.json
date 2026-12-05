@@ -1,35 +1,47 @@
 {
-  "updated_at": "2026-12-05T10:05:19.754167+08:00",
+  "updated_at": "2026-12-05T11:05:14.735119+08:00",
   "topics": [
     {
       "title": "比特幣跌破5萬美元大關",
-      "description": "比特幣盤中重挫至4.8萬美元區間，市場關注能否收復關鍵價位",
+      "description": "市場擔憂AI與量子運算威脅加密安全，比特幣價格下探4萬多美元",
       "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%AF%94%E7%89%B9%E5%B9%A3&serp_type=trends&trend_fbid=1134562252786395"
+      "link": "https://www.threads.com/search?q=%E6%AF%94%E7%89%B9%E5%B9%A3&serp_type=trends&trend_fbid=1775133040235219"
     },
     {
-      "title": "誠意奶茶熱賣掀起湊單團購",
-      "description": "薑母鴨與燒烤等店家陸續開賣誠意奶茶，民眾也透過自動販賣機與團購購買",
+      "title": "亞洲明星盛典觀眾確認進場規定",
+      "description": "亞洲明星盛典即將在高雄登場，準備入場的觀眾確認隨身物品與安檢規定",
+      "count": "861 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%9E%E6%B4%B2%E6%98%8E%E6%98%9F%E7%9B%9B%E5%85%B8&serp_type=trends&trend_fbid=2130671587553473"
+    },
+    {
+      "title": "H2H出席高雄AAA演出",
+      "description": "AAA頒獎典禮在高雄登場，團體H2H出席演出，歌迷發文尋求換票與代拍",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=H2H&serp_type=trends&trend_fbid=2931775420609026"
+    },
+    {
+      "title": "台鐵台南段電車線斷雙向停駛",
+      "description": "電車線遭扯斷致善化至永康間停駛，台鐵台南段班次受阻旅客退票或改搭",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5&serp_type=trends&trend_fbid=1844228180245387"
+    },
+    {
+      "title": "北市信義區設8座遮陽設施",
+      "description": "台北市政府在信義區耗資近6000萬元設置8座遮陽設施，市府說明具備抗風結構",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%AA%A0%E6%84%8F%E5%A5%B6%E8%8C%B6&serp_type=trends&trend_fbid=1445745857642984"
+      "link": "https://www.threads.com/search?q=%E9%81%AE%E9%99%BD%E8%A8%AD%E6%96%BD&serp_type=trends&trend_fbid=2119836775313511"
     },
     {
       "title": "全國學生技藝競賽揭曉成績",
       "description": "115學年度全國中等學校技藝競賽完賽，各校師生與家長分享金手獎等獲獎歷程",
-      "count": "305 則貼文",
+      "count": "301 則貼文",
       "link": "https://www.threads.com/search?q=%E6%8A%80%E8%97%9D%E7%AB%B6%E8%B3%BD&serp_type=trends&trend_fbid=1875039920168118"
     },
     {
-      "title": "北市設置744萬元街道遮陽傘",
-      "description": "台北市府設置單支744萬元的街道遮陽傘，外界比對其他縣市成本並要求說明預算合理性",
-      "count": "132 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%A1%97%E9%81%93%E9%81%AE%E9%99%BD%E5%82%98&serp_type=trends&trend_fbid=2272347906642324"
-    },
-    {
-      "title": "ITZY登高雄AAA典禮演出",
-      "description": "韓國女團ITZY登上高雄AAA舞台演出，粉絲在場外發放應援物熱烈支持",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=ITZY&serp_type=trends&trend_fbid=1698780508586861"
+      "title": "誠意奶茶掀搶購與揪團潮",
+      "description": "除販賣機與官網外，多家燒烤與熱炒餐廳也引進誠意奶茶販售",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%AA%A0%E6%84%8F%E5%A5%B6%E8%8C%B6&serp_type=trends&trend_fbid=29332186093090083"
     },
     {
       "title": "台版《我們的藍調時光》上架",
@@ -38,28 +50,16 @@
       "link": "https://www.threads.com/search?q=%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89&serp_type=trends&trend_fbid=1477892694559355"
     },
     {
+      "title": "ITZY抵達高雄參加AAA盛典",
+      "description": "粉絲在高雄世運主場館外發放自製應援物，迎接抵台參加AAA的女團ITZY",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=ITZY&serp_type=trends&trend_fbid=1458603969257005"
+    },
+    {
       "title": "馬文君提案刪凍國防預算",
       "description": "國民黨立委馬文君提案刪減與凍結國防經費，強調是為落實監督職責把關採購",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E9%A6%AC%E6%96%87%E5%90%9B&serp_type=trends&trend_fbid=3343537032496406"
-    },
-    {
-      "title": "花蓮縣長驗票首日現選務瑕疵",
-      "description": "花蓮地院展開重新計票，張峻律師指出新城鄉投開票所投票數多於領票數",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%B1%E8%93%AE%E9%A9%97%E7%A5%A8&serp_type=trends&trend_fbid=2311831199382823"
-    },
-    {
-      "title": "巴菲特安詳辭世享壽96歲",
-      "description": "波克夏海瑟威宣布巴菲特於12月1日辭世，各界紛紛悼念這位傳奇股神",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B7%B4%E8%8F%B2%E7%89%B9&serp_type=trends&trend_fbid=1191191083242046"
-    },
-    {
-      "title": "賴廷文醫療募款達標停收",
-      "description": "光德國中為小腦出血學生賴廷文募得2400萬元，宣布達上限即日起停止接受捐款",
-      "count": "555 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B3%B4%E5%BB%B7%E6%96%87&serp_type=trends&trend_fbid=1687317216273966"
+      "link": "https://www.threads.com/search?q=%E9%A6%AC%E6%96%87%E5%90%9B&serp_type=trends&trend_fbid=1171391928613987"
     },
     {
       "title": "攜手BTS柾國推新曲登榜",
@@ -68,28 +68,28 @@
       "link": "https://www.threads.com/search?q=Code%20Kunst&serp_type=trends&trend_fbid=1142664225175565"
     },
     {
+      "title": "花蓮縣長驗票首日現選務瑕疵",
+      "description": "花蓮地院展開重新計票，張峻律師指出新城鄉投開票所投票數多於領票數",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%8A%B1%E8%93%AE%E9%A9%97%E7%A5%A8&serp_type=trends&trend_fbid=2311831199382823"
+    },
+    {
+      "title": "巴菲特安詳辭世享壽96歲",
+      "description": "波克夏海瑟威宣布巴菲特於12月1日辭世，各界紛紛悼念這位傳奇股神",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B7%B4%E8%8F%B2%E7%89%B9&serp_type=trends&trend_fbid=1191191083242046"
+    },
+    {
+      "title": "賴廷文醫療募款達標停收",
+      "description": "光德國中為小腦出血學生賴廷文募得2400萬元，宣布達上限即日起停止接受捐款",
+      "count": "398 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%B3%B4%E5%BB%B7%E6%96%87&serp_type=trends&trend_fbid=1687317216273966"
+    },
+    {
       "title": "白敬亭節目即興說唱回懟范丞丞",
       "description": "白敬亭在《現在就出發》車內與范丞丞互調侃主演新劇，並以幽默說唱即興回應",
-      "count": "286 則貼文",
+      "count": "281 則貼文",
       "link": "https://www.threads.com/search?q=%E7%99%BD%E6%95%AC%E4%BA%AD&serp_type=trends&trend_fbid=1840198567260382"
-    },
-    {
-      "title": "多組韓星抵高雄掀追星潮",
-      "description": "金秀賢與ATEEZ等明星現身高雄街頭與商圈，吸引大批粉絲拍照追星",
-      "count": "30 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9F%93%E6%98%9F%E6%8A%B5%E9%AB%98%E9%9B%84&serp_type=trends&trend_fbid=2310136749532668"
-    },
-    {
-      "title": "拉亞漢堡聯名手標泰茶推新品",
-      "description": "拉亞漢堡推出泰奶乳酪貝果等8款手標泰茶聯名餐點，吸引民眾前往門市嚐鮮",
-      "count": "216 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%8B%89%E4%BA%9E%E6%BC%A2%E5%A0%A1&serp_type=trends&trend_fbid=2293828877830279"
-    },
-    {
-      "title": "顧立雄坦承阿帕契案行政疏失",
-      "description": "國防部長顧立雄表示阿帕契模擬器案有專案疏失將檢討處分，但強調款項屬合法勻支",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%A1%A7%E7%AB%8B%E9%9B%84&serp_type=trends&trend_fbid=1651940669743775"
     }
   ]
 }
