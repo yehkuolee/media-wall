@@ -1,47 +1,65 @@
 {
-  "updated_at": "2026-12-05T15:05:14.644797+08:00",
+  "updated_at": "2026-12-05T16:05:14.508022+08:00",
   "topics": [
     {
       "title": "比特幣重挫跌破4.5萬美元",
       "description": "加密貨幣市場重挫，比特幣一度逼近4.1萬美元，主流幣種同步走低引發大規模爆倉",
-      "count": "8 千則貼文",
+      "count": "9 千則貼文",
       "link": "https://www.threads.com/search?q=%E6%AF%94%E7%89%B9%E5%B9%A3&serp_type=trends&trend_fbid=1373155448118567"
     },
     {
       "title": "周子瑜首度主持AAA盛典",
       "description": "周子瑜現身高雄國家體育場，首度擔任AAA亞洲明星盛典主持人並公開準備畫面",
-      "count": "742 則貼文",
+      "count": "809 則貼文",
       "link": "https://www.threads.com/search?q=%E5%91%A8%E5%AD%90%E7%91%9C&serp_type=trends&trend_fbid=2204537496940616"
+    },
+    {
+      "title": "白沙屯媽祖三峽遶境湧人潮",
+      "description": "白沙屯媽祖前往三峽及北大特區遶境祈福，大批信眾擠爆街頭且影響當地交通",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96&serp_type=trends&trend_fbid=30448818574719411"
     },
     {
       "title": "Google搜尋AI導入新模型",
       "description": "Google搜尋AI模式正式導入Gemini 4 Neon模型，開放訂閱用戶選用",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Google%E6%90%9C%E5%B0%8B&serp_type=trends&trend_fbid=1854550609023507"
+      "count": "987 則貼文",
+      "link": "https://www.threads.com/search?q=Google%E6%90%9C%E5%B0%8B&serp_type=trends&trend_fbid=1701765401648051"
     },
     {
-      "title": "張震嶽演唱會門票開賣",
-      "description": "張震嶽2027台北演唱會門票開售，歌迷紛紛上網求票並互相原價讓票",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E9%9C%87%E5%B6%BD&serp_type=trends&trend_fbid=1632484891959432"
+      "title": "CORTIS出發赴台機場爆推擠",
+      "description": "韓國男團CORTIS前往高雄參加AAA典禮，在機場出發時遭遇大批群眾推擠衝入",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=CORTIS&serp_type=trends&trend_fbid=1411210301091240"
+    },
+    {
+      "title": "BOOKOFF台灣首店開幕",
+      "description": "日本二手店BOOKOFF插旗台北西門町，販售動漫周邊模型並提供收購",
+      "count": "235 則貼文",
+      "link": "https://www.threads.com/search?q=BOOKOFF&serp_type=trends&trend_fbid=1021614607039308"
     },
     {
       "title": "金宣虎現身高雄街頭親切互動",
       "description": "金宣虎出席高雄AAA盛典期間漫步市區與商場，未戴口罩且無隨行保鑣並向民眾親切打招呼",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E5%AE%A3%E8%99%8E&serp_type=trends&trend_fbid=1510370680987638"
+      "link": "https://www.threads.com/search?q=%E9%87%91%E5%AE%A3%E8%99%8E&serp_type=trends&trend_fbid=3077048216027532"
     },
     {
-      "title": "文昌宮線上點燈系統癱瘓",
-      "description": "台北文昌宮點燈系統因流量過大當機，廟方搶修後線上名額已全數額滿",
-      "count": "354 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%96%87%E6%98%8C%E5%AE%AE&serp_type=trends&trend_fbid=2191211024803971"
+      "title": "沈伯洋競總湧現排隊人潮",
+      "description": "競選總部最後週末開放並提供文宣小物，周邊街區一早吸引大批支持者排隊索取",
+      "count": "748 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8&serp_type=trends&trend_fbid=30583913544530926"
     },
     {
-      "title": "BOOKOFF台灣首店西門開幕",
-      "description": "日本二手連鎖品牌BOOKOFF台北西門店開幕，湧現排隊人潮選購二手書籍與動漫周邊",
-      "count": "207 則貼文",
-      "link": "https://www.threads.com/search?q=BOOKOFF&serp_type=trends&trend_fbid=2061492701217126"
+      "title": "張震嶽演唱會門票秒殺",
+      "description": "張震嶽《跟著感覺走》台北演唱會門票開賣迅速售罄，許多歌迷尋求原價讓票與求票",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E9%9C%87%E5%B6%BD&serp_type=trends&trend_fbid=1135725142702159"
+    },
+    {
+      "title": "台鐵電車線斷落善化至永康中斷",
+      "description": "因新市至永康路段電車線脫落，台鐵善化至永康停駛並啟動公路接駁疏運旅客",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5&serp_type=trends&trend_fbid=1189544470703619"
     },
     {
       "title": "G-EIGHT遊戲展湧現人潮",
@@ -50,10 +68,10 @@
       "link": "https://www.threads.com/search?q=G-EIGHT&serp_type=trends&trend_fbid=1167068735897925"
     },
     {
-      "title": "台鐵電車線脫落善化永康停駛",
-      "description": "新市至永康間電車線脫落造成停駛延誤，台鐵已啟動公路接駁車協助疏運旅客",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5&serp_type=trends&trend_fbid=1128704689972108"
+      "title": "夢想音樂節高雄登場",
+      "description": "夢想音樂節在高雄夢時代舉行，華莎、KEY與U:NUS接力開唱",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A4%A2%E6%83%B3%E9%9F%B3%E6%A8%82%E7%AF%80&serp_type=trends&trend_fbid=1135466922658514"
     },
     {
       "title": "總統府年終開放湧排隊人潮",
@@ -62,34 +80,16 @@
       "link": "https://www.threads.com/search?q=%E7%B8%BD%E7%B5%B1%E5%BA%9C&serp_type=trends&trend_fbid=4482314358699061"
     },
     {
-      "title": "白沙屯媽祖赴三峽鶯歌贊境",
-      "description": "白沙屯媽祖展開三峽與鶯歌贊境賜福，吸引大批信眾隨行並排隊鑽轎底",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96&serp_type=trends&trend_fbid=1635796588288116"
-    },
-    {
       "title": "星街彗星台北見面會門票開賣",
       "description": "星街彗星將於台北國際會議中心辦見面會，活動門票開賣吸引大批粉絲熱烈搶購",
-      "count": "122 則貼文",
+      "count": "121 則貼文",
       "link": "https://www.threads.com/search?q=%E6%98%9F%E8%A1%97%E5%BD%97%E6%98%9F&serp_type=trends&trend_fbid=1472684731715655"
     },
     {
-      "title": "沈伯洋競總湧入排隊人潮",
-      "description": "沈伯洋競選總部最後開放週末吸引支持者到場，人潮一路延伸至周邊路段",
-      "count": "634 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8&serp_type=trends&trend_fbid=1165584439502634"
-    },
-    {
-      "title": "娜璉登高雄夢想音樂節繞場",
-      "description": "TWICE成員娜璉登高雄夢想音樂節演出，走入觀眾席近距離與歌迷繞場互動",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A8%9C%E7%92%89&serp_type=trends&trend_fbid=1628403378592492"
-    },
-    {
-      "title": "YOASOBI東京巨蛋開唱",
-      "description": "YOASOBI於東京巨蛋舉行演唱會，吸引大批歌迷到場購買周邊商品與交換扭蛋",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=YOASOBI&serp_type=trends&trend_fbid=1092852873784717"
+      "title": "文昌宮線上點燈系統癱瘓",
+      "description": "台北文昌宮點燈系統因流量過大當機，廟方搶修後線上名額已全數額滿",
+      "count": "362 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%87%E6%98%8C%E5%AE%AE&serp_type=trends&trend_fbid=2191211024803971"
     }
   ]
 }
