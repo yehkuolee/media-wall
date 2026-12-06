@@ -420,8 +420,12 @@ html.mw-dark .st-key-cat_unwritten p { color: #ff7a3d !important; }
 .notify-list { max-height: 360px; overflow-y: auto; border-top: 1px solid rgba(255,255,255,.18); }
 .stMarkdown a.notify-item { display: block; padding: 8px 14px; color: #eeeeee; font-size: .82rem; line-height: 1.5; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.10); }
 .stMarkdown a.notify-item:hover { color: #ffffff; background: rgba(255,255,255,.08); text-decoration: underline; }
+.rv-srcs { padding: 8px 14px 0 14px; font-size: .74rem; color: #a9a6c9; line-height: 1.9; }
+.rv-n { color: #ffffff; background: #e94c15; font-weight: 700; border-radius: 3px; padding: 1px 6px; margin-right: 8px; white-space: nowrap; }
+.stMarkdown a.rv-chip { color: #cfcdea; border: 1px solid rgba(255,255,255,.25); border-radius: 3px; padding: 1px 6px; margin-right: 6px; white-space: nowrap; text-decoration: none; }
+.stMarkdown a.rv-chip:hover { color: #ffffff; border-color: #ffffff; }
 .rv-row { border-bottom: 1px solid rgba(255,255,255,.10); }
-.rv-row a.notify-item.rv-main { border-bottom: none; padding-bottom: 2px; }
+.rv-row a.notify-item.rv-main { border-bottom: none; padding-top: 2px; padding-bottom: 2px; }
 .rv-et { padding: 0 14px 8px 14px; font-size: .78rem; color: #cccccc; }
 .stMarkdown .rv-et a { color: #ffd76a; text-decoration: none; }
 .stMarkdown .rv-et a:hover { text-decoration: underline; }
@@ -1412,27 +1416,67 @@ def _et_verified(title: str) -> bool:
     return any(k.startswith(pre) for k in memo["judged"])
 
 
-def rival_dropdown_html(items: list, et_map: dict) -> str:
-    """競媒推播下拉選單：每則標媒體、時間、ETtoday 有沒有出（有的附標題連結）。HTML 不能縮排或空行。"""
+def merge_rival(items: list) -> list[dict]:
+    """同一件事多家推播合成一則：標題用字相近（不同媒體、共同 2 字詞 ≥4 且重疊 ≥20%，跟話題分群同一套）串成一群。
+    回傳 [{"members": 依推播時間早→晚, "latest": 最新一家的時間}]，新的群在前"""
+    grams = [_grams(x["title"]) for x in items]
+    parent = list(range(len(items)))
+
+    def root(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+    for i in range(len(items)):
+        for j in range(i + 1, len(items)):
+            same_link = items[i]["link"] == items[j]["link"]
+            inter = len(grams[i] & grams[j])
+            if same_link or (items[i]["source"] != items[j]["source"] and inter >= 4 and _overlap(grams[i], grams[j]) >= 0.2):
+                parent[root(i)] = root(j)
+    groups: dict[int, list] = {}
+    for i, x in enumerate(items):
+        groups.setdefault(root(i), []).append(x)
+    floor = datetime.min.replace(tzinfo=TW_TZ)
+    out = []
+    for g in groups.values():
+        key = lambda x: x["pub"] or x["seen"] or floor
+        members, seen_src = [], set()
+        for x in sorted(g, key=key):      # 同一家只留一則
+            if x["source"] not in seen_src:
+                seen_src.add(x["source"])
+                members.append(x)
+        out.append({"members": members, "latest": max(key(x) for x in members)})
+    out.sort(key=lambda g: g["latest"], reverse=True)
+    return out
+
+
+def rival_dropdown_html(groups: list, et_map: dict) -> str:
+    """競媒推播下拉選單：同一件事多家合併，標出哪幾家推；ETtoday 有沒有出（有的附標題連結）。HTML 不能縮排或空行。"""
     esc = html_mod.escape
     rows, missing = "", 0
-    for x in items:
-        t = x["pub"] or x["seen"]
-        when = "" if t is None else " " + t.strftime("%H:%M") + ("" if x["pub"] else " 首見")
-        et = et_map.get(x["title"])
+    for g in groups:
+        ms = g["members"]
+        chips = ""
+        for x in ms:
+            t = x["pub"] or x["seen"]
+            when = "" if t is None else " " + t.strftime("%H:%M") + ("" if x["pub"] else " 首見")
+            chips += f'<a class="rv-chip" href="{esc(x["link"])}" target="_blank" rel="noopener">{esc(x["source"])}{when}</a>'
+        head = f'<div class="rv-srcs"><span class="rv-n">{len(ms)} 家推播</span>{chips}</div>'
+        et = next((et_map[x["title"]] for x in ms if et_map.get(x["title"])), None)
         if et:
             st_html = (f'<div class="rv-et"><span class="rv-ok">✅ ET 已出</span> <a href="{esc(et["link"])}" '
                        f'target="_blank" rel="noopener">{esc(et["title"])}</a></div>')
-        elif not _et_verified(x["title"]):
+        elif not all(_et_verified(x["title"]) for x in ms):
             st_html = '<div class="rv-et"><span class="rv-wait">⏳ ET 比對中</span></div>'
         else:
             missing += 1
             st_html = '<div class="rv-et"><span class="rv-no">⚠️ ET 未寫</span></div>'
-        rows += (f'<div class="rv-row"><a class="notify-item rv-main" href="{esc(x["link"])}" target="_blank" rel="noopener">'
-                 f'<span class="notify-src">{esc(x["source"])}{when}</span>{esc(x["title"])}</a>{st_html}</div>')
+        rows += (f'<div class="rv-row">{head}<a class="notify-item rv-main" href="{esc(ms[0]["link"])}" '
+                 f'target="_blank" rel="noopener">{esc(ms[0]["title"])}</a>{st_html}</div>')
+    top = groups[0]["members"][0]
     return ('<details class="notify-dd"><summary>'
-            f'<span class="notify-label">📡 競媒推播（{len(items)}）</span>'
-            f'<span class="notify-latest">ET 未寫 {missing} 則｜{esc(items[0]["source"])}：{esc(items[0]["title"])}</span>'
+            f'<span class="notify-label">📡 競媒推播（{len(groups)}）</span>'
+            f'<span class="notify-latest">ET 未寫 {missing} 則｜{esc(top["source"])}：{esc(top["title"])}</span>'
             '<span class="notify-arrow">▼</span></summary>'
             f'<div class="notify-list">{rows}</div></details>')
 
@@ -1826,7 +1870,7 @@ def main():
         print("notify error:", e)
     try:
         if rival:
-            rival_slot.markdown(rival_dropdown_html(rival, et_all), unsafe_allow_html=True)
+            rival_slot.markdown(rival_dropdown_html(merge_rival(rival), et_all), unsafe_allow_html=True)
     except Exception as e:
         print("rival render error:", e)
 
