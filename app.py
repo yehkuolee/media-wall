@@ -420,6 +420,14 @@ html.mw-dark .st-key-cat_unwritten p { color: #ff7a3d !important; }
 .notify-list { max-height: 360px; overflow-y: auto; border-top: 1px solid rgba(255,255,255,.18); }
 .stMarkdown a.notify-item { display: block; padding: 8px 14px; color: #eeeeee; font-size: .82rem; line-height: 1.5; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.10); }
 .stMarkdown a.notify-item:hover { color: #ffffff; background: rgba(255,255,255,.08); text-decoration: underline; }
+.rv-row { border-bottom: 1px solid rgba(255,255,255,.10); }
+.rv-row a.notify-item.rv-main { border-bottom: none; padding-bottom: 2px; }
+.rv-et { padding: 0 14px 8px 14px; font-size: .78rem; color: #cccccc; }
+.stMarkdown .rv-et a { color: #ffd76a; text-decoration: none; }
+.stMarkdown .rv-et a:hover { text-decoration: underline; }
+.rv-ok { color: #7ee2a0; font-weight: 700; margin-right: 6px; }
+.rv-no { color: #ffb08a; font-weight: 700; }
+.rv-wait { color: #a9a6c9; }
 .notify-src { color: #a9a6c9; margin-right: 8px; white-space: nowrap; }
 
 /* ── Footer ── */
@@ -489,6 +497,7 @@ html.mw-dark .notify-dd { background: #000000; border-top: 1px solid #222222; bo
 html.mw-dark .notify-latest, html.mw-dark .stMarkdown a.notify-item { color: #f5c542; }
 html.mw-dark .stMarkdown a.notify-item:hover { color: #ffd76a; }
 html.mw-dark .notify-list, html.mw-dark .stMarkdown a.notify-item { border-color: #222222; }
+html.mw-dark .rv-row { border-color: #222222; }
 html.mw-dark .notify-src { color: #8a8a8a; }
 html.mw-dark .stMarkdown a.news-title-link, html.mw-dark .stMarkdown a.threads-title, html.mw-dark .stMarkdown a.ptt-title { color: #e6e6e6; }
 html.mw-dark .stMarkdown a.news-title-link:hover, html.mw-dark .stMarkdown a.threads-title:hover, html.mw-dark .stMarkdown a.ptt-title:hover { color: #ff7a3d; }
@@ -638,6 +647,125 @@ def fetch_cna_flash() -> list[dict]:
         with ThreadPoolExecutor(max_workers=5) as ex:
             list(ex.map(_pub, items))
     return items
+
+
+RIVAL_UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
+
+
+@st.cache_resource
+def _rival_seen() -> dict:
+    """所有訪客共用：{連結: (第一次看到的時間, 是否為開機基準)}；沒有發稿時間的媒體（壹蘋、鏡報）拿它當時間；
+    開機後第一次抓到的算基準（真正的上稿時間不明，不顯示、排在後面）；重啟會歸零"""
+    return {}
+
+
+def _hhmm_today(txt: str):
+    """「21:23」→ 今天（台北）21:23；比現在晚代表是昨天的稿"""
+    m = re.match(r"\s*(\d{1,2}):(\d{2})", txt or "")
+    if not m:
+        return None
+    now = datetime.now(TW_TZ)
+    t = now.replace(hour=int(m.group(1)), minute=int(m.group(2)), second=0, microsecond=0)
+    return t - timedelta(days=1) if t > now + timedelta(minutes=5) else t
+
+
+def _rival_ltn() -> list[dict]:   # 自由：首頁「快訊」是 JS 從這支 JSON 載入的
+    out = []
+    for x in requests.get("https://cache.ltn.com.tw/data/getExtra", headers=RIVAL_UA, timeout=8).json().get("extra", []):
+        if "ltn.com.tw/news/" not in x.get("src", ""):   # 排除廣告項
+            continue
+        try:
+            pub = TW_TZ.localize(datetime.strptime(x["viewtime"], "%Y%m%d%H%M%S"))
+        except Exception:
+            pub = None
+        out.append({"title": x["title"].strip(), "link": x["src"], "pub": pub})
+    return out
+
+
+def _rival_soup(url: str) -> BeautifulSoup:
+    return BeautifulSoup(requests.get(url, headers=RIVAL_UA, timeout=10).text, "html.parser")
+
+
+def _rival_udn() -> list[dict]:   # 聯合報：首頁「快訊」（連結帶 from=redpush）
+    out = []
+    for a in _rival_soup("https://udn.com/news/index").select("section.breaking-news__wrapper h2.breaking-news a"):
+        t = a.select_one(".breaking-news__title")
+        tm = a.select_one(".breaking-news__time")
+        out.append({"title": (t or a).get_text(strip=True), "link": a.get("href", ""), "pub": _hhmm_today(tm.get_text() if tm else "")})
+    return out
+
+
+def _rival_ebc() -> list[dict]:   # 東森：首頁「快訊」輪播
+    out = []
+    for a in _rival_soup("https://news.ebc.net.tw/").select("div.news_flash .swiper-slide a"):
+        href = a.get("href", "")
+        if "ebc.net.tw/news/" not in href:   # 排除活動廣告
+            continue
+        tm = a.select_one("time")
+        try:
+            pub = datetime.fromisoformat(tm["datetime"]).astimezone(TW_TZ)
+        except Exception:
+            pub = None
+        out.append({"title": (a.get("title") or a.get_text(strip=True)).strip(), "link": href, "pub": pub})
+    return out
+
+
+def _rival_nextapple() -> list[dict]:   # 壹蘋：首頁 Breaking news 跑馬燈（沒有時間）
+    return [{"title": a.get_text(strip=True), "link": a.get("href", ""), "pub": None}
+            for a in _rival_soup("https://www.nextapple.com/").select("#marquee .swiper-slide a")]
+
+
+def _rival_mirror() -> list[dict]:   # 鏡報：首頁標題列「快訊」（沒有時間）
+    p = _rival_soup("https://www.mirrordaily.news/").find("p", string="快訊")
+    out = []
+    for a in (p.parent.find_all("a") if p and p.parent else []):
+        href = a.get("href", "")
+        out.append({"title": a.get_text(strip=True), "link": "https://www.mirrordaily.news" + href if href.startswith("/") else href, "pub": None})
+    return out
+
+
+def _rival_setn() -> list[dict]:   # 三立：首頁「最新消息」文字輪播，前面是新聞、後面混直播與業配，遇到非新聞連結就停
+    out = []
+    for it in _rival_soup("https://www.setn.com/").select(".breaking_news_swiper .breaking_news_info")[:20]:
+        a = it.select_one("a.breaking_news_text")
+        if not a or "setn.com/news/" not in a.get("href", ""):
+            break
+        tm = it.select_one(".time")
+        out.append({"title": a.get_text(strip=True), "link": a["href"], "pub": _hhmm_today(tm.get_text() if tm else "")})
+    return out[:10]
+
+
+RIVAL_SHOW = 30  # 下拉選單最多列幾則
+RIVAL_SOURCES = {"自由時報": _rival_ltn, "聯合報": _rival_udn, "東森新聞": _rival_ebc,
+                 "壹蘋新聞網": _rival_nextapple, "鏡報": _rival_mirror, "三立新聞": _rival_setn}
+
+
+@st.cache_data(ttl=300, show_spinner=False)
+def fetch_rival_push() -> list[dict]:
+    """競媒首頁的快訊／推播欄位（含中央社紅 bar）：{"source","title","link","pub","seen"}，新的在前。
+    單一媒體壞掉就跳過；沒有發稿時間的用「第一次看到」的時間排序"""
+    jobs = {name: fn for name, fn in RIVAL_SOURCES.items()}
+    jobs["CNA 中央社"] = lambda: fetch_cna_flash()
+    def run(item):
+        name, fn = item
+        try:
+            return [{**x, "source": name} for x in fn() if len(x.get("title", "")) >= 6 and x.get("link", "").startswith("http")]
+        except Exception as e:
+            print("rival error", name, e)
+            return []
+    with ThreadPoolExecutor(max_workers=7) as ex:
+        groups = list(ex.map(run, jobs.items()))
+    seen, now, out = _rival_seen(), datetime.now(TW_TZ), []
+    first_run = not seen
+    for g in groups:
+        for x in g:
+            ts, base = seen.setdefault(x["link"], (now, first_run))
+            x["seen"] = None if (base and not x["pub"]) else ts   # 基準且沒發稿時間：時間不明
+            out.append(x)
+    if len(seen) > 2000:
+        seen.clear()
+    out.sort(key=lambda x: x["pub"] or x["seen"] or datetime.min.replace(tzinfo=TW_TZ), reverse=True)   # 穩定排序：時間不明的留在後面、維持網頁順序
+    return out
 
 
 @st.cache_data(ttl=300, show_spinner=False)
@@ -1275,6 +1403,40 @@ def notify_dropdown_html(items: list) -> str:
             f'<div class="notify-list">{rows}</div></details>')
 
 
+def _et_verified(title: str) -> bool:
+    """這則標題已經被 ETtoday 比對流程（AI 或單則複查）判過；沒判過就不能說「ET 未寫」"""
+    memo = _et_memo()
+    if title in memo.get("check", {}):
+        return True
+    pre = title + "|"
+    return any(k.startswith(pre) for k in memo["judged"])
+
+
+def rival_dropdown_html(items: list, et_map: dict) -> str:
+    """競媒推播下拉選單：每則標媒體、時間、ETtoday 有沒有出（有的附標題連結）。HTML 不能縮排或空行。"""
+    esc = html_mod.escape
+    rows, missing = "", 0
+    for x in items:
+        t = x["pub"] or x["seen"]
+        when = "" if t is None else " " + t.strftime("%H:%M") + ("" if x["pub"] else " 首見")
+        et = et_map.get(x["title"])
+        if et:
+            st_html = (f'<div class="rv-et"><span class="rv-ok">✅ ET 已出</span> <a href="{esc(et["link"])}" '
+                       f'target="_blank" rel="noopener">{esc(et["title"])}</a></div>')
+        elif not _et_verified(x["title"]):
+            st_html = '<div class="rv-et"><span class="rv-wait">⏳ ET 比對中</span></div>'
+        else:
+            missing += 1
+            st_html = '<div class="rv-et"><span class="rv-no">⚠️ ET 未寫</span></div>'
+        rows += (f'<div class="rv-row"><a class="notify-item rv-main" href="{esc(x["link"])}" target="_blank" rel="noopener">'
+                 f'<span class="notify-src">{esc(x["source"])}{when}</span>{esc(x["title"])}</a>{st_html}</div>')
+    return ('<details class="notify-dd"><summary>'
+            f'<span class="notify-label">📡 競媒推播（{len(items)}）</span>'
+            f'<span class="notify-latest">ET 未寫 {missing} 則｜{esc(items[0]["source"])}：{esc(items[0]["title"])}</span>'
+            '<span class="notify-arrow">▼</span></summary>'
+            f'<div class="notify-list">{rows}</div></details>')
+
+
 MASTHEAD_CSS = """
 .mw-header {
     display: flex;
@@ -1479,6 +1641,7 @@ def main():
 
     # ── 通知下拉選單位子：內容＝網頁通知功能的通知（暴衝／ETtoday 未寫…），算完通知再填 ──
     notify_slot = st.empty()
+    rival_slot = st.empty()   # 競媒推播下拉選單：放在網頁通知下方
 
     st.segmented_control("分類", ["全部"] + tp.CATS, key="cat_pick", on_change=_sync_cat_url,
                          format_func=lambda c: c if c == "全部" else f"{tp.CAT_ICON[c]} {c}",
@@ -1635,13 +1798,20 @@ def main():
             </div>""", unsafe_allow_html=True)
 
     # ── 通知規則（純程式比對，不用 AI）：整理事實清單交給瀏覽器端比對、發通知 ──
+    rival, et_all = [], {}
+    try:
+        rival = fetch_rival_push()[:RIVAL_SHOW]
+    except Exception as e:
+        print("rival error:", e)
     try:
         import notify
         facts_topics = [dict(t) for t in category_topics()[:notify.TOPIC_LIMIT] if t["score"] >= notify.TOPIC_FLOOR]
-        if facts_topics:
-            et_map = ettoday_recheck(facts_topics, ettoday_matches([{"title": t["title"], "link": t["link"]} for t in facts_topics]))
-            for t in facts_topics:
-                t["et"] = et_map.get(t["title"])
+        # 話題與競媒推播合在一起比對 ETtoday（AI 有間隔限制，分兩次呼叫第二次會被擋）
+        batch = [{"title": t["title"], "link": t["link"]} for t in facts_topics] + [{"title": x["title"], "link": x["link"]} for x in rival]
+        if batch:
+            et_all = ettoday_recheck(batch, ettoday_matches(batch))
+        for t in facts_topics:
+            t["et"] = et_all.get(t["title"])
         facts = notify.build_facts(detect_surges(), facts_topics, category_topics())
         components.html(notify.script_html(facts), height=0)
         # 下拉選單顯示目前符合通知規則的內容（用預設門檻；個人門檻存在各人瀏覽器，伺服器端看不到）
@@ -1654,6 +1824,11 @@ def main():
             notify_slot.markdown(notify_dropdown_html(alerts[:12]), unsafe_allow_html=True)
     except Exception as e:  # 通知壞了不能拖垮整個網站
         print("notify error:", e)
+    try:
+        if rival:
+            rival_slot.markdown(rival_dropdown_html(rival, et_all), unsafe_allow_html=True)
+    except Exception as e:
+        print("rival render error:", e)
 
     # ── Footer ──────────────────────────────────────────────────
     st.markdown(f"""
