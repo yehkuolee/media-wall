@@ -894,7 +894,9 @@ ET_SEARCH_URL = "https://www.ettoday.net/news_search/doSearch.php"
 ET_HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
 ET_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]
 ET_CHECK_MODELS = ["gemini-3.5-flash", "gemini-flash-latest"] + ET_MODELS  # 單則複查量少，先用判斷力較好的 Flash，塞車再退輕量版
-ET_AI_GAP = 540   # 比找哏 Bot 每 10 分鐘一輪略短，免得差幾毫秒就跳過一輪
+ET_AI_GAP = 180   # 網站 5 分鐘刷新一次，實際約每 5 分鐘問一輪；Bot 與媒體牆共用同一把 Gemini 金鑰，別再縮短
+ET_AI_RETRY = 60  # AI 整個失敗（逾時、塞車）時，1 分鐘後就重試，不要白等一整輪
+ET_BATCH_MAX = 25  # 單次最多送幾則給 AI（太多會逾時）；沒送到的下一輪再判
 ET_NEG_TTL = 1800  # AI 判「沒寫」的 30 分鐘後重問（AI 偶爾漏判，不讓一次「沒有」卡死）
 ET_TEXT_MIN = 0.4
 
@@ -909,7 +911,7 @@ def _et_parse(html: str) -> list[dict]:
     return items
 
 
-@st.cache_data(ttl=600, show_spinner=False)
+@st.cache_data(ttl=180, show_spinner=False)   # ET 剛發的稿最慢 3 分鐘內就看得到（原本 10 分鐘會誤報「未寫」）
 def fetch_ettoday() -> list[dict]:
     """ETtoday 新聞總覽近 30 小時（含星光雲、寵物雲、運動雲等子網站）。
     總覽頁只放最新 100 則，往下捲由 show_roll.php 每次再給 10 則（offset 1 起），一路接到前一天"""
@@ -1050,6 +1052,8 @@ def ettoday_matches(news_list: list) -> dict:
         cands = cands[:10]
         k = n["title"] + "|" + ",".join(c["link"] for c in cands)  # 候選換了（有新稿或搜到東西）才重問
         if k in memo["judged"] and (memo["judged"][k] or time.time() - neg_at.get(k, 0) < ET_NEG_TTL):
+            if words or n["title"] not in memo["words"]:   # 站內搜尋詞都搜過了（或根本沒有詞可搜）才算判完，「未寫」才可信
+                memo.setdefault("done", set()).add(n["title"])
             if memo["judged"][k]:
                 result[n["title"]] = memo["judged"][k]
         elif cands or n["title"] not in memo["words"]:  # 沒候選也要問一次，讓 AI 給搜尋詞
@@ -1057,11 +1061,15 @@ def ettoday_matches(news_list: list) -> dict:
     key = _gemini_key()
     if todo and key and time.time() - memo["last_ai"] >= ET_AI_GAP:
         memo["last_ai"] = time.time()
+        todo = todo[:ET_BATCH_MAX]
         ans = _ask_gemini([(t, c) for t, c, _ in todo], key)
+        if ans is None:
+            memo["last_ai"] = time.time() - ET_AI_GAP + ET_AI_RETRY
         if ans is not None:
             if len(memo["judged"]) > 3000:
                 memo["judged"].clear()
                 memo["words"].clear()
+                memo.get("done", set()).clear()
                 neg_at.clear()
             for i, (title, cands, k) in enumerate(todo, 1):
                 j, words = ans.get(i, (0, []))
@@ -1428,12 +1436,9 @@ def et_line_html(titles: list, et_map: dict):
 
 
 def _et_verified(title: str) -> bool:
-    """這則標題已經被 ETtoday 比對流程（AI 或單則複查）判過；沒判過就不能說「ET 未寫」"""
+    """這則標題已經跑完 ETtoday 比對流程（AI 判過、AI 給的站內搜尋詞也搜過，或單則複查過）；沒跑完就不能說「ET 未寫」"""
     memo = _et_memo()
-    if title in memo.get("check", {}):
-        return True
-    pre = title + "|"
-    return any(k.startswith(pre) for k in memo["judged"])
+    return title in memo.get("check", {}) or title in memo.get("done", ())
 
 
 def merge_rival(items: list) -> list[dict]:
@@ -1864,11 +1869,11 @@ def main():
     try:
         import notify
         facts_topics = [dict(t) for t in category_topics()[:notify.TOPIC_LIMIT] if t["score"] >= notify.TOPIC_FLOOR]
-        # 話題與競媒推播合在一起比對 ETtoday（AI 有間隔限制，分兩次呼叫第二次會被擋）
+        # 競媒推播、暴衝、話題合在一起比對 ETtoday（AI 有間隔限制，分兩次呼叫第二次會被擋）
         surges = detect_surges()
-        batch = ([{"title": t["title"], "link": t["link"]} for t in facts_topics]
-                 + [{"title": f["news"]["title"], "link": f["news"].get("link", "")} for f in surges]   # 暴衝新聞也要標 ET 有沒有出
-                 + [{"title": x["title"], "link": x["link"]} for x in rival])
+        batch = ([{"title": x["title"], "link": x["link"]} for x in rival]   # 競媒推播、暴衝新聞優先（AI 一輪有名額）
+                 + [{"title": f["news"]["title"], "link": f["news"].get("link", "")} for f in surges]
+                 + [{"title": t["title"], "link": t["link"]} for t in facts_topics])
         batch = list({b["title"]: b for b in batch}.values())
         if batch:
             et_all = ettoday_recheck(batch, ettoday_matches(batch))
