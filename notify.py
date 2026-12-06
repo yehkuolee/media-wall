@@ -29,9 +29,10 @@ def _surge_cat(link: str, cat_by_link: dict) -> str:
     return cat_by_link.get(link) or tp._url_cat(link) or ""
 
 
-def build_facts(surges: list, topics: list, all_topics: list | None = None) -> dict:
+def build_facts(surges: list, topics: list, all_topics: list | None = None, rival: list | None = None) -> dict:
     """surges: detect_surges() 的結果；topics: 已經標好 et 的話題清單（依熱度排）；
-    all_topics: 全部話題（用來替暴衝新聞找分類）"""
+    all_topics: 全部話題（用來替暴衝新聞找分類）；
+    rival: 競媒推播（合併後）[{key,title,link,sources,unwritten}]，unwritten＝ETtoday 比對過、確定沒寫"""
     cat_by_link = {}
     for t in (all_topics or topics):
         for l in [{"link": t.get("link")}] + list(t.get("links", [])):
@@ -49,6 +50,7 @@ def build_facts(surges: list, topics: list, all_topics: list | None = None) -> d
              "score": t["score"], "unwritten": not t.get("et"), "cat": t.get("cat", "")}
             for t in topics[:TOPIC_LIMIT] if t["score"] >= TOPIC_FLOOR
         ],
+        "rival": list(rival or []),
     }
 
 
@@ -69,6 +71,7 @@ DEFAULTS = {
     "newTop": {"on": False, "top": 3},
     "multi":  {"on": False, "n": 3},
     "hot":    {"on": False, "minScore": 8},
+    "rival":  {"on": True},     # 競媒推播且 ETtoday 未寫
     "cats":   CATS + [NO_CAT],   # 只通知勾選的分類
 }
 NTFY_URL = "https://ntfy.sh/"
@@ -101,6 +104,10 @@ def evaluate(f: dict, c: dict) -> list:
                             "body": s["title"], "link": s["link"]})
             if t == "multi" and c["multi"]["on"] and x["n"] >= c["multi"]["n"]:
                 out.append({"id": f"multi|{s['key']}", "title": f"📣 {x['n']} 家熱門榜同時上榜", "body": s["title"], "link": s["link"]})
+    for r in f.get("rival", []):
+        if c["rival"]["on"] and r["unwritten"]:
+            out.append({"id": f"rival|{r['key']}", "title": f"📡 競媒推播｜ET 未寫（{'、'.join(r['sources'])}）",
+                        "body": r["title"], "link": r["link"]})
     for t in f.get("topics", []):
         if not ok(t.get("cat")):
             continue

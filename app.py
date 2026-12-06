@@ -1842,9 +1842,10 @@ def main():
             </div>""", unsafe_allow_html=True)
 
     # ── 通知規則（純程式比對，不用 AI）：整理事實清單交給瀏覽器端比對、發通知 ──
-    rival, et_all = [], {}
+    rival, et_all, rival_groups = [], {}, []
     try:
         rival = fetch_rival_push()[:RIVAL_SHOW]
+        rival_groups = merge_rival(rival)
     except Exception as e:
         print("rival error:", e)
     try:
@@ -1856,7 +1857,13 @@ def main():
             et_all = ettoday_recheck(batch, ettoday_matches(batch))
         for t in facts_topics:
             t["et"] = et_all.get(t["title"])
-        facts = notify.build_facts(detect_surges(), facts_topics, category_topics())
+        rival_facts = []   # 競媒推播（合併後）：ET 比對過且確定沒寫的才通知
+        for g in rival_groups:
+            ms = g["members"]
+            done = all(_et_verified(x["title"]) for x in ms) and not any(et_all.get(x["title"]) for x in ms)
+            rival_facts.append({"key": ms[0]["link"], "title": ms[0]["title"], "link": ms[0]["link"],
+                                "sources": [x["source"] for x in ms], "unwritten": done})
+        facts = notify.build_facts(detect_surges(), facts_topics, category_topics(), rival_facts)
         components.html(notify.script_html(facts), height=0)
         # 下拉選單顯示目前符合通知規則的內容（用預設門檻；個人門檻存在各人瀏覽器，伺服器端看不到）
         alerts, seen_ids = [], set()
@@ -1870,7 +1877,7 @@ def main():
         print("notify error:", e)
     try:
         if rival:
-            rival_slot.markdown(rival_dropdown_html(merge_rival(rival), et_all), unsafe_allow_html=True)
+            rival_slot.markdown(rival_dropdown_html(rival_groups, et_all), unsafe_allow_html=True)
     except Exception as e:
         print("rival render error:", e)
 

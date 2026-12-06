@@ -11,6 +11,7 @@
     newTop: { on: false, top: 3 },
     multi:  { on: false, n: 3 },
     hot:    { on: false, minScore: 8 },
+    rival:  { on: true },
   };
   const ls = {
     get(k, d) { try { const v = P.localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
@@ -52,6 +53,9 @@
       if (x.type === "multi" && c.multi.on && x.n >= c.multi.n)
         out.push({ id: "multi|" + s.key, title: `📣 ${x.n} 家熱門榜同時上榜`, body: s.title, link: s.link });
     }
+    for (const r of f.rival || [])
+      if (c.rival.on && r.unwritten)
+        out.push({ id: "rival|" + r.key, title: `📡 競媒推播｜ET 未寫（${r.sources.join("、")}）`, body: r.title, link: r.link });
     for (const t of f.topics || []) {
       if (!ok(t.cat)) continue;
       if (c.hotNo.on && t.unwritten && t.score >= c.hotNo.minScore)
@@ -139,6 +143,7 @@
         <label><input type="checkbox" id="mwn-h" ${c.hotNo.on ? "checked" : ""}> ETtoday 未寫且熱度 ≥ ${num("mwn-hs", c.hotNo.minScore, 4, 30)}</label>
         <label><input type="checkbox" id="mwn-n" ${c.newTop.on ? "checked" : ""}> 空降熱門榜前 ${num("mwn-nt", c.newTop.top, 1, 5)} 名</label>
         <label><input type="checkbox" id="mwn-m" ${c.multi.on ? "checked" : ""}> ${num("mwn-mn", c.multi.n, 3, 8)} 家以上熱門榜同時上榜</label>
+        <label><input type="checkbox" id="mwn-r" ${c.rival.on ? "checked" : ""}> 競媒推播且 ETtoday 未寫</label>
         <label><input type="checkbox" id="mwn-t" ${c.hot.on ? "checked" : ""}> 熱度 ≥ ${num("mwn-ts", c.hot.minScore, 4, 30)}（不管 ETtoday 有沒有寫）</label>
         <hr>
         <div class="sub" style="margin:0 0 2px">只通知這些分類（暴衝新聞若分不出類別，歸在「未分類」）</div>
@@ -159,7 +164,7 @@
       g("mwn-save").onclick = async () => {
         const n = { cats: [...D.querySelectorAll(".mwn-cat")].filter(x => x.checked).map(x => x.value), enabled: g("mwn-en").checked, dailyCap: v("mwn-cap"), quietOn: g("mwn-q").checked, quietFrom: v("mwn-qf"), quietTo: v("mwn-qt"),
           jump: { on: g("mwn-j").checked, within: v("mwn-jw"), minUp: v("mwn-ju") }, hotNo: { on: g("mwn-h").checked, minScore: v("mwn-hs") },
-          newTop: { on: g("mwn-n").checked, top: v("mwn-nt") }, multi: { on: g("mwn-m").checked, n: v("mwn-mn") }, hot: { on: g("mwn-t").checked, minScore: v("mwn-ts") } };
+          newTop: { on: g("mwn-n").checked, top: v("mwn-nt") }, multi: { on: g("mwn-m").checked, n: v("mwn-mn") }, hot: { on: g("mwn-t").checked, minScore: v("mwn-ts") }, rival: { on: g("mwn-r").checked } };
         ls.set(KEY_CFG, n);
         ping(n.enabled);
         ls.set("mw-notify-ping-day", new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10));
