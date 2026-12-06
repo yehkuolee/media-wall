@@ -739,9 +739,16 @@ def _rival_setn() -> list[dict]:   # 三立：首頁「最新消息」文字輪�
     return out[:10]
 
 
+def _rival_chinatimes() -> list[dict]:   # 中時：首頁「快訊」，對一般連線回 403；由舊 MacBook 用瀏覽器抓好放在 push-data 分支（見 chinatimes_scraper.py）
+    d = requests.get("https://raw.githubusercontent.com/yehkuolee/media-wall/push-data/chinatimes_push.json", timeout=8).json()
+    if datetime.now(TW_TZ) - datetime.fromisoformat(d["updated_at"]) > timedelta(minutes=30):
+        return []   # 抓取停了就不要顯示過期的推播
+    return [{"title": x["title"], "link": x["link"], "pub": None, "first_seen": datetime.fromisoformat(x["first_seen"])} for x in d["items"]]
+
+
 RIVAL_SHOW = 30  # 下拉選單最多列幾則
 RIVAL_SOURCES = {"自由時報": _rival_ltn, "聯合報": _rival_udn, "東森新聞": _rival_ebc,
-                 "壹蘋新聞網": _rival_nextapple, "鏡報": _rival_mirror, "三立新聞": _rival_setn}
+                 "壹蘋新聞網": _rival_nextapple, "鏡報": _rival_mirror, "三立新聞": _rival_setn, "中國時報": _rival_chinatimes}
 
 
 @st.cache_data(ttl=300, show_spinner=False)
@@ -764,7 +771,7 @@ def fetch_rival_push() -> list[dict]:
     for g in groups:
         for x in g:
             ts, base = seen.setdefault(x["link"], (now, first_run))
-            x["seen"] = None if (base and not x["pub"]) else ts   # 基準且沒發稿時間：時間不明
+            x["seen"] = x.pop("first_seen", None) or (None if (base and not x["pub"]) else ts)   # 基準且沒發稿時間：時間不明（中時的 first_seen 來自抓取端，可信）
             out.append(x)
     if len(seen) > 2000:
         seen.clear()

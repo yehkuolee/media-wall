@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 舊 MacBook：每 5 分鐘用瀏覽器抓中時首頁「快訊」，推到 push-data 分支給媒體牆讀 -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.lifeos.chinatimes-push</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/yeguoli/LifeOS/media-wall/run_chinatimes.sh</string>
+    </array>
+    <key>StartInterval</key>
+    <integer>300</integer>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/Users/yeguoli/Library/Logs/chinatimes-push.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/yeguoli/Library/Logs/chinatimes-push.err.log</string>
+</dict>
+</plist>
