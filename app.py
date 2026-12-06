@@ -1399,19 +1399,32 @@ def keyword_cloud_html(kws: list[str]) -> str:
     return out
 
 
-def notify_dropdown_html(items: list) -> str:
-    """網頁通知下拉選單：收合時顯示則數＋第一則，點開列出全部。原生 <details>，不用 JS。
+def notify_dropdown_html(items: list, et_map: dict) -> str:
+    """網頁通知下拉選單：收合時顯示則數＋第一則，點開列出全部，每則標 ETtoday 有沒有出。原生 <details>，不用 JS。
     HTML 不能縮排或空行，否則 st.markdown 會當成程式碼區塊。"""
     esc = html_mod.escape
-    rows = "".join(
-        f'<a class="notify-item" href="{esc(n.get("link") or "#")}" target="_blank" rel="noopener">'
-        f'<span class="notify-src">{esc(n["source"])}</span>{esc(n["title"] or "")}</a>'
-        for n in items)
+    rows = ""
+    for n in items:
+        line, _ = et_line_html([n["title"]], et_map)
+        rows += (f'<div class="rv-row"><a class="notify-item rv-main" href="{esc(n.get("link") or "#")}" target="_blank" rel="noopener">'
+                 f'<span class="notify-src">{esc(n["source"])}</span>{esc(n["title"] or "")}</a>{line}</div>')
     return ('<details class="notify-dd"><summary>'
             f'<span class="notify-label">🔔 網頁通知（{len(items)}）</span>'
             f'<span class="notify-latest">{esc(items[0]["title"] or "")}</span>'
             '<span class="notify-arrow">▼</span></summary>'
             f'<div class="notify-list">{rows}</div></details>')
+
+
+def et_line_html(titles: list, et_map: dict):
+    """ETtoday 狀態那一行：任一標題有 ET 稿＝✅已出（附連結）；全部判過沒有＝⚠️未寫；還沒判完＝⏳比對中。回傳 (html, 是否未寫)"""
+    esc = html_mod.escape
+    et = next((et_map[t] for t in titles if et_map.get(t)), None)
+    if et:
+        return (f'<div class="rv-et"><span class="rv-ok">✅ ET 已出</span> <a href="{esc(et["link"])}" '
+                f'target="_blank" rel="noopener">{esc(et["title"])}</a></div>'), False
+    if not all(_et_verified(t) for t in titles):
+        return '<div class="rv-et"><span class="rv-wait">⏳ ET 比對中</span></div>', False
+    return '<div class="rv-et"><span class="rv-no">⚠️ ET 未寫</span></div>', True
 
 
 def _et_verified(title: str) -> bool:
@@ -1469,15 +1482,8 @@ def rival_dropdown_html(groups: list, et_map: dict) -> str:
             when = "" if t is None else " " + t.strftime("%H:%M") + ("" if x["pub"] else " 首見")
             chips += f'<a class="rv-chip" href="{esc(x["link"])}" target="_blank" rel="noopener">{esc(x["source"])}{when}</a>'
         head = f'<div class="rv-srcs"><span class="rv-n">{len(ms)} 家推播</span>{chips}</div>'
-        et = next((et_map[x["title"]] for x in ms if et_map.get(x["title"])), None)
-        if et:
-            st_html = (f'<div class="rv-et"><span class="rv-ok">✅ ET 已出</span> <a href="{esc(et["link"])}" '
-                       f'target="_blank" rel="noopener">{esc(et["title"])}</a></div>')
-        elif not all(_et_verified(x["title"]) for x in ms):
-            st_html = '<div class="rv-et"><span class="rv-wait">⏳ ET 比對中</span></div>'
-        else:
-            missing += 1
-            st_html = '<div class="rv-et"><span class="rv-no">⚠️ ET 未寫</span></div>'
+        st_html, unwritten = et_line_html([x["title"] for x in ms], et_map)
+        missing += unwritten
         rows += (f'<div class="rv-row">{head}<a class="notify-item rv-main" href="{esc(ms[0]["link"])}" '
                  f'target="_blank" rel="noopener">{esc(ms[0]["title"])}</a>{st_html}</div>')
     top = groups[0]["members"][0]
@@ -1859,7 +1865,11 @@ def main():
         import notify
         facts_topics = [dict(t) for t in category_topics()[:notify.TOPIC_LIMIT] if t["score"] >= notify.TOPIC_FLOOR]
         # 話題與競媒推播合在一起比對 ETtoday（AI 有間隔限制，分兩次呼叫第二次會被擋）
-        batch = [{"title": t["title"], "link": t["link"]} for t in facts_topics] + [{"title": x["title"], "link": x["link"]} for x in rival]
+        surges = detect_surges()
+        batch = ([{"title": t["title"], "link": t["link"]} for t in facts_topics]
+                 + [{"title": f["news"]["title"], "link": f["news"].get("link", "")} for f in surges]   # 暴衝新聞也要標 ET 有沒有出
+                 + [{"title": x["title"], "link": x["link"]} for x in rival])
+        batch = list({b["title"]: b for b in batch}.values())
         if batch:
             et_all = ettoday_recheck(batch, ettoday_matches(batch))
         for t in facts_topics:
@@ -1870,7 +1880,7 @@ def main():
             done = all(_et_verified(x["title"]) for x in ms) and not any(et_all.get(x["title"]) for x in ms)
             rival_facts.append({"key": ms[0]["link"], "title": ms[0]["title"], "link": ms[0]["link"],
                                 "sources": [x["source"] for x in ms], "unwritten": done})
-        facts = notify.build_facts(detect_surges(), facts_topics, category_topics(), rival_facts)
+        facts = notify.build_facts(surges, facts_topics, category_topics(), rival_facts)
         components.html(notify.script_html(facts), height=0)
         # 下拉選單顯示目前符合通知規則的內容（用預設門檻；個人門檻存在各人瀏覽器，伺服器端看不到）
         alerts, seen_ids = [], set()
@@ -1879,7 +1889,7 @@ def main():
                 seen_ids.add(a["id"])
                 alerts.append({"title": a["body"], "link": a["link"], "source": a["title"]})
         if alerts:
-            notify_slot.markdown(notify_dropdown_html(alerts[:12]), unsafe_allow_html=True)
+            notify_slot.markdown(notify_dropdown_html(alerts[:12], et_all), unsafe_allow_html=True)
     except Exception as e:  # 通知壞了不能拖垮整個網站
         print("notify error:", e)
     try:
