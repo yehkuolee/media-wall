@@ -897,6 +897,42 @@ ET_CHECK_MODELS = ["gemini-3.5-flash", "gemini-flash-latest"] + ET_MODELS  # 單
 ET_AI_GAP = 300   # 網站 5 分鐘刷新一次，實際約每 5 分鐘問一輪；Bot 與媒體牆共用同一把 Gemini 金鑰，別再縮短
 ET_QUOTA_COOLDOWN = 1800  # 各模型都回 429（額度用完）就暫停 30 分鐘不再問，別一直敲 API
 _et_quota = {"until": 0.0}
+
+
+@st.cache_resource
+def _ai_stats() -> dict:
+    """所有訪客共用：每天（台北日期）問 Gemini 的次數與額度用完（429）的紀錄，用來判斷免費額度夠不夠。
+    只存在記憶體，網站重新部署或重啟就歸零"""
+    return {}
+
+
+def _note_ai(codes: list):
+    """記一次 _ask_gemini：codes＝各模型回的狀態碼（0＝連線錯誤）"""
+    try:
+        now = datetime.now(TW_TZ)
+        d = _ai_stats().setdefault(now.strftime("%m/%d"), {"calls": 0, "ok": 0, "q429": 0, "first429": "", "last429": "", "since": now.strftime("%H:%M")})
+        d["calls"] += 1
+        if 200 in codes:
+            d["ok"] += 1
+        elif codes and all(c == 429 for c in codes):
+            d["q429"] += 1
+            d["first429"] = d["first429"] or now.strftime("%H:%M")
+            d["last429"] = now.strftime("%H:%M")
+    except Exception:
+        pass
+
+
+def ai_stats_html() -> str:
+    """頁尾一行：今天與昨天 AI 比對呼叫次數、額度用完的時間"""
+    st_ = _ai_stats()
+    if not st_:
+        return ""
+    parts = []
+    for day in sorted(st_)[-2:]:
+        d = st_[day]
+        q = f"，額度用完 {d['q429']} 次（{d['first429']}～{d['last429']}）" if d["q429"] else "，沒碰到額度上限"
+        parts.append(f"{day}（{d['since']} 起算）：問 AI {d['calls']} 次、成功 {d['ok']} 次{q}")
+    return "AI 額度紀錄　" + "｜".join(parts)
 ET_AI_RETRY = 60  # AI 整個失敗（逾時、塞車）時，1 分鐘後就重試，不要白等一整輪
 ET_BATCH_MAX = 25  # 單次最多送幾則給 AI（太多會逾時）；沒送到的下一輪再判
 ET_NEG_TTL = 1800  # AI 判「沒寫」的 30 分鐘後重問（AI 偶爾漏判，不讓一次「沒有」卡死）
@@ -1032,6 +1068,7 @@ def _ask_gemini(batch: list, key: str, specific: bool = False):
         except Exception:
             codes.append(0)
             continue
+    _note_ai(codes)
     if codes and all(c == 429 for c in codes):
         _et_quota["until"] = time.time() + ET_QUOTA_COOLDOWN
         print("ET 比對：Gemini 額度用完（429），暫停 30 分鐘", flush=True)
@@ -1930,7 +1967,7 @@ def main():
     <div class="mw-footer">
         資料來源：Google Trends · 中央社即時 · 熱門排行（自由 / Yahoo / 東森 / 壹蘋 / 中時 / 聯合報 / 經濟日報 / 鉅亨 / 三立 / NOWnews / 鏡報 / 鏡週刊 / CTWANT） · PTT &nbsp;｜&nbsp;
         更新時間：{now.strftime('%Y-%m-%d %H:%M:%S')} (台北 UTC+8) &nbsp;｜&nbsp;
-        每 5 分鐘自動刷新
+        每 5 分鐘自動刷新<br>{ai_stats_html()}
     </div>
     """, unsafe_allow_html=True)
 
