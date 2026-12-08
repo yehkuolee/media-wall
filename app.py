@@ -1423,13 +1423,29 @@ def notify_dropdown_html(items: list, et_map: dict) -> str:
             f'<div class="notify-list">{rows}</div></details>')
 
 
-def et_line_html(titles: list, et_map: dict):
+def ettoday_text_match(news_list: list) -> dict:
+    """只用標題字面比對 ET 近 30 小時的稿（不問 AI、不上站內搜尋）：{新聞標題: ET 稿}"""
+    et_grams = [(e, _grams(e["title"])) for e in fetch_ettoday()]
+    out = {}
+    for n in news_list:
+        if "ettoday.net" in (n.get("link") or ""):
+            continue
+        g = _grams(n["title"])
+        best = max(((_overlap(g, eg), e) for e, eg in et_grams), key=lambda x: x[0], default=(0, None))
+        if best[1] and best[0] >= ET_TEXT_MIN:
+            out[n["title"]] = best[1]
+    return out
+
+
+def et_line_html(titles: list, et_map: dict, ai: bool = True):
     """ETtoday 狀態那一行：任一標題有 ET 稿＝✅已出（附連結）；全部判過沒有＝⚠️未寫；還沒判完＝⏳比對中。回傳 (html, 是否未寫)"""
     esc = html_mod.escape
     et = next((et_map[t] for t in titles if et_map.get(t)), None)
     if et:
         return (f'<div class="rv-et"><span class="rv-ok">✅ ET 已出</span> <a href="{esc(et["link"])}" '
                 f'target="_blank" rel="noopener">{esc(et["title"])}</a></div>'), False
+    if not ai:   # 競媒推播只做字面比對（不花 AI 額度）：沒對到不代表 ET 沒寫
+        return '<div class="rv-et"><span class="rv-wait">🔎 ET 標題字面比對未見相似稿</span></div>', False
     if not all(_et_verified(t) for t in titles):
         return '<div class="rv-et"><span class="rv-wait">⏳ ET 比對中</span></div>', False
     return '<div class="rv-et"><span class="rv-no">⚠️ ET 未寫</span></div>', True
@@ -1487,14 +1503,14 @@ def rival_dropdown_html(groups: list, et_map: dict) -> str:
             when = "" if t is None else " " + t.strftime("%H:%M") + ("" if x["pub"] else " 首見")
             chips += f'<a class="rv-chip" href="{esc(x["link"])}" target="_blank" rel="noopener">{esc(x["source"])}{when}</a>'
         head = f'<div class="rv-srcs"><span class="rv-n">{len(ms)} 家推播</span>{chips}</div>'
-        st_html, unwritten = et_line_html([x["title"] for x in ms], et_map)
-        missing += unwritten
+        st_html, _ = et_line_html([x["title"] for x in ms], et_map, ai=False)
+        missing += any(et_map.get(x["title"]) for x in ms)
         rows += (f'<div class="rv-row">{head}<a class="notify-item rv-main" href="{esc(ms[0]["link"])}" '
                  f'target="_blank" rel="noopener">{esc(ms[0]["title"])}</a>{st_html}</div>')
     top = groups[0]["members"][0]
     return ('<details class="notify-dd"><summary>'
             f'<span class="notify-label">📡 競媒推播（{len(groups)}）</span>'
-            f'<span class="notify-latest">ET 未寫 {missing} 則｜{esc(top["source"])}：{esc(top["title"])}</span>'
+            f'<span class="notify-latest">字面比對 ET 已出 {missing} 則｜{esc(top["source"])}：{esc(top["title"])}</span>'
             '<span class="notify-arrow">▼</span></summary>'
             f'<div class="notify-list">{rows}</div></details>')
 
@@ -1871,20 +1887,15 @@ def main():
         facts_topics = [dict(t) for t in category_topics()[:notify.TOPIC_LIMIT] if t["score"] >= notify.TOPIC_FLOOR]
         # 競媒推播、暴衝、話題合在一起比對 ETtoday（AI 有間隔限制，分兩次呼叫第二次會被擋）
         surges = detect_surges()
-        batch = ([{"title": x["title"], "link": x["link"]} for x in rival]   # 競媒推播、暴衝新聞優先（AI 一輪有名額）
-                 + [{"title": f["news"]["title"], "link": f["news"].get("link", "")} for f in surges]
+        # 競媒推播不進 AI 比對（省額度，只做字面比對顯示）；暴衝新聞優先（AI 一輪有名額）
+        batch = ([{"title": f["news"]["title"], "link": f["news"].get("link", "")} for f in surges]
                  + [{"title": t["title"], "link": t["link"]} for t in facts_topics])
         batch = list({b["title"]: b for b in batch}.values())
         if batch:
             et_all = ettoday_recheck(batch, ettoday_matches(batch))
         for t in facts_topics:
             t["et"] = et_all.get(t["title"])
-        rival_facts = []   # 競媒推播（合併後）：ET 比對過且確定沒寫的才通知
-        for g in rival_groups:
-            ms = g["members"]
-            done = all(_et_verified(x["title"]) for x in ms) and not any(et_all.get(x["title"]) for x in ms)
-            rival_facts.append({"key": ms[0]["link"], "title": ms[0]["title"], "link": ms[0]["link"],
-                                "sources": [x["source"] for x in ms], "unwritten": done})
+        rival_facts = []   # 競媒推播只顯示，不判「ET 未寫」所以不發通知
         facts = notify.build_facts(surges, facts_topics, category_topics(), rival_facts)
         components.html(notify.script_html(facts), height=0)
         # 下拉選單顯示目前符合通知規則的內容（用預設門檻；個人門檻存在各人瀏覽器，伺服器端看不到）
@@ -1899,7 +1910,8 @@ def main():
         print("notify error:", e)
     try:
         if rival:
-            rival_slot.markdown(rival_dropdown_html(rival_groups, et_all), unsafe_allow_html=True)
+            rival_et = ettoday_text_match([{"title": x["title"], "link": x["link"]} for x in rival])
+            rival_slot.markdown(rival_dropdown_html(rival_groups, {**rival_et, **{k: v for k, v in et_all.items() if v}}), unsafe_allow_html=True)
     except Exception as e:
         print("rival render error:", e)
 
