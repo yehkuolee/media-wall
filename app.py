@@ -894,7 +894,9 @@ ET_SEARCH_URL = "https://www.ettoday.net/news_search/doSearch.php"
 ET_HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
 ET_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]
 ET_CHECK_MODELS = ["gemini-3.5-flash", "gemini-flash-latest"] + ET_MODELS  # 單則複查量少，先用判斷力較好的 Flash，塞車再退輕量版
-ET_AI_GAP = 180   # 網站 5 分鐘刷新一次，實際約每 5 分鐘問一輪；Bot 與媒體牆共用同一把 Gemini 金鑰，別再縮短
+ET_AI_GAP = 300   # 網站 5 分鐘刷新一次，實際約每 5 分鐘問一輪；Bot 與媒體牆共用同一把 Gemini 金鑰，別再縮短
+ET_QUOTA_COOLDOWN = 1800  # 各模型都回 429（額度用完）就暫停 30 分鐘不再問，別一直敲 API
+_et_quota = {"until": 0.0}
 ET_AI_RETRY = 60  # AI 整個失敗（逾時、塞車）時，1 分鐘後就重試，不要白等一整輪
 ET_BATCH_MAX = 25  # 單次最多送幾則給 AI（太多會逾時）；沒送到的下一輪再判
 ET_NEG_TTL = 1800  # AI 判「沒寫」的 30 分鐘後重問（AI 偶爾漏判，不讓一次「沒有」卡死）
@@ -1013,18 +1015,26 @@ def _ask_gemini(batch: list, key: str, specific: bool = False):
                                      "news": {"type": "INTEGER"}, "match": {"type": "INTEGER"},
                                      "words": {"type": "ARRAY", "items": {"type": "STRING"}}},
                                      "required": ["news", "match", "words"]}}}}
+    if time.time() < _et_quota["until"]:
+        return None
+    codes = []
     for model in ET_CHECK_MODELS if specific else ET_MODELS:
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                               headers={"x-goog-api-key": key}, json=body,
                               timeout=15 if "lite" not in model else 40)  # Flash 塞車時會卡很久，早點換輕量版
+            codes.append(r.status_code)
             if r.status_code != 200:
                 continue
             arr = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
             return {int(x["news"]): (int(x["match"]), [re.sub(r"\s+", "", w) for w in x.get("words", []) if w.strip()][:4 if specific else 2])
                     for x in arr}
         except Exception:
+            codes.append(0)
             continue
+    if codes and all(c == 429 for c in codes):
+        _et_quota["until"] = time.time() + ET_QUOTA_COOLDOWN
+        print("ET 比對：Gemini 額度用完（429），暫停 30 分鐘", flush=True)
     return None
 
 
