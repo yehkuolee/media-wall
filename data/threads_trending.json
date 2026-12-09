@@ -1,11 +1,23 @@
 {
-  "updated_at": "2026-12-09T22:05:13.663643+08:00",
+  "updated_at": "2026-12-09T23:05:12.592720+08:00",
   "topics": [
     {
-      "title": "蔣萬安致電網紅張老大音檔曝光",
-      "description": "蔣萬安否認選後致電感謝網紅，但網路流傳其親自致電張老大道謝的影音檔案",
+      "title": "蔣萬安否認選後致電感謝網紅",
+      "description": "針對選後致電名嘴與網紅的傳聞，台北市長蔣萬安表示不知從何而來",
       "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=1151538801204892"
+      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=2432826284123755"
+    },
+    {
+      "title": "八炯發布統戰紀錄片",
+      "description": "紀錄片公開施芊妘臥底調查，揭露以申辦身分證與借貸對台滲透內幕",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%85%AB%E7%82%AF&serp_type=trends&trend_fbid=1140149135304782"
+    },
+    {
+      "title": "輝達將交季報盤前股價急拉",
+      "description": "市場傳出輝達10-Q季報即將提交且內容無虞，激勵美股盤前與台指期夜盤急拉",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%BC%9D%E9%81%94&serp_type=trends&trend_fbid=1176249328290850"
     },
     {
       "title": "新北食品廠房現鼠糞與咬痕",
@@ -14,10 +26,52 @@
       "link": "https://www.threads.com/search?q=%E6%96%B0%E5%8C%97%E9%A3%9F%E5%93%81&serp_type=trends&trend_fbid=4258814454253806"
     },
     {
-      "title": "蕭敬騰現身王品尾牙壓軸獻唱",
-      "description": "歌手蕭敬騰擔任王品集團尾牙壓軸嘉賓，登台獻唱《皮囊》等多首歌曲並與員工熱情互動",
-      "count": "430 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%95%AD%E6%95%AC%E9%A8%B0&serp_type=trends&trend_fbid=1753605313036491"
+      "title": "王品尾牙邀蕭敬騰壓軸演出",
+      "description": "王品集團舉辦尾牙邀蕭敬騰壓軸演出，董事長陳正輝宣布年終獎金加碼至1.5個月",
+      "count": "490 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%93%81%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=1468980531880830"
+    },
+    {
+      "title": "沈伯洋直播展示動漫遊戲收藏",
+      "description": "立委沈伯洋在直播中暢談ACG作品與日語發音，公開展示龐大漫畫與遊戲收藏",
+      "count": "6 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1645921779897799"
+    },
+    {
+      "title": "崔始源現身台北會粉絲",
+      "description": "崔始源造訪台北伯朗咖啡與噶瑪蘭大樓，親自開車並與守候粉絲合影",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B4%94%E5%A7%8B%E6%BA%90&serp_type=trends&trend_fbid=3560095630831756"
+    },
+    {
+      "title": "宋雨琦悼念紐約遇害華裔廚師",
+      "description": "宋雨琦發文哀悼紐約地鐵遇害的華裔廚師梁傑財，向家屬致意並呼籲安全與尊重",
+      "count": "280 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%AE%8B%E9%9B%A8%E7%90%A6&serp_type=trends&trend_fbid=1892425001941688"
+    },
+    {
+      "title": "《雲初令》愛奇藝正式開播",
+      "description": "虞書欣與張雲龍主演的古裝劇《雲初令》於愛奇藝開播，重生復仇劇情獲得觀眾好評",
+      "count": "298 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E9%9B%B2%E5%88%9D%E4%BB%A4%E3%80%8B&serp_type=trends&trend_fbid=1620177533126581"
+    },
+    {
+      "title": "韓國鐵盒咖啡糖空盒成手機支架",
+      "description": "韓國鐵盒咖啡糖掀起代購潮，其滑蓋空盒還能吸附於手機背面充當支架",
+      "count": "",
+      "link": "https://www.threads.com/search?q=%E9%9F%93%E5%9C%8B%E9%90%B5%E7%9B%92%E5%92%96%E5%95%A1%E7%B3%96&serp_type=trends&trend_fbid=1744672077316963"
+    },
+    {
+      "title": "丁輝人開箱扭蛋見模型能打開",
+      "description": "丁輝人在影片中開箱扭蛋，發現抽到的迷你模型竟能打開並展現又驚又喜的模樣",
+      "count": "240 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%81%E8%BC%9D%E4%BA%BA&serp_type=trends&trend_fbid=2028284957853576"
+    },
+    {
+      "title": "金宣虎高胤禎出席高雄AAA",
+      "description": "主演韓劇《愛情怎麼翻譯？》的金宣虎與高胤禎出席高雄AAA盛典並雙雙獲獎",
+      "count": "",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E5%AE%A3%E8%99%8E%E8%88%87%E9%AB%98%E8%83%A4%E7%A6%8E&serp_type=trends&trend_fbid=1871504273983634"
     },
     {
       "title": "滅火器高雄巨蛋演唱會將登場",
@@ -26,70 +80,16 @@
       "link": "https://www.threads.com/search?q=%E6%BB%85%E7%81%AB%E5%99%A8&serp_type=trends&trend_fbid=958686860660438"
     },
     {
-      "title": "PLAVE周邊開賣付款異常秒殺",
-      "description": "VLAST開賣PLAVE周邊突取消虛擬帳號且刷卡出錯，熱門商品數分鐘售罄",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=PLAVE&serp_type=trends&trend_fbid=1051104438032168"
-    },
-    {
-      "title": "韓國鐵盒咖啡糖掀代購熱潮",
-      "description": "韓國鐵盒咖啡糖具備精緻包裝與特殊開蓋，鐵盒還能兼作手機支架",
-      "count": "17 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%90%B5%E7%9B%92%E5%92%96%E5%95%A1%E7%B3%96&serp_type=trends&trend_fbid=1145788748446951"
-    },
-    {
-      "title": "許昕停球神技震驚IShowSpeed",
-      "description": "許昕在直播中伸拍將高空下墜的桌球穩穩接停，精湛控球手感讓IShowSpeed當場震驚",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=IShowSpeed&serp_type=trends&trend_fbid=1631041661594970"
-    },
-    {
-      "title": "高中學測第四次北模舉行",
-      "description": "第四次學測模擬考登場，考生與教育帳號分享試題詳解並分析數A與國寫考題",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8C%97%E6%A8%A1&serp_type=trends&trend_fbid=1485622923777118"
-    },
-    {
-      "title": "沈伯洋書單帶動閱讀器選購",
-      "description": "沈伯洋推薦書單帶動買氣，HyRead與讀墨等電子書閱讀器品牌成為選購焦點",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9B%BB%E5%AD%90%E6%9B%B8%E9%96%B1%E8%AE%80%E5%99%A8&serp_type=trends&trend_fbid=2254408458455238"
-    },
-    {
       "title": "台中國際插畫博覽會12月登場",
       "description": "台中國際插畫博覽會12月24日開展，創作者陸續公布攤位與限定周邊",
-      "count": "139 則貼文",
+      "count": "142 則貼文",
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%9C%8B%E9%9A%9B%E6%8F%92%E7%95%AB%E5%8D%9A%E8%A6%BD%E6%9C%83&serp_type=trends&trend_fbid=2451182685629865"
-    },
-    {
-      "title": "丁輝人拍片體驗玩扭蛋",
-      "description": "丁輝人在新影片中體驗抽扭蛋，經歷失敗與成功並對能打開的玩具展現驚喜模樣",
-      "count": "215 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%B8%81%E8%BC%9D%E4%BA%BA&serp_type=trends&trend_fbid=2574291609713697"
     },
     {
       "title": "丸久小山園補貨開放寄送台灣",
       "description": "日本抹茶丸久小山園推出聖誕限定款，官方網站同步補貨並開放寄送台灣",
-      "count": "105 則貼文",
+      "count": "104 則貼文",
       "link": "https://www.threads.com/search?q=%E4%B8%B8%E4%B9%85%E5%B0%8F%E5%B1%B1%E5%9C%92&serp_type=trends&trend_fbid=1846816263114769"
-    },
-    {
-      "title": "輝達迎10-Q季報申報截止日",
-      "description": "輝達延期後的季報申報日到期，申報進展消息帶動美股盤前與台指期波動",
-      "count": "8 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%BC%9D%E9%81%94&serp_type=trends&trend_fbid=1128691489938210"
-    },
-    {
-      "title": "吳乃仁提1.8億還款計畫",
-      "description": "台糖收到吳乃仁賠償還款信函但內容不明確，現正持續協商並將於明年董事會討論",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%90%B3%E4%B9%83%E4%BB%81&serp_type=trends&trend_fbid=1665040558446448"
-    },
-    {
-      "title": "崔始源穿平價服飾現身台北",
-      "description": "Super Junior崔始源親自駕車前往台北金車大樓，穿著平價服飾與粉絲赴約",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B4%94%E5%A7%8B%E6%BA%90&serp_type=trends&trend_fbid=1013711421285142"
     }
   ]
 }
