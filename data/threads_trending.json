@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-09T19:05:15.962475+08:00",
+  "updated_at": "2026-12-09T20:05:20.406718+08:00",
   "topics": [
-    {
-      "title": "沈伯洋書單掀閱讀器選購潮",
-      "description": "沈伯洋推薦書單帶動閱讀器選購潮，讀者聚焦比較HyRead與讀墨等機型借閱功能",
-      "count": "752 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%9B%B8%E5%96%AE&serp_type=trends&trend_fbid=1219882740370133"
-    },
     {
       "title": "蔣萬安否認選後致電感謝網紅",
       "description": "台北市長蔣萬安公開否認選後致電感謝網紅張老大，強調評論應本於事實",
@@ -14,58 +8,64 @@
       "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=1788133172243708"
     },
     {
+      "title": "北模國寫以耳蟲現象入題",
+      "description": "北北基第四次模擬考國寫以耳蟲為題幹，考生發揮記憶裡的旋律並融入流行歌曲",
+      "count": "83 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8C%97%E6%A8%A1%E5%9C%8B%E5%AF%AB&serp_type=trends&trend_fbid=2413022692566226"
+    },
+    {
+      "title": "沈伯洋作客《現在宅知道》",
+      "description": "節目《現在宅知道》在雙平台直播，邀請沈伯洋與六嘆及鳥屎等人同台",
+      "count": "559 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8F%BE%E5%9C%A8%E5%AE%85%E7%9F%A5%E9%81%93&serp_type=trends&trend_fbid=1475567647301549"
+    },
+    {
+      "title": "韓國鐵盒咖啡糖掀代購熱潮",
+      "description": "韓國鐵盒咖啡糖具備精緻包裝與特殊開蓋，鐵盒還能兼作手機支架",
+      "count": "16 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%90%B5%E7%9B%92%E5%92%96%E5%95%A1%E7%B3%96&serp_type=trends&trend_fbid=1144847964843805"
+    },
+    {
+      "title": "高嘉瑜笑稱收贊助算表演費",
+      "description": "候任台北市議員高嘉瑜在政論節目中幽默表示，就職前收到的直播贊助頂多算表演費",
+      "count": "692 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%AB%98%E5%98%89%E7%91%9C&serp_type=trends&trend_fbid=1196272136164558"
+    },
+    {
       "title": "高雄跨年晚會公布卡司",
       "description": "演出陣容包含日本樂團FLOW與TRASH合作，以及Ozone等團體",
-      "count": "736 則貼文",
+      "count": "742 則貼文",
       "link": "https://www.threads.com/search?q=%E9%AB%98%E9%9B%84%E8%B7%A8%E5%B9%B4&serp_type=trends&trend_fbid=1518471503680493"
     },
     {
-      "title": "郭哲榮自嘲後預言台股大反攻",
-      "description": "台股重挫之際分析師郭哲榮在節目自嘲整組壞掉，隨後仍樂觀表示股市將迎來大反攻",
-      "count": "242 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%83%AD%E5%93%B2%E6%A6%AE&serp_type=trends&trend_fbid=1693703169057184"
+      "title": "郭哲榮稱錢沒有不見安撫投資人",
+      "description": "面對台股大盤重挫震盪，分析師郭哲榮提出錢沒有不見說法，並提及先前五萬點雞排賭約",
+      "count": "269 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%83%AD%E5%93%B2%E6%A6%AE&serp_type=trends&trend_fbid=29535161519473005"
     },
     {
-      "title": "VLAST周邊開賣異常遭投訴",
-      "description": "PLAVE周邊開賣時取消虛擬帳戶且海外信用卡無法結帳，配額不均引發粉絲投訴",
+      "title": "聯準會將公布FOMC利率決議",
+      "description": "市場預期升息1碼至4.25%，聯準會即將公布最新利率決議與點陣圖",
+      "count": "6 千則貼文",
+      "link": "https://www.threads.com/search?q=FOMC&serp_type=trends&trend_fbid=1638921537986624"
+    },
+    {
+      "title": "皮克敏手遊推神秘洞窟玩法",
+      "description": "《Pikmin Bloom》推出神秘洞窟玩法，玩家可派遣隊伍深入地底對戰生物並尋寶",
+      "count": "60 則貼文",
+      "link": "https://www.threads.com/search?q=Pikmin%20Bloom&serp_type=trends&trend_fbid=1187816960351254"
+    },
+    {
+      "title": "GANADI首爾推郵差快閃店",
+      "description": "韓國角色GANADI於首爾開設郵差主題快閃店，推出娃娃與吊飾等周邊",
+      "count": "147 則貼文",
+      "link": "https://www.threads.com/search?q=GANADI&serp_type=trends&trend_fbid=1931085154546578"
+    },
+    {
+      "title": "PLAVE周邊開賣付款異常秒殺",
+      "description": "VLAST開賣PLAVE周邊突取消虛擬帳號且刷卡出錯，熱門商品數分鐘售罄",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=VLAST&serp_type=trends&trend_fbid=29713501468246560"
-    },
-    {
-      "title": "CFO公布新賽季完整陣容",
-      "description": "中信飛牡蠣簽下1Jiang與HongSuo，連同回歸選手補齊新賽季名單",
-      "count": "",
-      "link": "https://www.threads.com/search?q=%E4%B8%AD%E4%BF%A1%E9%A3%9B%E7%89%A1%E8%A0%A3&serp_type=trends&trend_fbid=1732198165188973"
-    },
-    {
-      "title": "梁傑財紐約地鐵遭圍毆傷重不治",
-      "description": "華裔廚師梁傑財在布魯克林地鐵遭青少年攻擊頭部，搶救多日後宣告不治",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A2%81%E5%82%91%E8%B2%A1&serp_type=trends&trend_fbid=1369224518569617"
-    },
-    {
-      "title": "PLAKORO玩家自製配件",
-      "description": "寶可夢桌遊PLAKORO吸引玩家入坑，許多人透過3D列印製作收納盒與骰塔等配件",
-      "count": "104 則貼文",
-      "link": "https://www.threads.com/search?q=PLAKORO&serp_type=trends&trend_fbid=3583720691810171"
-    },
-    {
-      "title": "黃偉哲執政八年施政成果公布",
-      "description": "臺南市研考會公布黃偉哲任內完成逾370項建設，前瞻計畫完工率達96%",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%81%89%E5%93%B2&serp_type=trends&trend_fbid=1483072030619409"
-    },
-    {
-      "title": "高嘉瑜節目自稱歌手",
-      "description": "高嘉瑜在《狠狠抖內幕》中表示自己頂多算歌手，並在現場暢談歌喉與演唱魅力",
-      "count": "603 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%AB%98%E5%98%89%E7%91%9C&serp_type=trends&trend_fbid=1529915119008682"
-    },
-    {
-      "title": "青山新品芭樂釋迦春青開賣售罄",
-      "description": "青山推出新品芭樂釋迦春青並祭出優惠，吸引民眾搶購致多間門市售罄",
-      "count": "219 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%AD%E6%A8%82%E9%87%8B%E8%BF%A6%E6%98%A5%E9%9D%92&serp_type=trends&trend_fbid=29610899865212704"
+      "link": "https://www.threads.com/search?q=PLAVE&serp_type=trends&trend_fbid=1723135022751610"
     },
     {
       "title": "學測第四次北模數A試題釋出",
@@ -74,22 +74,22 @@
       "link": "https://www.threads.com/search?q=%E5%8C%97%E6%A8%A1%E6%95%B8A&serp_type=trends&trend_fbid=1562771572298435"
     },
     {
-      "title": "緒方惠美轉發涉台留言致謝",
-      "description": "日本聲優緒方惠美轉發宣稱台灣親中反中各半的留言並表達感謝，遭指脫離民意現況",
-      "count": "571 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%B7%92%E6%96%B9%E6%83%A0%E7%BE%8E&serp_type=trends&trend_fbid=1037927486022481"
+      "title": "崔始源穿平價衣現身台北",
+      "description": "崔始源自駕現身台北金車大樓與咖啡館，休閒穿搭帶動粉絲搶購同款平價服飾",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B4%94%E5%A7%8B%E6%BA%90&serp_type=trends&trend_fbid=1717100443090949"
     },
     {
-      "title": "真航空駕駛艙爆衝突停飛機師",
-      "description": "真航空台北飛釜山班機在降落前發生駕駛艙肢體衝突，已將涉事機師停飛並展開調查",
-      "count": "387 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9C%9F%E8%88%AA%E7%A9%BA&serp_type=trends&trend_fbid=1657371691973181"
+      "title": "許昕展吸球神技驚呆Speed",
+      "description": "IShowSpeed在上海與許昕切磋桌球，許昕以拍面穩穩吸停高空墜球展現精湛球感",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=IShowSpeed&serp_type=trends&trend_fbid=29249076461431020"
     },
     {
-      "title": "雀巢公開能恩奶粉SGS檢驗報告",
-      "description": "台灣雀巢發布聲明並出示SGS檢驗報告，強調在台奶粉皆合格且未進口問題產品",
-      "count": "141 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9B%80%E5%B7%A2%E8%83%BD%E6%81%A9%E5%A5%B6%E7%B2%89&serp_type=trends&trend_fbid=1804567120760840"
+      "title": "緒方惠美刪文並向台灣粉絲致歉",
+      "description": "日本聲優緒方惠美刪除評高市早苗政策貼文，以中文向台灣粉絲致歉並說明立場",
+      "count": "517 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B7%92%E6%96%B9%E6%83%A0%E7%BE%8E&serp_type=trends&trend_fbid=1669125894701761"
     }
   ]
 }
