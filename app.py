@@ -106,6 +106,7 @@ SCRAPED_SOURCES = {
         "limit": 30,
         "strip_time": False,
         "base_url": "https://www.setn.com",
+        "max_id_gap": 5000,   # 三立流水號約每天 500 號，差 5000 號＝約 10 天前的舊稿
     },
     "NOWnews": {   # 今日新聞「熱門」頁；標題在 aria-label，頁首輪播 5 則＋熱門列表
         "url": "https://www.nownews.com/hotnews/",
@@ -594,6 +595,13 @@ def fetch_scraped_news() -> list[dict]:
                     count += 1
                     if count >= cfg["limit"]:
                         break
+            if cfg.get("max_id_gap"):   # 熱門榜混入舊稿（12/8 三立榜上有 9 月的新聞）：網址流水號比榜上最大的小太多＝舊稿，剔除
+                ids = {it["link"]: int(m.group(1)) for it in items if it["source"] == source
+                       and (m := re.search(r"/news/(\d+)", it["link"]))}
+                if ids:
+                    floor = max(ids.values()) - cfg["max_id_gap"]
+                    items = [it for it in items if it["source"] != source or ids.get(it["link"], floor) >= floor]
+                    count = sum(1 for it in items if it["source"] == source)
         except Exception:
             count = 0
         if count < 5 and cfg.get("rss_fallback"):
