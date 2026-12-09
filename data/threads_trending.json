@@ -1,29 +1,53 @@
 {
-  "updated_at": "2026-12-10T06:05:12.013178+08:00",
+  "updated_at": "2026-12-10T07:05:12.683335+08:00",
   "topics": [
+    {
+      "title": "聯準會全票通過升息1碼",
+      "description": "美國聯準會調升基準利率至4.25%，點陣圖顯示2027年預估將再升息",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%81%AF%E6%BA%96%E6%9C%83&serp_type=trends&trend_fbid=3100431580298348"
+    },
+    {
+      "title": "Meta在台開放AI助理Muse",
+      "description": "使用者無需跨區VPN即可在雙平台下載Muse，註冊兌換邀請碼可獲代幣獎勵",
+      "count": "745 則貼文",
+      "link": "https://www.threads.com/search?q=Muse%20from%20Meta&serp_type=trends&trend_fbid=1164815916195505"
+    },
+    {
+      "title": "張禹宣控蔣萬安知情抹黃謠言",
+      "description": "張禹宣稱蔣萬安知情抹黃沈伯洋謠言，蔣萬安則回應不知說法從何而來",
+      "count": "772 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E7%A6%B9%E5%AE%A3&serp_type=trends&trend_fbid=1663304425491707"
+    },
+    {
+      "title": "Karina亮相聖誕造型",
+      "description": "aespa成員Karina展現節慶裝扮，粉絲站同步推出立牌與明信片等聖誕套組預購",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=Karina&serp_type=trends&trend_fbid=1182486610787240"
+    },
+    {
+      "title": "張忠謀不認同台積電是矽盾",
+      "description": "台積電創辦人張忠謀受訪指出海外設廠因缺電，且美廠生產成本為台灣兩倍",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E5%BF%A0%E8%AC%80&serp_type=trends&trend_fbid=2916524275415713"
+    },
     {
       "title": "台股跌343點成交量急縮",
       "description": "在聯準會決策與台積電除息前夕，台股收跌343點且成交量創今年次低",
-      "count": "2 萬則貼文",
+      "count": "3 萬則貼文",
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E8%82%A1&serp_type=trends&trend_fbid=3025528534446612"
     },
     {
-      "title": "陳之漢稱台灣人從小吃豬肉酥",
-      "description": "針對陳之漢直播稱台灣人吃豬肉酥長大，民眾表示在台生活數十年未曾聽聞",
-      "count": "365 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E4%B9%8B%E6%BC%A2&serp_type=trends&trend_fbid=1643408840186251"
+      "title": "AAA亞洲明星盛典在高雄登場",
+      "description": "2026年AAA亞洲明星盛典於高雄國家體育場舉行，集結眾多歌手與演員亮相演出",
+      "count": "55 則貼文",
+      "link": "https://www.threads.com/search?q=AAA%E4%BA%9E%E6%B4%B2%E6%98%8E%E6%98%9F%E7%9B%9B%E5%85%B8&serp_type=trends&trend_fbid=1107451252345518"
     },
     {
-      "title": "蔣萬安駁斥張禹宣致謝指控",
-      "description": "針對張禹宣指控選後致電網紅致謝，台北市長蔣萬安表示不知說法從何而來並強調應本於事實",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=2697726324011249"
-    },
-    {
-      "title": "八炯紀錄片揭統戰滲透手法",
-      "description": "八炯與施芊妘發布調查紀錄片，揭露中國代辦集團以辦證與免還貸款利誘控制台灣人",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%AB%E7%82%AF&serp_type=trends&trend_fbid=1245588728050027"
+      "title": "王品集團席開850桌辦尾牙",
+      "description": "王品集團在台中國際會展中心舉辦尾牙，席開850桌並邀請蕭敬騰等歌手演出",
+      "count": "588 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%93%81%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=1442928328051132"
     },
     {
       "title": "黃山料推新書《請允許一切發生》",
@@ -32,64 +56,40 @@
       "link": "https://www.threads.com/search?q=%E9%BB%83%E5%B1%B1%E6%96%99&serp_type=trends&trend_fbid=2755986874852955"
     },
     {
-      "title": "寶可夢Plakoro掀熱潮",
-      "description": "寶可夢骰子桌遊Plakoro熱銷，玩家除對戰外亦以3D列印自製配件",
-      "count": "100 則貼文",
-      "link": "https://www.threads.com/search?q=Plakoro&serp_type=trends&trend_fbid=1668157084762784"
+      "title": "寧藝卓悼遇害廚師籲反仇亞",
+      "description": "韓國女團aespa成員寧藝卓悼念紐約遇害廚師梁傑財，公開呼籲停止仇恨亞裔",
+      "count": "759 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%AF%A7%E8%97%9D%E5%8D%93&serp_type=trends&trend_fbid=1168699702273610"
     },
     {
-      "title": "王品集團席開850桌辦尾牙",
-      "description": "王品集團在台中國際會展中心舉辦尾牙，席開850桌並邀請蕭敬騰等歌手演出",
-      "count": "591 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%93%81%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=1442928328051132"
+      "title": "王鴻薇丈夫遭指任新同盟會職務",
+      "description": "立委王鴻薇丈夫陶允正被指擔任新同盟會分會長，該組織以促進國家統一為宗旨",
+      "count": "7 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E9%B4%BB%E8%96%87&serp_type=trends&trend_fbid=2918227858577394"
     },
     {
-      "title": "AAA亞洲明星盛典登場",
-      "description": "AAA頒獎典禮登場，子瑜與池昌旭擔綱主持，ATEEZ與NMIXX帶來現場演出",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=AAA&serp_type=trends&trend_fbid=1156690437283847"
+      "title": "國防部開放教召查詢網站塞車",
+      "description": "後備軍人網路服務臺湧入人潮連線逾時，國防部宣布2027年起教召改為14天",
+      "count": "507 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%95%99%E8%82%B2%E5%8F%AC%E9%9B%86&serp_type=trends&trend_fbid=1131891506349120"
     },
     {
-      "title": "丁輝人開箱扭蛋展現逗趣反應",
-      "description": "MAMAMOO丁輝人開箱微縮模型玩具，驚訝睜大雙眼並做出可愛到昏倒的反應",
-      "count": "284 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%B8%81%E8%BC%9D%E4%BA%BA&serp_type=trends&trend_fbid=2314013906666249"
+      "title": "八炯發布紀錄片揭統戰滲透",
+      "description": "八炯公開化妝師施芊妘臥底蒐證內容，揭露代辦集團誘騙台灣民眾申辦中國身分證",
+      "count": "6 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%85%AB%E7%82%AF&serp_type=trends&trend_fbid=2220914548774291"
     },
     {
-      "title": "教召查詢開放系統一度塞車",
-      "description": "國防部開放116年度教召線上查詢致系統塞車，並宣布新制度改為1年1次14天",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%95%99%E5%8F%AC%E6%9F%A5%E8%A9%A2&serp_type=trends&trend_fbid=1197122472737046"
-    },
-    {
-      "title": "緒方惠美刪除貼文並發文致歉",
-      "description": "緒方惠美提及高市早苗外交政策與台灣相關言論，隨後刪除貼文並再度發文致歉",
-      "count": "412 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%B7%92%E6%96%B9%E6%83%A0%E7%BE%8E&serp_type=trends&trend_fbid=1858632781850393"
+      "title": "台中國際插畫博覽會12月登場",
+      "description": "2026台中國際插畫博覽會12月24日登場，創作者陸續公開攤位與限定新品",
+      "count": "143 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%9C%8B%E9%9A%9B%E6%8F%92%E7%95%AB%E5%8D%9A%E8%A6%BD%E6%9C%83&serp_type=trends&trend_fbid=3539041396295755"
     },
     {
       "title": "皇馬歐冠半場4比2領先兵工廠",
       "description": "皇家馬德里在歐冠上半場靠姆巴佩梅開二度等攻勢，以4比2領先兵工廠",
-      "count": "166 則貼文",
+      "count": "179 則貼文",
       "link": "https://www.threads.com/search?q=%E7%9A%87%E5%AE%B6%E9%A6%AC%E5%BE%B7%E9%87%8C&serp_type=trends&trend_fbid=1576359847878282"
-    },
-    {
-      "title": "林昀儒惜敗張本智和無緣八強",
-      "description": "林昀儒在WTT香港年終賽苦戰七局，決勝局以16比18不敵張本智和，無緣男單八強",
-      "count": "414 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9E%97%E6%98%80%E5%84%92&serp_type=trends&trend_fbid=1472311578303386"
-    },
-    {
-      "title": "國民黨支持者籲鄭麗文請辭下台",
-      "description": "九合一選後部分支持者以整合不力為由，要求國民黨主席鄭麗文負起責任請辭下台",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%84%AD%E9%BA%97%E6%96%87&serp_type=trends&trend_fbid=1514062820826506"
-    },
-    {
-      "title": "寧藝卓悼遇害廚師籲反仇亞",
-      "description": "韓國女團aespa成員寧藝卓悼念紐約遇害廚師梁傑財，公開呼籲停止仇恨亞裔",
-      "count": "755 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%AF%A7%E8%97%9D%E5%8D%93&serp_type=trends&trend_fbid=1168699702273610"
     }
   ]
 }
