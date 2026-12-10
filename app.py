@@ -909,6 +909,7 @@ def fetch_muse() -> dict:
 
 def muse_html(data: dict, platforms=("facebook", "instagram")) -> str:
     """左欄 Facebook／Instagram 分頁用：只畫指定平台（Threads 不放，左欄已有 Threads 趨勢）"""
+    import social
     out = ""
     for p in platforms:
         items = [v for v in data.get("items", []) if v["platform"] == p]
