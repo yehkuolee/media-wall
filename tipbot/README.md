@@ -65,3 +65,20 @@ LINE 官方帳號「ETtoday競媒監測器」（@164jhlis，輕用量免費方�
 - 開啟：`tipbot/.env` 加一行 `NTFY_TOPIC=一組難猜的英數字`（等於頻道密碼，**不要進 git**），重開 Bot；手機／電腦裝 ntfy App（或開 https://ntfy.sh/頻道名）訂閱同一個頻道名
 - 改門檻：建立 `tipbot/state/notify_cfg.json`，只寫要改的，例如 `{"hotNo": {"minScore": 7}, "jump": {"on": false}, "dailyCap": 10}`
 - 「ETtoday 未寫」推播前沿用原本的單則複查（Gemini），查不出來就下輪再說；已推紀錄 `tipbot/state/ntfy_sent.json`
+
+## Muse 社群熱門（`POST /api/social-trends`）
+
+Meta Muse 用自訂 API 連接器把 Threads／FB／IG 熱門話題推進來。資料存 `state/muse.json`（原始內容在 `state/muse_raw/`），**不進 git**。程式在 `../social.py`。
+
+- `POST`：Header `X-API-Key` = `MUSE_API_KEY`。成功回 `{"ok": true, "received": N, "stored": M}`；金鑰錯 401，格式錯 400 並指出欄位
+- `GET`：Header `X-API-Key` = `MUSE_READ_KEY`，媒體牆「👥 社群熱門」分頁用
+- 同日、同平台、同話題以最新一次為準；只顯示、計分 24 小時內的
+- 計分：過門檻 +2、跨平台再 +1；Threads 爬蟲算過的同一題不重複計分；只有 Muse 在熱的不會推播
+- 門檻：`.env` 的 `MUSE_MIN_THREADS`（2000）、`MUSE_MIN_FACEBOOK`（500）、`MUSE_MIN_INSTAGRAM`（500）
+- 只有 Muse 在熱的話題分數低，通常排不進 LINE「哏」清單，要看請開媒體牆分頁
+
+### 啟用步驟
+1. `tipbot/.env` 加兩把**不同**的金鑰（各用 `openssl rand -hex 32` 產生）：`MUSE_API_KEY=`、`MUSE_READ_KEY=`
+2. `git pull` 後 `launchctl kickstart -k gui/$(id -u)/com.lifeos.tipbot`
+3. Streamlit Cloud → App settings → Secrets 加 `MUSE_READ_KEY = "..."`
+4. Muse 建連接器：`https://tip.etwriter-ai.com/api/social-trends`，金鑰（`MUSE_API_KEY`）填在安全輸入框

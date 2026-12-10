@@ -14,6 +14,8 @@ from urllib.parse import quote
 
 import requests
 
+import social
+
 log = logging.getLogger("tipbot")
 mw = None  # app.py 模組
 
@@ -65,6 +67,7 @@ def collect() -> list[dict]:
             continue
         sig.append({"kind": "ptt", "title": title, "link": p["url"], "source": "PTT 八卦板", "rank": i,
                     "extra": p["push_num"]})
+    sig += social.signals(mw.fetch_muse())
     return [s for s in sig if s["title"]]
 
 
@@ -89,6 +92,8 @@ def _related(a: dict, b: dict) -> bool:
 
 
 def cluster(sig: list[dict]) -> list[list[dict]]:
+    muse = [s for s in sig if s["kind"] == "muse"]
+    sig = [s for s in sig if s["kind"] != "muse"]
     parent = list(range(len(sig)))
 
     def root(x):
@@ -104,7 +109,7 @@ def cluster(sig: list[dict]) -> list[list[dict]]:
     groups: dict[int, list] = {}
     for i, s in enumerate(sig):
         groups.setdefault(root(i), []).append(s)
-    return list(groups.values())
+    return social.attach(list(groups.values()), muse, mw._grams)
 
 
 def score_topic(members: list[dict], surge_links: dict) -> dict:
@@ -137,10 +142,13 @@ def score_topic(members: list[dict], surge_links: dict) -> dict:
         push = max(m.get("extra", 0) for m in p)
         score += 2 if push >= 50 else 1
         why.append("PTT " + ("爆" if push >= 100 else f"{push} 推"))
+    muse_pts, muse_why = social.score(members)
+    score += muse_pts
+    why += muse_why
     if any(m["kind"] == "latest" for m in members) and not hot:
         why.append("中央社即時")
 
-    order = {"news": 0, "latest": 1, "ptt": 2, "threads": 3, "google": 4}
+    order = {"news": 0, "latest": 1, "ptt": 2, "threads": 3, "google": 4, "muse": 5}
     rep = min(members, key=lambda m: (order[m["kind"]], m["rank"]))
     links, seen = [], set()
     for m in sorted(members, key=lambda m: (order[m["kind"]], m["rank"])):
@@ -148,8 +156,10 @@ def score_topic(members: list[dict], surge_links: dict) -> dict:
             seen.add(m["source"])
             links.append({"source": m["source"], "title": m["title"], "link": m["link"]})
     th = next((m for m in t), None)
+    muse = next((m for m in members if m["kind"] == "muse"), None)
+    desc = th.get("desc", "") if th else muse["desc"] if muse else ""
     return {"title": rep["title"], "link": rep["link"], "score": score, "why": why,
-            "sources": len(hot), "links": links[:3], "threads_desc": th.get("desc", "") if th else "",
+            "sources": len(hot), "links": links[:3], "threads_desc": desc,
             "kinds": sorted({m["kind"] for m in members})}
 
 
@@ -232,7 +242,7 @@ def categorize(topics: list, groups: dict, memo: dict) -> bool:
             continue
         votes = {}
         for m in groups[id(t)]:
-            c = _url_cat(m["link"])
+            c = "" if m["kind"] == "muse" else _url_cat(m["link"])  # 社群貼文網址沒有分類
             if c:
                 votes[c] = votes.get(c, 0) + 1
         if votes:
