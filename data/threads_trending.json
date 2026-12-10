@@ -1,17 +1,59 @@
 {
-  "updated_at": "2026-12-10T14:05:12.280761+08:00",
+  "updated_at": "2026-12-10T15:05:12.274109+08:00",
   "topics": [
+    {
+      "title": "Meta在台推出Muse",
+      "description": "Muse於台灣正式上線，攜手KKday等11家在地業者提供旅遊規劃與商品比價服務",
+      "count": "2 萬則貼文",
+      "link": "https://www.threads.com/search?q=Meta%20Muse&serp_type=trends&trend_fbid=1920335432308142"
+    },
+    {
+      "title": "台灣首度檢出PJ.2.1變異株",
+      "description": "自印尼入境個案確診新冠PJ.2.1變異株，民眾互相提醒戴口罩勤洗手防護",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=PJ.2.1&serp_type=trends&trend_fbid=1848168612942966"
+    },
     {
       "title": "台灣樂高北捷車廂送積木",
       "description": "台灣樂高在板南線列車拉環設置積木聖誕吊卡，供通勤乘客免費領取限量禮物",
-      "count": "106 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E7%81%A3%E6%A8%82%E9%AB%98&serp_type=trends&trend_fbid=1797482774888694"
+      "count": "113 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E7%81%A3%E6%A8%82%E9%AB%98&serp_type=trends&trend_fbid=2154102485230719"
     },
     {
-      "title": "鏈鋸人花束掀送禮風潮",
-      "description": "許多人以《鏈鋸人》為靈感製作主題花束送給伴侶與朋友，創意花藝搭配深受大眾喜愛",
-      "count": "",
-      "link": "https://www.threads.com/search?q=%E9%8F%88%E9%8B%B8%E4%BA%BA%E8%8A%B1%E6%9D%9F&serp_type=trends&trend_fbid=4634160166827146"
+      "title": "BIGBANG高雄加場開放預購",
+      "description": "寬宏售票開放BIGBANG高雄加演場會員預購，各票區陸續釋出助歌迷購得門票",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=BIGBANG&serp_type=trends&trend_fbid=1187869443835927"
+    },
+    {
+      "title": "鄭英耀承諾提教師輕生檢討報告",
+      "description": "因應半年7名教師輕生，教育部長鄭英耀承諾兩週內提檢討報告並研議修法",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%84%AD%E8%8B%B1%E8%80%80&serp_type=trends&trend_fbid=1672555937646531"
+    },
+    {
+      "title": "豐原紅花休旅車違規遭開罰",
+      "description": "車頭掛紅花的休旅車在台中豐原頻繁違規逆向與違停，警方已依法開出多張罰單",
+      "count": "363 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%B1%90%E5%8E%9FNPC&serp_type=trends&trend_fbid=1111337891934961"
+    },
+    {
+      "title": "星巴克推DINOTAENG聯名",
+      "description": "星巴克推出DINOTAENG冬季聯名系列與限定飲品，吸引眾多民眾排隊搶購周邊",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%98%9F%E5%B7%B4%E5%85%8B&serp_type=trends&trend_fbid=1826460115309927"
+    },
+    {
+      "title": "明年度教召開放查詢",
+      "description": "民眾陸續上網確認召集名單，不少人查出需參加14天教召或顯示查無資料",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%95%99%E5%8F%AC%E6%9F%A5%E8%A9%A2&serp_type=trends&trend_fbid=1484235730482016"
+    },
+    {
+      "title": "黃山料推新書《請允許一切發生》",
+      "description": "作家黃山料發表新書《請允許一切發生》，許多讀者摘錄金句分享共鳴並帶動二手書流通",
+      "count": "251 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%AB%8B%E5%85%81%E8%A8%B1%E4%B8%80%E5%88%87%E7%99%BC%E7%94%9F%E3%80%8B&serp_type=trends&trend_fbid=1152285777421123"
     },
     {
       "title": "米津玄師加賣視線不良席",
@@ -20,76 +62,34 @@
       "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1668727924801830"
     },
     {
-      "title": "星巴克推DINOTAENG聯名",
-      "description": "星巴克推出DINOTAENG冬季聯名系列與限定飲品，吸引眾多民眾排隊搶購周邊",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%98%9F%E5%B7%B4%E5%85%8B&serp_type=trends&trend_fbid=2642270696247448"
+      "title": "《沙丘：第三部》首波影評解禁",
+      "description": "《沙丘：第三部》爛番茄開出77%新鮮度創系列最低，預計12月16日在台上映",
+      "count": "401 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8%E3%80%8B&serp_type=trends&trend_fbid=2280831219451132"
     },
     {
-      "title": "黃瀞瑩籲釐清直播抖內規範",
-      "description": "台北市議員黃瀞瑩指出政治人物收受直播抖內處於灰色地帶，要求內政部說明具體規定",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E7%80%9E%E7%91%A9&serp_type=trends&trend_fbid=4599374223636386"
-    },
-    {
-      "title": "雲林縣長選舉進行司法驗票",
-      "description": "雲林縣長選後進行司法驗票程序，劉建國持續走訪各鄉鎮謝票",
-      "count": "190 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89&serp_type=trends&trend_fbid=2340699619996314"
-    },
-    {
-      "title": "Stray Kids大巨蛋開唱",
-      "description": "Stray Kids將於台北大巨蛋舉辦巡演，歌迷積極進行門票轉讓與周邊代購",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=Stray%20Kids&serp_type=trends&trend_fbid=3019517398425996"
-    },
-    {
-      "title": "青山新品芭樂釋迦春青多店售罄",
-      "description": "青山推出冬季新品芭樂釋迦春青，結合釋迦果肉與芭樂汁，12月9日開賣即引發搶購",
-      "count": "441 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%AD%E6%A8%82%E9%87%8B%E8%BF%A6%E6%98%A5%E9%9D%92&serp_type=trends&trend_fbid=1486788430080429"
-    },
-    {
-      "title": "BanG Dream!更正特典設計",
-      "description": "《BanG Dream!》官方就Ave Mujica台北公演特典設計錯誤致歉並更正頁面",
-      "count": "520 則貼文",
-      "link": "https://www.threads.com/search?q=BanG%20Dream!&serp_type=trends&trend_fbid=1780003719738819"
-    },
-    {
-      "title": "輝達正式提交季度財報",
-      "description": "輝達向SEC申報財報且數據不變，黃仁勳年薪降至1美元並提出內控改善",
-      "count": "9 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%BC%9D%E9%81%94&serp_type=trends&trend_fbid=1237305791952600"
-    },
-    {
-      "title": "教召查詢開放湧人潮致卡頓",
-      "description": "國軍開放明年度教召查詢，大批後備軍人湧入網站確認召訓資訊導致系統頻繁卡頓",
-      "count": "337 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%95%99%E5%8F%AC%E6%9F%A5%E8%A9%A2%E7%B3%BB%E7%B5%B1&serp_type=trends&trend_fbid=1830167921555033"
-    },
-    {
-      "title": "黃山料新書掀閱讀熱潮",
-      "description": "作家黃山料推出新書《請允許一切發生》，許多讀者摘錄金句分享心得並尋購閱讀",
-      "count": "249 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%AB%8B%E5%85%81%E8%A8%B1%E4%B8%80%E5%88%87%E7%99%BC%E7%94%9F%E3%80%8B&serp_type=trends&trend_fbid=41598158573104570"
-    },
-    {
-      "title": "卓榮泰對11項法案不予副署",
-      "description": "行政院長卓榮泰對立院通過的11項法案不予副署，涉及是否違憲及立法院倒閣議題",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8D%93%E6%A6%AE%E6%B3%B0&serp_type=trends&trend_fbid=29730026046681068"
-    },
-    {
-      "title": "《沙丘：第三部》影評解禁",
-      "description": "《沙丘：第三部》影評解禁獲新鮮認證，爛番茄評分創系列新低",
-      "count": "424 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8%E3%80%8B&serp_type=trends&trend_fbid=1031749699291620"
+      "title": "林昀儒鄭怡靜挺進WTT四強",
+      "description": "台灣選手林昀儒與鄭怡靜在WTT年終賽擊敗西班牙對手，成功闖進混雙四強",
+      "count": "",
+      "link": "https://www.threads.com/search?q=%E6%9E%97%E6%98%80%E5%84%92%E8%88%87%E9%84%AD%E6%80%A1%E9%9D%9C&serp_type=trends&trend_fbid=1704251438086024"
     },
     {
       "title": "沈伯洋登上《現在宅知道》",
       "description": "沈伯洋在節目《現在宅知道》暢談動漫電玩與經典掌機，吸引逾4萬人同時在線觀看",
       "count": "6 萬則貼文",
       "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2046026616080100"
+    },
+    {
+      "title": "《鏈鋸人 蕾潔篇》推快閃店",
+      "description": "劇場版《鏈鋸人 蕾潔篇》推出快閃店活動，吸引大量人潮排隊購買並交換周邊商品",
+      "count": "88 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E9%8F%88%E9%8B%B8%E4%BA%BA%20%E8%95%BE%E6%BD%94%E7%AF%87%E3%80%8B&serp_type=trends&trend_fbid=1696274285502553"
+    },
+    {
+      "title": "台北國際建材展南港登場",
+      "description": "2026台北國際建築建材暨產品展在南港展覽館展出新建材與智慧衛浴設備",
+      "count": "74 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%BB%BA%E7%AF%89%E5%BB%BA%E6%9D%90%E5%B1%95&serp_type=trends&trend_fbid=1487619110102805"
     }
   ]
 }
