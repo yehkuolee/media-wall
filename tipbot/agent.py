@@ -55,6 +55,10 @@ import topics as tp  # noqa: E402  找哏話題邏輯（跟媒體牆分類分頁
 
 import requests  # noqa: E402
 
+import social  # noqa: E402
+
+mw.fetch_muse = lambda: social.current(STATE)  # Bot 直接讀本機檔；媒體牆才走網址
+
 # ── 設定 ───────────────────────────────────────────────────────────
 PORT = int(os.environ.get("TIPBOT_PORT", "8790"))
 LOOP_EVERY = 600                 # 每 10 分鐘算一次
@@ -66,6 +70,9 @@ LIST_N = 8                       # 回覆清單最多幾則
 WALL_URL = os.environ.get("TIPBOT_WALL_URL", "https://media-wall-kyupypbavjip4jw2tsgida.streamlit.app/")  # 媒體牆網頁版
 SECRET = os.environ.get("LINE_CHANNEL_SECRET", "")
 TOKEN = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN", "")
+MUSE_API_KEY = os.environ.get("MUSE_API_KEY", "")    # Muse 寫入用
+MUSE_READ_KEY = os.environ.get("MUSE_READ_KEY", "")  # 媒體牆讀取用
+MAX_BODY = 1_000_000
 TZ = mw.TW_TZ
 
 log = logging.getLogger("tipbot")
@@ -106,9 +113,16 @@ def build_tips() -> dict:
     by_threads = {m["title"]: t for t, g in pairs for m in g if m["kind"] == "threads"}
     th = mw.fetch_threads_trending()
     th_items = [x for x in th.get("topics", [])[:15] if x.get("title")]
+    # Muse 話題：串進話題的沿用該話題的比對，沒排進前 50 的另外比對
+    by_muse = {(m["platform"], m["title"]): t for t, g in pairs for m in g if m["kind"] == "muse"}
+    in_news = {(m["platform"], m["title"]) for t, g in pairs for m in g
+               if m["kind"] == "muse" and any(x["kind"] in ("news", "latest") for x in g)}
+    muse_items = mw.fetch_muse()["items"]
+    extra = [{"title": x["title"], "link": x.get("link", "")} for x in th_items if x["title"] not in by_threads]
+    extra += [{"title": v["topic"], "link": v["posts"][0]["url"]} for v in muse_items
+              if (v["platform"], v["topic"]) not in by_muse]
     et = mw.ettoday_matches([{"title": t["title"], "link": t["link"]} for t in topics]
-                            + [{"title": x["title"], "link": x.get("link", "")} for x in th_items
-                               if x["title"] not in by_threads])
+                            + list({x["title"]: x for x in extra}.values()))
     for t in topics:
         m = et.get(t["title"])
         t["et"] = {"title": m["title"], "link": m["link"]} if m else None
@@ -120,7 +134,14 @@ def build_tips() -> dict:
                         "count": _threads_count(x.get("count", "")), "link": x.get("link", ""),
                         "cat": t.get("cat", "") if t else "",
                         "et": t["et"] if t else ({"title": m["title"], "link": m["link"]} if m else None)})
-    data = {"updated_at": now().isoformat(), "topics": topics,
+    muse_status = {}  # 給媒體牆的 GET：每個 Muse 話題 ETtoday 寫了沒、競媒熱門榜有沒有
+    for v in muse_items:
+        k = (v["platform"], v["topic"])
+        t = by_muse.get(k)
+        m = t["et"] if t else et.get(v["topic"])
+        muse_status["|".join(k)] = {"et": {"title": m["title"], "link": m["link"]} if m else None,
+                                    "in_news": k in in_news}
+    data = {"muse": muse_status, "updated_at": now().isoformat(), "topics": topics,
             "threads": threads, "threads_at": th.get("updated_at"),
             "surges": [{"title": s["news"]["title"], "link": s["news"].get("link"), "reasons": s["reasons"],
                         "et": (lambda m: {"title": m["title"], "link": m["link"]} if m else None)(
@@ -626,6 +647,19 @@ def verify(body: bytes, sig: str) -> bool:
     return hmac.compare_digest(mac, sig or "")
 
 
+def key_ok(given, expected: str) -> bool:
+    return bool(expected) and hmac.compare_digest((given or "").encode(), expected.encode())
+
+
+def muse_view() -> dict:
+    """媒體牆讀的內容：話題＋最近一輪的 ETtoday 比對（剛收到、還沒比對的沒有 et 欄位）"""
+    data = social.current(STATE)
+    status = _read("latest.json", {}).get("muse", {})
+    for v in data["items"]:
+        v.update(status.get(f"{v['platform']}|{v['topic']}", {}))
+    return data
+
+
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -638,7 +672,43 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(b)
 
+    def _json(self, code, data):
+        b = json.dumps(data, ensure_ascii=False).encode()
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(b)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(b)
+
+    def _social_post(self):
+        if not key_ok(self.headers.get("X-API-Key"), MUSE_API_KEY):
+            log.warning("social-trends：X-API-Key 不對，拒絕")
+            return self._json(401, {"ok": False, "error": "X-API-Key 錯誤"})
+        try:
+            size = int(self.headers.get("Content-Length", 0) or 0)
+            if not 0 < size <= MAX_BODY:
+                return self._json(400, {"ok": False, "error": "內容是空的或超過 1 MB"})
+            payload = json.loads(self.rfile.read(size))
+        except ValueError:
+            return self._json(400, {"ok": False, "error": "不是合法的 JSON"})
+        err = social.validate(payload)
+        if err:
+            log.warning("social-trends 格式不合：%s", err)
+            return self._json(400, {"ok": False, "error": err})
+        try:
+            received, stored = social.ingest(payload, STATE)
+        except Exception:
+            log.error(traceback.format_exc())
+            return self._json(500, {"ok": False, "error": "存檔失敗"})
+        log.info("social-trends 收到 %d 則、存入 %d 則", received, stored)
+        self._json(200, {"ok": True, "received": received, "stored": stored})
+
     def do_GET(self):
+        if self.path.split("?")[0] == "/api/social-trends":
+            if not key_ok(self.headers.get("X-API-Key"), MUSE_READ_KEY):
+                return self._json(401, {"ok": False, "error": "X-API-Key 錯誤"})
+            return self._json(200, muse_view())
         if self.path.split("?")[0] in ("/skill", "/skill.zip"):
             try:
                 b = skill_zip()
@@ -654,6 +724,8 @@ class Handler(BaseHTTPRequestHandler):
         self._send(200, "tipbot ok")
 
     def do_POST(self):
+        if self.path.split("?")[0] == "/api/social-trends":  # 用自己的金鑰，不走 LINE 簽章
+            return self._social_post()
         body = self.rfile.read(int(self.headers.get("Content-Length", 0) or 0))
         if not verify(body, self.headers.get("X-Line-Signature")):
             log.warning("簽章不符，拒絕")

@@ -888,6 +888,58 @@ def fetch_threads_trending() -> dict:
         return {"updated_at": None, "topics": []}
 
 
+# ── Muse 社群熱門（資料在舊機 tipbot，不進公開 repo）───────────────
+MUSE_URL = os.environ.get("MUSE_URL", "https://tip.etwriter-ai.com/api/social-trends")
+MUSE_TAB = "社群"
+
+
+@st.cache_data(ttl=300, show_spinner=False)
+def fetch_muse() -> dict:
+    """金鑰放 Streamlit Secrets 的 MUSE_READ_KEY；沒設定或舊機連不上就回空的"""
+    try:
+        key = st.secrets.get("MUSE_READ_KEY", "")
+        if key:
+            r = requests.get(MUSE_URL, headers={"X-API-Key": key}, timeout=8)
+            r.raise_for_status()
+            return r.json()
+    except Exception as e:
+        print("muse error:", type(e).__name__)
+    return {"items": [], "received_at": None}
+
+
+def muse_html(data: dict) -> str:
+    import social
+    heads = {"threads": "Threads 熱門榜（via Muse）", "facebook": "Muse 動態消息｜FB",
+             "instagram": "Muse 動態消息｜IG"}
+    out = ""
+    for p in social.PLATFORMS:
+        items = [v for v in data.get("items", []) if v["platform"] == p]
+        if not items:
+            continue
+        out += f'<div class="sec-title">{heads[p]}</div>'
+        if p != "threads":
+            out += '<div class="topic-desc">依該帳號追蹤對象歸納，不代表全平台聲量</div>'
+        for i, v in enumerate(items, 1):
+            if "et" not in v:
+                et_html = '<span class="topic-why">ETtoday比對中</span>'
+            elif v["et"]:
+                et_html = et_tag_html(v["et"]).removeprefix(" · ")
+            else:
+                et_html = '<span class="et-no">ETtoday未寫</span>'
+            early = "et" in v and not v["et"] and not v["media_covered"] and not v.get("in_news")
+            why = "｜".join(x for x in (social.heat_text(v), "低熱度" if v["low"] else "",
+                                       "🌱 社群先熱" if early else "") if x)
+            links = "".join(f'<a href="{html_mod.escape(x["url"])}" target="_blank" rel="noopener">'
+                            f'{html_mod.escape(x["author"] or "原始貼文")}</a>' for x in v["posts"])
+            out += (f'<div class="news-card"><div class="news-rank {rank_class(i - 1)}">{i}</div><div class="news-body">'
+                    f'<a class="news-title-link" href="{html_mod.escape(v["posts"][0]["url"])}" target="_blank" rel="noopener">'
+                    f'{html_mod.escape(v["topic"])}</a>'
+                    f'<div class="topic-why">{html_mod.escape(why)}</div>'
+                    f'<div class="topic-desc">{html_mod.escape(v["summary"])}</div>'
+                    f'<div class="news-meta"><span class="topic-links">{links}</span> · {et_html}</div></div></div>')
+    return out
+
+
 # ── ETtoday 交叉比對 ───────────────────────────────────────────────
 # Top 15 每則去找 ETtoday 有沒有相關新聞，標「ETtoday相關」附網址：
 # 1. 候選：ETtoday 新聞總覽近 30 小時標題用字最像的 5 則，加上 ETtoday 站內搜尋的結果
@@ -1763,11 +1815,12 @@ def main():
     import topics as tp
     if "cat_pick" not in st.session_state:  # 第一次進來照網址；之後照分頁按鈕
         q = st.query_params.get("cat", "")
-        st.session_state.cat_pick = q if q in tp.CATS else "全部"
+        st.session_state.cat_pick = q if q in tp.CATS + [MUSE_TAB] else "全部"
         st.session_state.cat_unwritten = st.query_params.get("et", "") == "未寫"
     selected_cat = st.session_state.cat_pick if st.session_state.cat_pick in tp.CATS else ""
     only_unwritten = bool(selected_cat) and st.session_state.get("cat_unwritten", False)
-    if selected_cat:
+    show_muse = st.session_state.cat_pick == MUSE_TAB
+    if selected_cat or show_muse:
         selected_src = ""
     threads_topics = threads_data.get("topics", [])
     threads_updated = threads_data.get("updated_at")
@@ -1776,8 +1829,8 @@ def main():
     notify_slot = st.empty()
     rival_slot = st.empty()   # 競媒推播下拉選單：放在網頁通知下方
 
-    st.segmented_control("分類", ["全部"] + tp.CATS, key="cat_pick", on_change=_sync_cat_url,
-                         format_func=lambda c: c if c == "全部" else f"{tp.CAT_ICON[c]} {c}",
+    st.segmented_control("分類", ["全部"] + tp.CATS + [MUSE_TAB], key="cat_pick", on_change=_sync_cat_url,
+                         format_func=lambda c: c if c == "全部" else "👥 社群熱門" if c == MUSE_TAB else f"{tp.CAT_ICON[c]} {c}",
                          label_visibility="collapsed")
 
     # ── Main 3 columns ───────────────────────────────────────────
@@ -1814,7 +1867,14 @@ def main():
     # ── CENTER ──
     with center:
         record_ranks(all_news)
-        if selected_cat:
+        if show_muse:
+            muse = fetch_muse()
+            if muse.get("items"):
+                st.caption("Muse（AI）整理，摘要可能有誤，引用前請點原始貼文查證")
+                st.markdown(muse_html(muse), unsafe_allow_html=True)
+            else:
+                st.markdown('<div class="surge-empty">目前沒有社群熱門資料</div>', unsafe_allow_html=True)
+        elif selected_cat:
             with st.spinner("整理分類話題中..."):
                 cat_all = [dict(t) for t in category_topics() if t.get("cat") == selected_cat]
                 et_map = ettoday_matches([{"title": t["title"], "link": t["link"]} for t in cat_all])
