@@ -1,17 +1,11 @@
 {
-  "updated_at": "2026-12-10T17:05:18.625064+08:00",
+  "updated_at": "2026-12-10T18:05:19.930206+08:00",
   "topics": [
     {
-      "title": "Meta在台推出Muse",
-      "description": "Meta個人AI代理Muse在台推出，攜手KKday等品牌提供跨平台比價與行程規劃服務",
-      "count": "2 萬則貼文",
-      "link": "https://www.threads.com/search?q=Meta%20Muse&serp_type=trends&trend_fbid=1399463952109023"
-    },
-    {
-      "title": "台中捷運涉採購弊案檢調查辦",
-      "description": "檢調查辦台中捷運北屯機廠採購案，釐清耗材提早更換及舊品疑遭變賣等檢舉內容",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B&serp_type=trends&trend_fbid=1148753538072927"
+      "title": "台中永興街民宅火警撲滅",
+      "description": "台中北區永興街民宅10日上午發生火警，警消迅速撲滅且現場無人傷亡",
+      "count": "",
+      "link": "https://www.threads.com/search?q=%E6%B0%B8%E8%88%88%E8%A1%97%E7%81%AB%E8%AD%A6&serp_type=trends&trend_fbid=2382590872309236"
     },
     {
       "title": "張善政任用佀廣洋為青諮委員",
@@ -20,76 +14,82 @@
       "link": "https://www.threads.com/search?q=%E5%BC%B5%E5%96%84%E6%94%BF&serp_type=trends&trend_fbid=1643222017844362"
     },
     {
-      "title": "台灣首度檢出PJ.2.1變異株",
-      "description": "自印尼入境個案確診新冠PJ.2.1變異株，民眾互相提醒戴口罩勤洗手防護",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=PJ.2.1&serp_type=trends&trend_fbid=1622044689727021"
+      "title": "Meta在台開放Muse信箱",
+      "description": "Meta個人AI助理Muse在台灣開放，用戶搶先註冊專屬Muse Mail信箱鎖定帳號",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Muse%20Mail&serp_type=trends&trend_fbid=2101246633918571"
+    },
+    {
+      "title": "檢調查中捷採購弊案",
+      "description": "台中捷運傳出耗材提早替換等採購弊案疑雲，檢調已介入調卷調查",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B&serp_type=trends&trend_fbid=2641563776268368"
     },
     {
       "title": "陳以信指立委收抖內不合適",
       "description": "陳以信在節目指沈伯洋收抖內不合適，面對同黨立委亦收贊助時稱「不要為難我」",
-      "count": "773 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E4%BB%A5%E4%BF%A1&serp_type=trends&trend_fbid=1181984047629110"
+      "count": "852 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%B3%E4%BB%A5%E4%BF%A1&serp_type=trends&trend_fbid=1926789798510448"
     },
     {
-      "title": "Stray Kids大巨蛋開唱",
-      "description": "韓國男團Stray Kids將於12月12日登台北大巨蛋開唱，歌迷備應援小物交換",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=Stray%20Kids&serp_type=trends&trend_fbid=988170050760844"
+      "title": "青山芭樂釋迦春青開賣售罄",
+      "description": "手搖飲青山推出冬季新品芭樂釋迦春青，融合果肉與茶湯，吸引民眾排隊搶購",
+      "count": "483 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%8A%AD%E6%A8%82%E9%87%8B%E8%BF%A6%E6%98%A5%E9%9D%92&serp_type=trends&trend_fbid=2588212528357944"
     },
     {
-      "title": "政府規劃兒少月領5千津貼",
-      "description": "政府擬提供未滿18歲每月5000元成長津貼，大學生期盼補助擴大納入青年族群",
-      "count": "32 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%92%E5%B0%91%E6%88%90%E9%95%B7%E6%B4%A5%E8%B2%BC&serp_type=trends&trend_fbid=1502321905332438"
+      "title": "高雄發放2027年曆迅速被搶空",
+      "description": "高雄市府開放索取2027年水果月曆與手繪年曆，各行政中心及區公所湧現排隊人潮",
+      "count": "225 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%AB%98%E9%9B%84%E5%B9%B4%E6%9B%86&serp_type=trends&trend_fbid=1487690030224313"
     },
     {
-      "title": "鄭英耀承諾提教師輕生檢討報告",
-      "description": "因應半年7名教師輕生，教育部長鄭英耀承諾兩週內提檢討報告並研議修法",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%84%AD%E8%8B%B1%E8%80%80&serp_type=trends&trend_fbid=1709278424164097"
-    },
-    {
-      "title": "文總推出民主台灣紀念徽章",
-      "description": "文化總會推出紀念徽章並開放線上預訂與現場扭蛋，吸引民眾排隊收集",
-      "count": "88 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B0%91%E4%B8%BB%E5%8F%B0%E7%81%A3%E7%B4%80%E5%BF%B5%E5%BE%BD%E7%AB%A0&serp_type=trends&trend_fbid=4127935644169282"
-    },
-    {
-      "title": "沈伯洋上《現在宅知道》聊動漫",
-      "description": "立法委員沈伯洋在《現在宅知道》直播中分享動漫收藏與經典ACG作品回憶",
+      "title": "沈伯洋登節目暢談動漫經歷",
+      "description": "立委沈伯洋受邀登上網路節目《現在宅知道》，大聊過往動漫收藏與電玩話題",
       "count": "5 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2392096718282000"
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1674291674185702"
     },
     {
-      "title": "Suica卡面更新企鵝消失",
-      "description": "日本交通卡Suica更新Apple錢包卡面，原有的企鵝吉祥物轉為素面設計",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Suica&serp_type=trends&trend_fbid=2129847690982730"
-    },
-    {
-      "title": "青山芭樂釋迦春青熱銷售罄",
-      "description": "青山推出結合釋迦與芭樂汁的新品芭樂釋迦春青，在多間門市掀起排隊搶購潮",
-      "count": "460 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%AD%E6%A8%82%E9%87%8B%E8%BF%A6%E6%98%A5%E9%9D%92&serp_type=trends&trend_fbid=1153324190785305"
-    },
-    {
-      "title": "粉絲推張凌赫生日應援物",
-      "description": "為慶祝張凌赫12月30日生日，粉絲製作桌曆與杯套等應援物開放領取",
-      "count": "783 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E5%87%8C%E8%B5%AB&serp_type=trends&trend_fbid=1156497167277052"
+      "title": "教召查詢系統開放湧人潮卡頓",
+      "description": "國防部開放教召查詢後湧入大量後備軍人，導致系統一度卡頓並顯示維護畫面",
+      "count": "234 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%95%99%E5%8F%AC%E6%9F%A5%E8%A9%A2%E7%B3%BB%E7%B5%B1&serp_type=trends&trend_fbid=1477290014500599"
     },
     {
       "title": "台中違停車輛被稱豐原NPC",
       "description": "車牌CFS-9379車輛在台中豐原及潭子頻繁違規停放，遭拖吊領回後仍持續違規",
-      "count": "326 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B1%90%E5%8E%9FNPC&serp_type=trends&trend_fbid=29961721580117837"
+      "count": "267 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%B1%90%E5%8E%9FNPC&serp_type=trends&trend_fbid=1843563970185518"
+    },
+    {
+      "title": "HYBE快閃店高雄夢時代登場",
+      "description": "HOLIDAY HOUSE快閃店開賣旗下藝人年曆，吸引大批粉絲排隊領號碼牌搶購",
+      "count": "78 則貼文",
+      "link": "https://www.threads.com/search?q=HYBE%E5%BF%AB%E9%96%83%E5%BA%97&serp_type=trends&trend_fbid=1532994862220377"
     },
     {
       "title": "味全龍放棄魔神龍優先議約權",
-      "description": "味全龍依約向聯盟提出放棄洋投魔神龍優先議約權，使其成為自由球員",
-      "count": "324 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%91%B3%E5%85%A8%E9%BE%8D&serp_type=trends&trend_fbid=29349305774762843"
+      "description": "依合約約定使魔神龍成自由球員，味全龍表示將持續評估戰力並保有合作可能",
+      "count": "329 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%91%B3%E5%85%A8%E9%BE%8D&serp_type=trends&trend_fbid=1567860581769665"
+    },
+    {
+      "title": "Roselia巡演門票開獎",
+      "description": "Roselia公布10週年巡演門票抽選結果，歌迷確認愛知與福岡等場次並規劃行程",
+      "count": "456 則貼文",
+      "link": "https://www.threads.com/search?q=Roselia&serp_type=trends&trend_fbid=1474319567612337"
+    },
+    {
+      "title": "圭賢首爾巡演週邊開放預購",
+      "description": "圭賢亞洲巡演首爾場即將展開，官方週邊開放預購帶動代購與名額轉讓",
+      "count": "576 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%9C%AD%E8%B3%A2&serp_type=trends&trend_fbid=1653947962373468"
+    },
+    {
+      "title": "Stray Kids大巨蛋開唱",
+      "description": "Stray Kids將在台北大巨蛋開唱，歌迷陸續準備週邊與應援物",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=Stray%20Kids&serp_type=trends&trend_fbid=1702233214638566"
     }
   ]
 }
