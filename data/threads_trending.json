@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-11T03:05:13.326359+08:00",
+  "updated_at": "2026-12-11T04:05:12.436280+08:00",
   "topics": [
-    {
-      "title": "愛莉莎莎願助柯文哲籌保釋金",
-      "description": "對談影片透露，愛莉莎莎曾主動表示願意出資協助柯文哲籌措高額保釋金",
-      "count": "500 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%84%9B%E8%8E%89%E8%8E%8E%E8%8E%8E&serp_type=trends&trend_fbid=2692343204541613"
-    },
-    {
-      "title": "台中眺高聖誕訂位秒殺額滿",
-      "description": "台中景觀餐廳眺高迎來聖誕熱潮，12月25日等熱門時段線上訂位迅速額滿",
-      "count": "244 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9C%BA%E9%AB%98&serp_type=trends&trend_fbid=1902528767592054"
-    },
     {
       "title": "施芊妘神韻被指神似施水環",
       "description": "施芊妘公開赴中臥底蒐證經歷，其神韻與守護臺灣事蹟被指神似白色恐怖受難者施水環",
@@ -20,10 +8,16 @@
       "link": "https://www.threads.com/search?q=%E6%96%BD%E8%8A%8A%E5%A6%98&serp_type=trends&trend_fbid=963912276656213"
     },
     {
-      "title": "南西肯恩發行新專輯《怪物》",
-      "description": "樂團南西肯恩推出新專輯《怪物》，詞曲創作獲好評並將展開專場演出",
-      "count": "100 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8D%97%E8%A5%BF%E8%82%AF%E6%81%A9&serp_type=trends&trend_fbid=1333330515589362"
+      "title": "柯文哲赴臺北大學演講",
+      "description": "柯文哲在臺北大學演講時自嘲接電話，並強調沒有專業與價值的民意叫民粹",
+      "count": "6 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9F%AF%E6%96%87%E5%93%B2&serp_type=trends&trend_fbid=1044207625429889"
+    },
+    {
+      "title": "紐約華裔廚師梁傑財遇襲身亡",
+      "description": "紐約地鐵發生圍毆事件，42歲華裔廚師梁傑財昏迷多日後傷重不治，涉案青少年已被捕起訴",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A2%81%E5%82%91%E8%B2%A1&serp_type=trends&trend_fbid=3268425100017145"
     },
     {
       "title": "吳克群回應出席文聯恐遭裁罰",
@@ -32,64 +26,70 @@
       "link": "https://www.threads.com/search?q=%E5%90%B3%E5%85%8B%E7%BE%A4&serp_type=trends&trend_fbid=982643548037623"
     },
     {
-      "title": "Meta在台推出Muse",
-      "description": "Muse在台灣上線，配置專屬雲端電腦協助比價與行程規劃等任務",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=Meta%20Muse&serp_type=trends&trend_fbid=1103411796056517"
+      "title": "大學交換學生錄取名單公布",
+      "description": "隨著交換學生名單放榜，錄取者紛紛分享喜訊並尋找同行夥伴",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%A4%E6%8F%9B%E5%AD%B8%E7%94%9F&serp_type=trends&trend_fbid=1714424313632633"
     },
     {
-      "title": "騰龍代理商俊毅實業結束營業",
-      "description": "代理騰龍44年的俊毅實業宣布2026年底結束營業並終止在台服務",
-      "count": "36 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BF%8A%E6%AF%85%E5%AF%A6%E6%A5%AD&serp_type=trends&trend_fbid=1179594601283860"
+      "title": "台中眺高聖誕訂位秒殺額滿",
+      "description": "台中景觀餐廳眺高迎來聖誕熱潮，12月25日等熱門時段線上訂位迅速額滿",
+      "count": "250 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9C%BA%E9%AB%98&serp_type=trends&trend_fbid=1154178700860404"
+    },
+    {
+      "title": "Claude Duet正式上線",
+      "description": "Anthropic推出AI助理Claude Duet，支援背景作業並擴大開放",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Claude%20Duet&serp_type=trends&trend_fbid=2179895979584667"
+    },
+    {
+      "title": "HTC VIVEE在台開賣",
+      "description": "HTC隨身AI裝置VIVEE在台上市，其小巧外型與犀利對話風格成為實測焦點",
+      "count": "75 則貼文",
+      "link": "https://www.threads.com/search?q=HTC%20VIVEE&serp_type=trends&trend_fbid=1219087530476921"
     },
     {
       "title": "《看臉時代》更新第638話",
       "description": "漫畫《看臉時代》釋出第638話金甲龍篇，描繪0世代角色的戰場劇情發展",
-      "count": "112 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E7%9C%8B%E8%87%89%E6%99%82%E4%BB%A3%E3%80%8B&serp_type=trends&trend_fbid=1714494573406909"
+      "count": "118 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E7%9C%8B%E8%87%89%E6%99%82%E4%BB%A3%E3%80%8B&serp_type=trends&trend_fbid=4427767244202706"
     },
     {
-      "title": "Threads年度回顧上線",
-      "description": "2026年Threads年度回顧活動上線，因大量人潮湧入出現排隊與載入狀況",
-      "count": "432 則貼文",
-      "link": "https://www.threads.com/search?q=Threads%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%A7&serp_type=trends&trend_fbid=1681327593443560"
+      "title": "楊理博移居台東自給自足",
+      "description": "公視《誰來晚餐》記錄台大電機畢業生楊理博移居台東山林且自給自足生活8年",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A5%8A%E7%90%86%E5%8D%9A&serp_type=trends&trend_fbid=1877380670080203"
+    },
+    {
+      "title": "泰劇播出第19集將迎完結",
+      "description": "泰劇《Fool in Love》播出第19集，全劇即將迎來第20集最終完結篇",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8AFool%20in%20Love%E3%80%8B&serp_type=trends&trend_fbid=1852196046059043"
+    },
+    {
+      "title": "南西肯恩發行新專輯《怪物》",
+      "description": "樂團南西肯恩推出新專輯《怪物》，詞曲創作獲好評並將展開專場演出",
+      "count": "104 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8D%97%E8%A5%BF%E8%82%AF%E6%81%A9&serp_type=trends&trend_fbid=1333330515589362"
+    },
+    {
+      "title": "j-hope出席香港LV盛會",
+      "description": "BTS成員j-hope頂粉紅髮出席香港LV盛會，並與演員孔劉及申敏兒同框",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=j-hope&serp_type=trends&trend_fbid=1014445004544580"
     },
     {
       "title": "時代櫻花季2027年3月登場",
       "description": "2027時代櫻花季宣布將於3月12日至14日在高雄夢時代對面連辦三天",
-      "count": "244 則貼文",
+      "count": "248 則貼文",
       "link": "https://www.threads.com/search?q=%E6%99%82%E4%BB%A3%E6%AB%BB%E8%8A%B1%E5%AD%A3&serp_type=trends&trend_fbid=1541475497794603"
     },
     {
-      "title": "葉舒華反擊惡意合成照",
-      "description": "(G)I-DLE葉舒華針對惡意合成照片發聲，表示從練習生時期便持續進行雷射管理",
-      "count": "805 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%91%89%E8%88%92%E8%8F%AF&serp_type=trends&trend_fbid=1703719157825019"
-    },
-    {
-      "title": "台大電機畢楊理博移居山林",
-      "description": "畢業於台大電機系的楊理博移居台東山林，在節目《誰來晚餐》分享其低物慾生活歷程",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A5%8A%E7%90%86%E5%8D%9A&serp_type=trends&trend_fbid=1871799433849320"
-    },
-    {
-      "title": "陳怡珍傳爭取台南立委補選",
-      "description": "陳亭妃當選台南市長後立委出缺，胞妹陳怡珍傳爭取補選，陳亭妃駁斥家族政治說法",
-      "count": "474 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E6%80%A1%E7%8F%8D&serp_type=trends&trend_fbid=2265839397297601"
-    },
-    {
-      "title": "AAA演出韓文版《情非得已》",
-      "description": "申惟、金道勳攜手文相敏與金載原在AAA典禮帶來韓文版《情非得已》舞台",
-      "count": "582 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%83%85%E9%9D%9E%E5%BE%97%E5%B7%B2%E3%80%8B&serp_type=trends&trend_fbid=1691289909057720"
-    },
-    {
-      "title": "東海大學演唱會開放站立遮視線",
-      "description": "東海大學聖誕演唱會突開放前排站立，導致原坐席觀眾視線遭遮擋並對規劃表達不滿",
-      "count": "",
-      "link": "https://www.threads.com/search?q=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E8%81%96%E8%AA%95%E6%BC%94%E5%94%B1%E6%9C%83&serp_type=trends&trend_fbid=1931427601358564"
+      "title": "騰龍代理商俊毅實業結束營業",
+      "description": "代理騰龍44年的俊毅實業宣布2026年底結束營業並終止在台服務",
+      "count": "39 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BF%8A%E6%AF%85%E5%AF%A6%E6%A5%AD&serp_type=trends&trend_fbid=1179594601283860"
     }
   ]
 }
