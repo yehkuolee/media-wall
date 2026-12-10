@@ -233,12 +233,15 @@ html, body, .stApp, [data-testid="stAppViewContainer"], .stMarkdown, button {
 .kpi-sub   { color: #2a7a4a; font-size: .7rem; margin-top: 5px; font-weight: 600; }
 .kpi-sub.warn { color: #e94c15; }
 
-/* ── 左欄 Threads／Facebook／Instagram 分頁：字色不跟 Streamlit 深色主題走，淺色模式才看得到 ── */
-.stTabs [data-baseweb="tab"] p { color: #555555 !important; font-weight: 700; }
-.stTabs [data-baseweb="tab"][aria-selected="true"] p { color: #e94c15 !important; }
+/* ── 左欄 Threads／Facebook／Instagram 分頁：用各平台 LOGO 取代文字（文字用 font-size:0 藏起來，沒選的淡一點） ── */
+.stTabs [data-baseweb="tab"] { padding: 8px 14px 8px 4px; }
+.stTabs [data-baseweb="tab"] p { font-size: 0 !important; line-height: 0; margin: 0; }
+.stTabs [data-baseweb="tab"] p::before { content: ""; display: block; width: 30px; height: 30px; background-position: center; background-size: contain; background-repeat: no-repeat; opacity: .45; transition: opacity .15s; }
+.stTabs [data-baseweb="tab"][aria-selected="true"] p::before, .stTabs [data-baseweb="tab"]:hover p::before { opacity: 1; }
+.stTabs [data-baseweb="tab"]:nth-of-type(1) p::before { background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23101010%22%20stroke%3D%22%23777%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2223%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2221%22%20font-weight%3D%22700%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3E%40%3C%2Ftext%3E%3C%2Fsvg%3E"); }
+.stTabs [data-baseweb="tab"]:nth-of-type(2) p::before { background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%231877F2%22%2F%3E%3Cpath%20d%3D%22M17.5%2030V19h3.7l.6-4.3h-4.3v-2.7c0-1.2.4-2.1%202.1-2.1h2.3V6.1c-.4%200-1.800-.2-3.400-.2-3.300%200-5.500%202-5.500%205.700v3.100H9v4.300h3.700V30z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E"); }
+.stTabs [data-baseweb="tab"]:nth-of-type(3) p::before { background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23feda75%22%2F%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23fa7e1e%22%2F%3E%3Cstop%20offset%3D%22.6%22%20stop-color%3D%22%23d62976%22%2F%3E%3Cstop%20offset%3D%22.85%22%20stop-color%3D%22%23962fbf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234f5bd5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%225.500%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%224.300%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2221.300%22%20cy%3D%2210.700%22%20r%3D%221.300%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E"); }
 .stTabs [data-baseweb="tab-highlight"] { background-color: #e94c15 !important; }
-html.mw-dark .stTabs [data-baseweb="tab"] p { color: #bbbbbb !important; }
-html.mw-dark .stTabs [data-baseweb="tab"][aria-selected="true"] p { color: #ff7a3d !important; }
 html.mw-dark .stTabs [data-baseweb="tab-highlight"] { background-color: #ff7a3d !important; }
 
 /* ── Section title ── */
@@ -1842,7 +1845,7 @@ def main():
 
     # ── LEFT ──
     with left:
-        t_threads, t_fb, t_ig = st.tabs(["🧵 Threads", "Facebook", "Instagram"])
+        t_threads, t_fb, t_ig = st.tabs(["Threads", "Facebook", "Instagram"])
         muse = fetch_muse()
         for tab, plat, name in ((t_fb, "facebook", "Facebook"), (t_ig, "instagram", "Instagram")):
             with tab:
