@@ -244,6 +244,10 @@ html, body, .stApp, [data-testid="stAppViewContainer"], .stMarkdown, button {
 .stTabs .react-aria-SelectionIndicator { background-color: #e94c15 !important; }
 html.mw-dark .stTabs .react-aria-SelectionIndicator { background-color: #ff7a3d !important; }
 
+/* st.caption（Muse 提醒文字）在淺色模式太淡 */
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: #666666 !important; }
+html.mw-dark [data-testid="stCaptionContainer"], html.mw-dark [data-testid="stCaptionContainer"] p { color: #aaaaaa !important; }
+
 /* ── Section title ── */
 .sec-title {
     color: #333333;
