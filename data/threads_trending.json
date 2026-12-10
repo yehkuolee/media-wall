@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-10T08:05:18.007669+08:00",
+  "updated_at": "2026-12-10T09:05:18.401274+08:00",
   "topics": [
-    {
-      "title": "聯準會全票通過升息1碼",
-      "description": "美國聯準會調升基準利率至4.25%，點陣圖顯示2027年預估將再升息",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%81%AF%E6%BA%96%E6%9C%83&serp_type=trends&trend_fbid=3100431580298348"
-    },
     {
       "title": "張忠謀指台積電非台灣矽盾",
       "description": "張忠謀受訪表示台積電非台灣矽盾，赴海外設廠因缺電，但營運核心仍在台灣",
@@ -14,10 +8,10 @@
       "link": "https://www.threads.com/search?q=%E5%BC%B5%E5%BF%A0%E8%AC%80&serp_type=trends&trend_fbid=1497219632342243"
     },
     {
-      "title": "張禹宣控蔣萬安知情抹黃謠言",
-      "description": "張禹宣稱蔣萬安知情抹黃沈伯洋謠言，蔣萬安則回應不知說法從何而來",
-      "count": "772 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E7%A6%B9%E5%AE%A3&serp_type=trends&trend_fbid=1663304425491707"
+      "title": "台指期夜盤大漲1071點",
+      "description": "美股反彈與輝達財報激勵半導體股，台指期夜盤強勢大漲1,071點",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%8C%87%E6%9C%9F&serp_type=trends&trend_fbid=1149527554751214"
     },
     {
       "title": "星巴克聯名商品掀清晨搶購潮",
@@ -26,70 +20,76 @@
       "link": "https://www.threads.com/search?q=%E6%98%9F%E5%B7%B4%E5%85%8B&serp_type=trends&trend_fbid=1946803943346341"
     },
     {
-      "title": "梁傑財地鐵遇害案改控謀殺",
-      "description": "華裔廚師梁傑財在紐約地鐵遭圍毆身亡，檢方將涉案少年改控謀殺，民眾遊行要求嚴懲",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A2%81%E5%82%91%E8%B2%A1&serp_type=trends&trend_fbid=1692781919060881"
+      "title": "蔣萬安回應張禹宣傳聞指控",
+      "description": "針對張禹宣指其知悉藍色天空傳聞，蔣萬安表示不知說法從何而來並強調評論應本於事實",
+      "count": "3 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=1183347237983502"
     },
     {
-      "title": "Meta在台開放AI助理Muse",
-      "description": "使用者無需跨區VPN即可在雙平台下載Muse，註冊兌換邀請碼可獲代幣獎勵",
+      "title": "王義川提案凍結民主基金會預算",
+      "description": "立委王義川質詢國民黨訪中補助款核銷案，並提案凍結民主基金會全數預算",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Muse%20from%20Meta&serp_type=trends&trend_fbid=1164815916195505"
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E7%BE%A9%E5%B7%9D&serp_type=trends&trend_fbid=1698430972298911"
+    },
+    {
+      "title": "教召查詢系統開放湧入人潮壅塞",
+      "description": "2027年教育召集查詢系統開放，大量民眾湧入後備軍人網路服務臺導致網站一度壅塞",
+      "count": "360 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%95%99%E5%8F%AC%E6%9F%A5%E8%A9%A2%E7%B3%BB%E7%B5%B1&serp_type=trends&trend_fbid=2388760895211418"
     },
     {
       "title": "高雄聖誕生活節中央公園登場",
       "description": "高雄中央公園展出26公尺聖誕樹，定時上演飄雪秀並舉辦市集音樂演出",
-      "count": "363 則貼文",
+      "count": "360 則貼文",
       "link": "https://www.threads.com/search?q=%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%94%9F%E6%B4%BB%E7%AF%80&serp_type=trends&trend_fbid=4744052519148219"
-    },
-    {
-      "title": "王品舉辦尾牙宣布年終加碼",
-      "description": "王品集團舉辦尾牙邀請蕭敬騰等人開唱，董事長陳正輝並宣布年終獎金加碼至1.5個月",
-      "count": "600 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%93%81%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=1432748085290299"
-    },
-    {
-      "title": "Karina亮相聖誕造型",
-      "description": "aespa成員Karina展現節慶裝扮，粉絲站同步推出立牌與明信片等聖誕套組預購",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=Karina&serp_type=trends&trend_fbid=1182486610787240"
     },
     {
       "title": "黃山料新書掀起購書熱潮",
       "description": "作家黃山料推出新書《請允許一切發生》，許多讀者摘錄金句並分享心得",
-      "count": "170 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%AB%8B%E5%85%81%E8%A8%B1%E4%B8%80%E5%88%87%E7%99%BC%E7%94%9F%E3%80%8B&serp_type=trends&trend_fbid=1157998680428335"
+      "count": "177 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%AB%8B%E5%85%81%E8%A8%B1%E4%B8%80%E5%88%87%E7%99%BC%E7%94%9F%E3%80%8B&serp_type=trends&trend_fbid=1866809624461660"
     },
     {
-      "title": "教召查詢開放湧人潮網站當機",
-      "description": "國防部開放2027年教育召集查詢，湧入人潮導致後備軍人網路服務臺網站塞車當機",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%95%99%E5%8F%AC%E6%9F%A5%E8%A9%A2&serp_type=trends&trend_fbid=3733945736761799"
+      "title": "美麗島事件屆滿47週年",
+      "description": "1979年高雄民主遊行促成歷史轉折，美麗島事件於12月10日屆滿47週年",
+      "count": "382 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6&serp_type=trends&trend_fbid=1705272147667687"
     },
     {
-      "title": "輝達向SEC提交延期財報",
-      "description": "輝達在期限前向SEC提交延期財報，黃仁勳年薪降至1美元且數據未重編",
+      "title": "皇馬擊敗兵工廠晉級16強",
+      "description": "皇家馬德里在歐冠客場以4比2擊敗兵工廠，奪下六連勝並提前晉級十六強",
+      "count": "189 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9A%87%E5%AE%B6%E9%A6%AC%E5%BE%B7%E9%87%8C&serp_type=trends&trend_fbid=2375508133225098"
+    },
+    {
+      "title": "沈伯洋台北市長選舉未當選",
+      "description": "台北市長選舉落幕，民進黨候選人沈伯洋未能當選，支持者聚焦其後續動向",
+      "count": "6 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1503460951736775"
+    },
+    {
+      "title": "王品舉辦尾牙宣布年終加碼",
+      "description": "王品集團舉辦尾牙邀請蕭敬騰等人開唱，董事長陳正輝並宣布年終獎金加碼至1.5個月",
+      "count": "612 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%93%81%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=1432748085290299"
+    },
+    {
+      "title": "輝達向SEC提交第三季財報",
+      "description": "輝達最新申報文件確認第三季財報免重編但坦承內控缺失，黃仁勳年薪降至1美元",
       "count": "9 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%BC%9D%E9%81%94&serp_type=trends&trend_fbid=2630770324077135"
+      "link": "https://www.threads.com/search?q=%E8%BC%9D%E9%81%94&serp_type=trends&trend_fbid=1593302409228644"
     },
     {
-      "title": "王鴻薇丈夫遭指任新同盟會職務",
-      "description": "立委王鴻薇丈夫陶允正被指擔任新同盟會分會長，該組織以促進國家統一為宗旨",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E9%B4%BB%E8%96%87&serp_type=trends&trend_fbid=2918227858577394"
+      "title": "小猴胖奇生病在室內休養",
+      "description": "日本市川市動植物園小猴胖奇身體不適，園方已投藥治療並安排在室內休養",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=1671821294348299"
     },
     {
-      "title": "粉絲發放張凌赫生日應援物",
-      "description": "迎接張凌赫12月30日生日，粉絲自製月曆與《逐玉》紀念冊等周邊開放領取",
-      "count": "742 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E5%87%8C%E8%B5%AB&serp_type=trends&trend_fbid=1493396042859531"
-    },
-    {
-      "title": "台中國際插畫博覽會12月登場",
-      "description": "2026台中國際插畫博覽會12月24日登場，創作者陸續公開攤位與限定新品",
-      "count": "144 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%9C%8B%E9%9A%9B%E6%8F%92%E7%95%AB%E5%8D%9A%E8%A6%BD%E6%9C%83&serp_type=trends&trend_fbid=3539041396295755"
+      "title": "旅客稱行李有炸彈遭拒載送辦",
+      "description": "一名男子在桃園機場開玩笑稱行李有炸彈遭拒載，班機延誤逾兩小時且男子被移送法辦",
+      "count": "",
+      "link": "https://www.threads.com/search?q=%E6%A1%83%E6%A9%9F%E8%AC%8A%E5%A0%B1%E7%82%B8%E5%BD%88&serp_type=trends&trend_fbid=1132287982961628"
     }
   ]
 }
