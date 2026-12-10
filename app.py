@@ -907,18 +907,14 @@ def fetch_muse() -> dict:
     return {"items": [], "received_at": None}
 
 
-def muse_html(data: dict) -> str:
-    import social
-    heads = {"threads": "Threads 熱門榜（via Muse）", "facebook": "Muse 動態消息｜FB",
-             "instagram": "Muse 動態消息｜IG"}
+def muse_html(data: dict, platforms=("facebook", "instagram")) -> str:
+    """左欄 Facebook／Instagram 分頁用：只畫指定平台（Threads 不放，左欄已有 Threads 趨勢）"""
     out = ""
-    for p in social.PLATFORMS:
+    for p in platforms:
         items = [v for v in data.get("items", []) if v["platform"] == p]
         if not items:
             continue
-        out += f'<div class="sec-title">{heads[p]}</div>'
-        if p != "threads":
-            out += '<div class="topic-desc">依該帳號追蹤對象歸納，不代表全平台聲量</div>'
+        out += '<div class="topic-desc">依該帳號追蹤對象歸納，不代表全平台聲量</div>'
         for i, v in enumerate(items, 1):
             if "et" not in v:
                 et_html = '<span class="topic-why">ETtoday比對中</span>'
@@ -1815,12 +1811,11 @@ def main():
     import topics as tp
     if "cat_pick" not in st.session_state:  # 第一次進來照網址；之後照分頁按鈕
         q = st.query_params.get("cat", "")
-        st.session_state.cat_pick = q if q in tp.CATS + [MUSE_TAB] else "全部"
+        st.session_state.cat_pick = q if q in tp.CATS else "全部"
         st.session_state.cat_unwritten = st.query_params.get("et", "") == "未寫"
     selected_cat = st.session_state.cat_pick if st.session_state.cat_pick in tp.CATS else ""
     only_unwritten = bool(selected_cat) and st.session_state.get("cat_unwritten", False)
-    show_muse = st.session_state.cat_pick == MUSE_TAB
-    if selected_cat or show_muse:
+    if selected_cat:
         selected_src = ""
     threads_topics = threads_data.get("topics", [])
     threads_updated = threads_data.get("updated_at")
@@ -1829,8 +1824,8 @@ def main():
     notify_slot = st.empty()
     rival_slot = st.empty()   # 競媒推播下拉選單：放在網頁通知下方
 
-    st.segmented_control("分類", ["全部"] + tp.CATS + [MUSE_TAB], key="cat_pick", on_change=_sync_cat_url,
-                         format_func=lambda c: c if c == "全部" else "👥 社群熱門" if c == MUSE_TAB else f"{tp.CAT_ICON[c]} {c}",
+    st.segmented_control("分類", ["全部"] + tp.CATS, key="cat_pick", on_change=_sync_cat_url,
+                         format_func=lambda c: c if c == "全部" else f"{tp.CAT_ICON[c]} {c}",
                          label_visibility="collapsed")
 
     # ── Main 3 columns ───────────────────────────────────────────
@@ -1838,43 +1833,46 @@ def main():
 
     # ── LEFT ──
     with left:
-        st.markdown('<div class="sec-title">🧵 Threads 最新趨勢話題</div>', unsafe_allow_html=True)
-        if threads_topics:
-            for topic in threads_topics[:15]:
-                t    = html_mod.escape(topic["title"])
-                u    = html_mod.escape(topic.get("link", "#"))
-                desc = html_mod.escape(topic.get("description", ""))
-                count = html_mod.escape(topic.get("count", ""))
-                desc_html = f'<div class="threads-desc">{desc}</div>' if desc else ""
-                st.markdown(f"""
-                <div class="threads-card">
-                    <a class="threads-title" href="{u}" target="_blank" rel="noopener">{t}</a>
-                    {desc_html}
-                    <div class="threads-count">{count}</div>
-                </div>""", unsafe_allow_html=True)
-            if threads_updated:
-                try:
-                    upd = datetime.fromisoformat(threads_updated).strftime('%H:%M')
-                    st.markdown(
-                        f'<div style="color:#aaa;font-size:.62rem;text-align:right;margin-top:4px">更新：{upd}</div>',
-                        unsafe_allow_html=True,
-                    )
-                except Exception:
-                    pass
-        else:
-            st.markdown('<div style="color:#aaa;padding:16px;text-align:center">Threads 資料尚未抓取</div>', unsafe_allow_html=True)
+        t_threads, t_fb, t_ig = st.tabs(["🧵 Threads", "Facebook", "Instagram"])
+        muse = fetch_muse()
+        for tab, plat, name in ((t_fb, "facebook", "Facebook"), (t_ig, "instagram", "Instagram")):
+            with tab:
+                if any(v["platform"] == plat for v in muse.get("items", [])):
+                    st.caption("Muse（AI）整理，摘要可能有誤，引用前請點原始貼文查證")
+                    st.markdown(muse_html(muse, (plat,)), unsafe_allow_html=True)
+                else:
+                    st.markdown(f'<div style="color:#aaa;padding:16px;text-align:center">目前沒有 {name} 熱門資料</div>', unsafe_allow_html=True)
+        with t_threads:
+            st.markdown('<div class="sec-title">🧵 Threads 最新趨勢話題</div>', unsafe_allow_html=True)
+            if threads_topics:
+                for topic in threads_topics[:15]:
+                    t    = html_mod.escape(topic["title"])
+                    u    = html_mod.escape(topic.get("link", "#"))
+                    desc = html_mod.escape(topic.get("description", ""))
+                    count = html_mod.escape(topic.get("count", ""))
+                    desc_html = f'<div class="threads-desc">{desc}</div>' if desc else ""
+                    st.markdown(f"""
+                    <div class="threads-card">
+                        <a class="threads-title" href="{u}" target="_blank" rel="noopener">{t}</a>
+                        {desc_html}
+                        <div class="threads-count">{count}</div>
+                    </div>""", unsafe_allow_html=True)
+                if threads_updated:
+                    try:
+                        upd = datetime.fromisoformat(threads_updated).strftime('%H:%M')
+                        st.markdown(
+                            f'<div style="color:#aaa;font-size:.62rem;text-align:right;margin-top:4px">更新：{upd}</div>',
+                            unsafe_allow_html=True,
+                        )
+                    except Exception:
+                        pass
+            else:
+                st.markdown('<div style="color:#aaa;padding:16px;text-align:center">Threads 資料尚未抓取</div>', unsafe_allow_html=True)
 
     # ── CENTER ──
     with center:
         record_ranks(all_news)
-        if show_muse:
-            muse = fetch_muse()
-            if muse.get("items"):
-                st.caption("Muse（AI）整理，摘要可能有誤，引用前請點原始貼文查證")
-                st.markdown(muse_html(muse), unsafe_allow_html=True)
-            else:
-                st.markdown('<div class="surge-empty">目前沒有社群熱門資料</div>', unsafe_allow_html=True)
-        elif selected_cat:
+        if selected_cat:
             with st.spinner("整理分類話題中..."):
                 cat_all = [dict(t) for t in category_topics() if t.get("cat") == selected_cat]
                 et_map = ettoday_matches([{"title": t["title"], "link": t["link"]} for t in cat_all])
