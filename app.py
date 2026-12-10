@@ -233,6 +233,14 @@ html, body, .stApp, [data-testid="stAppViewContainer"], .stMarkdown, button {
 .kpi-sub   { color: #2a7a4a; font-size: .7rem; margin-top: 5px; font-weight: 600; }
 .kpi-sub.warn { color: #e94c15; }
 
+/* ── 左欄 Threads／Facebook／Instagram 分頁：字色不跟 Streamlit 深色主題走，淺色模式才看得到 ── */
+.stTabs [data-baseweb="tab"] p { color: #555555 !important; font-weight: 700; }
+.stTabs [data-baseweb="tab"][aria-selected="true"] p { color: #e94c15 !important; }
+.stTabs [data-baseweb="tab-highlight"] { background-color: #e94c15 !important; }
+html.mw-dark .stTabs [data-baseweb="tab"] p { color: #bbbbbb !important; }
+html.mw-dark .stTabs [data-baseweb="tab"][aria-selected="true"] p { color: #ff7a3d !important; }
+html.mw-dark .stTabs [data-baseweb="tab-highlight"] { background-color: #ff7a3d !important; }
+
 /* ── Section title ── */
 .sec-title {
     color: #333333;
