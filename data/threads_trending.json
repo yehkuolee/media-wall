@@ -1,41 +1,77 @@
 {
-  "updated_at": "2026-12-11T09:05:12.881868+08:00",
+  "updated_at": "2026-12-11T10:05:13.214619+08:00",
   "topics": [
+    {
+      "title": "雲林縣長驗票進度破七成",
+      "description": "雲林縣長選舉驗票進度逾七成，張嘉郡與劉建國陣營各自說明選票清查狀況",
+      "count": "279 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7%E9%A9%97%E7%A5%A8&serp_type=trends&trend_fbid=1863262611446935"
+    },
+    {
+      "title": "蔣萬安出席座談未正面回應道歉",
+      "description": "台北市社工工會於座談會遞交繪本陳情，並舉牌要求出席的蔣萬安公開道歉",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%A4%BE%E5%B7%A5%E5%AE%A2%E5%BB%B3%E6%9C%83&serp_type=trends&trend_fbid=1020988911069148"
+    },
     {
       "title": "清晨天空現橘紅色調與雙彩虹",
       "description": "清晨天際出現橘黃與橘紅特殊色調，部分地區降雨並伴隨彩虹與雙彩虹現身",
-      "count": "270 則貼文",
+      "count": "232 則貼文",
       "link": "https://www.threads.com/search?q=%E6%B8%85%E6%99%A8%E5%A4%A9%E7%A9%BA&serp_type=trends&trend_fbid=2431845854289780"
     },
     {
-      "title": "IU無預警清空個人IG貼文",
-      "description": "南韓藝人IU個人IG貼文與追蹤清空，簡介變更為Unknown Person",
-      "count": "5 萬則貼文",
-      "link": "https://www.threads.com/search?q=IU&serp_type=trends&trend_fbid=1486876670274054"
+      "title": "五楊高架大貨車自撞翻覆",
+      "description": "國一五楊高架南下路段清晨發生大貨車翻覆，占用車道導致往桃園機場方向嚴重壅塞",
+      "count": "142 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%94%E6%A5%8A%E9%AB%98%E6%9E%B6&serp_type=trends&trend_fbid=1635381904424253"
     },
     {
-      "title": "Amodei獲選時代年度風雲人物",
-      "description": "Anthropic執行長Dario Amodei獲選《時代》2026年度風雲人物",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=Dario%20Amodei&serp_type=trends&trend_fbid=1708197834175948"
+      "title": "台指期夜盤重挫1273點",
+      "description": "受美股重挫影響，台指期夜盤大跌3.27%收37,695點，台積電期貨同步下挫",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%8C%87%E6%9C%9F&serp_type=trends&trend_fbid=4580032602270292"
     },
     {
-      "title": "美股重挫道瓊大跌1586點",
-      "description": "受通膨升息預期及AI估值擔憂影響，美股道瓊指數大跌1586點",
+      "title": "《特戰英豪》開啟夜市折扣活動",
+      "description": "遊戲近期推出夜市商店，玩家紛紛分享翻牌獲得的武器造型與折扣結果",
+      "count": "348 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%89%B9%E6%88%B0%E8%8B%B1%E8%B1%AA&serp_type=trends&trend_fbid=2191093881798961"
+    },
+    {
+      "title": "八炯爆料親綠網紅私下反綠",
+      "description": "針對有網紅表面挺綠私下反綠，八炯呼籲國安與檢調單位介入追查",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E7%BE%8E%E8%82%A1&serp_type=trends&trend_fbid=2660486401061023"
+      "link": "https://www.threads.com/search?q=%E5%85%AB%E7%82%AF&serp_type=trends&trend_fbid=2345004612924774"
     },
     {
-      "title": "疾管署澄清未偵測到新病毒",
-      "description": "面對傳言，疾管署說明近期為流感與腺病毒流行，國內外皆無新病毒",
-      "count": "571 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%96%BE%E7%AE%A1%E7%BD%B2&serp_type=trends&trend_fbid=1468058818730465"
+      "title": "社頭織襪芭樂觀光節登場",
+      "description": "彰化社頭展開為期三天活動，現場展售優質織襪與在地農產並設有美食市集",
+      "count": "178 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%A4%BE%E9%A0%AD%E7%B9%94%E8%A5%AA%E8%8A%AD%E6%A8%82%E8%A7%80%E5%85%89%E7%AF%80&serp_type=trends&trend_fbid=29746609361599208"
     },
     {
-      "title": "Meta在台推出AI代理Muse",
-      "description": "個人AI代理Muse正式在台灣上線，可跨服務協助執行行程規劃與收發信件等任務",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=Meta%20Muse&serp_type=trends&trend_fbid=1104076402653838"
+      "title": "美股重挫道瓊跌逾1586點",
+      "description": "受聯準會升息及通膨影響，美股四大指數全面重挫，道瓊指數大跌逾千點",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E8%82%A1&serp_type=trends&trend_fbid=1697021722086148"
+    },
+    {
+      "title": "眺高聖誕訂位迅速額滿",
+      "description": "台中景觀餐廳眺高開放聖誕節訂位瞬間額滿，民眾尋求讓位或現場排隊",
+      "count": "284 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9C%BA%E9%AB%98&serp_type=trends&trend_fbid=1242277251798137"
+    },
+    {
+      "title": "IShowSpeed互動機器人",
+      "description": "實況主IShowSpeed在深圳直播時與人形機器人互動，機器人倒地後能自行站起",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=IShowSpeed&serp_type=trends&trend_fbid=1455797326537976"
+    },
+    {
+      "title": "IU清空個人IG貼文與頭貼",
+      "description": "南韓歌手IU清空個人IG貼文與追蹤名單，並將簡介欄變更為未知人物",
+      "count": "5 萬則貼文",
+      "link": "https://www.threads.com/search?q=IU&serp_type=trends&trend_fbid=1118527114497431"
     },
     {
       "title": "柯文哲演講手機響自嘲地檢署",
@@ -44,52 +80,16 @@
       "link": "https://www.threads.com/search?q=%E6%9F%AF%E6%96%87%E5%93%B2&serp_type=trends&trend_fbid=1891259495210262"
     },
     {
-      "title": "《沙丘：第三部》特映獲好評",
-      "description": "電影《沙丘：第三部》即將上映，搶先特映的視覺特效與音效表現獲得高度評價",
-      "count": "390 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8%E3%80%8B&serp_type=trends&trend_fbid=1191314873463593"
-    },
-    {
-      "title": "東海大學辦耶誕晚會",
-      "description": "東海大學舉辦今耶不想睡晚會，邀請高爾宣與林佳辰等多位藝人登台演出",
-      "count": "314 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8&serp_type=trends&trend_fbid=1166255139694898"
-    },
-    {
-      "title": "微軟緊急修補IIS零日漏洞",
-      "description": "微軟針對IIS發布更新，修補已遭利用且恐致未授權存取的零日漏洞",
+      "title": "田馥甄小巨蛋演唱會將登場",
+      "description": "田馥甄《要去什麼地方》演唱會12月12日起在台北小巨蛋開唱6場，歌迷籌備現場應援",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=IIS&serp_type=trends&trend_fbid=1199943342552179"
+      "link": "https://www.threads.com/search?q=%E7%94%B0%E9%A6%A5%E7%94%84&serp_type=trends&trend_fbid=2128322997866011"
     },
     {
-      "title": "2027年教召開放線上查詢",
-      "description": "2027年教召資訊開放查詢且改為14天，國防部澄清電腦選員不因查詢影響中籤率",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%95%99%E5%8F%AC%E6%9F%A5%E8%A9%A2&serp_type=trends&trend_fbid=1915328333018652"
-    },
-    {
-      "title": "《看臉時代》更新金甲龍篇",
-      "description": "《看臉時代》連載金甲龍篇，讀者對0世代角色的戰力與人設塑造表達強烈失望",
-      "count": "120 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9C%8B%E8%87%89%E6%99%82%E4%BB%A3&serp_type=trends&trend_fbid=3613628305495002"
-    },
-    {
-      "title": "銀山溫泉12月晴朗無雪",
-      "description": "日本山形縣銀山溫泉12月呈現晴朗無雪天氣，旅客未能見到預期雪景",
-      "count": "715 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%8A%80%E5%B1%B1%E6%BA%AB%E6%B3%89&serp_type=trends&trend_fbid=1765619031902774"
-    },
-    {
-      "title": "眺高聖誕訂位迅速額滿",
-      "description": "台中景觀餐廳眺高開放聖誕節訂位瞬間額滿，民眾尋求讓位或現場排隊",
-      "count": "278 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9C%BA%E9%AB%98&serp_type=trends&trend_fbid=1242277251798137"
-    },
-    {
-      "title": "CoreWeave股價重挫",
-      "description": "受AI資料中心融資風險衝擊，CoreWeave與Nebius等算力商股價重挫",
-      "count": "350 則貼文",
-      "link": "https://www.threads.com/search?q=CoreWeave&serp_type=trends&trend_fbid=1147595114790402"
+      "title": "銀山溫泉放晴未見降雪",
+      "description": "日本銀山溫泉近期天氣晴朗無雪，旅客持續關注當地預報盼迎雪景",
+      "count": "734 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%8A%80%E5%B1%B1%E6%BA%AB%E6%B3%89&serp_type=trends&trend_fbid=1447579350777093"
     }
   ]
 }
