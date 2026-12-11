@@ -1,41 +1,29 @@
 {
-  "updated_at": "2026-12-11T07:05:12.555325+08:00",
+  "updated_at": "2026-12-11T08:05:12.867653+08:00",
   "topics": [
     {
-      "title": "Meta在台開放Muse助理",
-      "description": "個人AI助理Muse在台灣正式開放，註冊輸入邀請碼可獲10億代幣額度",
+      "title": "清晨天空現橘紅色調與雙彩虹",
+      "description": "清晨天際出現橘黃與橘紅特殊色調，部分地區降雨並伴隨彩虹與雙彩虹現身",
+      "count": "264 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B8%85%E6%99%A8%E5%A4%A9%E7%A9%BA&serp_type=trends&trend_fbid=2815869525535142"
+    },
+    {
+      "title": "Meta上架AI助理Muse",
+      "description": "Meta個人AI助理Muse於台港雙平台商店上架開放下載，新用戶兌換邀請碼可獲代幣",
       "count": "43 萬則貼文",
-      "link": "https://www.threads.com/search?q=Muse&serp_type=trends&trend_fbid=1459500223003098"
+      "link": "https://www.threads.com/search?q=Muse&serp_type=trends&trend_fbid=2406272463474867"
     },
     {
-      "title": "東海大學耶誕晚會觀眾站立擋視線",
-      "description": "東海大學舉辦耶誕晚會，因部分觀眾湧至舞台前方站立導致排隊入座者視線受阻",
-      "count": "313 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8&serp_type=trends&trend_fbid=1951107212579653"
+      "title": "美股重挫道瓊大跌1586點",
+      "description": "受通膨升息預期及AI估值擔憂影響，美股道瓊指數大跌1586點",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E8%82%A1&serp_type=trends&trend_fbid=2660486401061023"
     },
     {
-      "title": "黃仁勳承認晶片流入中國",
-      "description": "輝達黃仁勳赴美聽證會坦承晶片流入中國，承諾限制高階晶片銷售並建立合規架構",
-      "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E4%BB%81%E5%8B%B3&serp_type=trends&trend_fbid=1205318138491724"
-    },
-    {
-      "title": "各界紀念美麗島事件向陳菊致敬",
-      "description": "適逢美麗島事件47週年，各界回顧民主歷程並感念陳菊的付出與堅韌",
-      "count": "723 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E8%8F%8A&serp_type=trends&trend_fbid=2607862819691436"
-    },
-    {
-      "title": "Claude Duet全球開放",
-      "description": "Anthropic向逾150國開放AI代理Claude Duet，台灣亦在名單中",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Claude%20Duet&serp_type=trends&trend_fbid=2557478451730536"
-    },
-    {
-      "title": "柯文哲赴臺北大學演講",
-      "description": "柯文哲在臺北大學演講探討產業發展，並幽默化解手機鈴響插曲",
-      "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9F%AF%E6%96%87%E5%93%B2&serp_type=trends&trend_fbid=3169642216700149"
+      "title": "東海大學辦耶誕晚會",
+      "description": "東海大學舉辦今耶不想睡晚會，邀請高爾宣與林佳辰等多位藝人登台演出",
+      "count": "315 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8&serp_type=trends&trend_fbid=1166255139694898"
     },
     {
       "title": "IShowSpeed直播秀中文",
@@ -44,52 +32,64 @@
       "link": "https://www.threads.com/search?q=IShowSpeed&serp_type=trends&trend_fbid=2266948534259674"
     },
     {
-      "title": "HTC VIVEE在台開賣",
-      "description": "HTC隨身AI裝置VIVEE在台上市，其小巧外型與犀利對話風格成為實測焦點",
-      "count": "76 則貼文",
-      "link": "https://www.threads.com/search?q=HTC%20VIVEE&serp_type=trends&trend_fbid=1226033703431169"
+      "title": "Claude Duet全球開放",
+      "description": "Anthropic在全球逾150國開放Claude Duet，可巡查信件並整理當日行程",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=Claude%20Duet&serp_type=trends&trend_fbid=2114483315919634"
+    },
+    {
+      "title": "田馥甄小巨蛋演唱會倒數",
+      "description": "田馥甄《要去什麼地方》小巨蛋巡演將登場，歌迷領取門票並備戰實名驗票與應援小物",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%94%B0%E9%A6%A5%E7%94%84&serp_type=trends&trend_fbid=1160859070203686"
+    },
+    {
+      "title": "楊理博山林生活影片破兩百萬觀看",
+      "description": "公視《誰來晚餐》記錄台大電機畢業生楊理博移居台東山林，自給自足故事突破兩百萬次觀看",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A5%8A%E7%90%86%E5%8D%9A&serp_type=trends&trend_fbid=4331010380530589"
     },
     {
       "title": "TOPIK成績公布湧萬人排隊",
       "description": "韓國語文能力測驗公布成績，查詢系統湧入破萬人排隊，考生紛紛分享合格結果",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=TOPIK&serp_type=trends&trend_fbid=2643968449365631"
-    },
-    {
-      "title": "楊理博移居台東自給自足",
-      "description": "公視《誰來晚餐》記錄台大電機畢業生楊理博移居台東山林且自給自足生活8年",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A5%8A%E7%90%86%E5%8D%9A&serp_type=trends&trend_fbid=1481462447291819"
+      "link": "https://www.threads.com/search?q=TOPIK&serp_type=trends&trend_fbid=1662193399253541"
     },
     {
       "title": "《你卻愛著一個他》播出第19集",
       "description": "泰劇《你卻愛著一個他》迎來第19集，呈現主角群的精彩對戲與劇情進展",
-      "count": "126 則貼文",
+      "count": "127 則貼文",
       "link": "https://www.threads.com/search?q=%E3%80%8A%E4%BD%A0%E5%8D%BB%E6%84%9B%E8%91%97%E4%B8%80%E5%80%8B%E4%BB%96%E3%80%8B&serp_type=trends&trend_fbid=1151023337742015"
     },
     {
-      "title": "《沙丘：第三部》12月15日上映",
-      "description": "《沙丘：第三部》12月15日全台上映，特映觀眾盛讚視覺特效與音效震撼",
-      "count": "394 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8%E3%80%8B&serp_type=trends&trend_fbid=1199477039184046"
+      "title": "銀山溫泉12月未現積雪",
+      "description": "12月赴日本銀山溫泉旅客遇無雪情形，準備出發者持續緊盯當地天氣預報",
+      "count": "701 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%8A%80%E5%B1%B1%E6%BA%AB%E6%B3%89&serp_type=trends&trend_fbid=1157888680367238"
     },
     {
-      "title": "Nscale暫停美資料中心建設",
-      "description": "因融資未到位，Nscale暫停西維吉尼亞州資料中心建設計畫並推遲IPO",
-      "count": "975 則貼文",
-      "link": "https://www.threads.com/search?q=Nscale&serp_type=trends&trend_fbid=1423454526529806"
+      "title": "《沙丘：第三部》特映獲好評",
+      "description": "電影《沙丘：第三部》即將上映，搶先特映的視覺特效與音效表現獲得高度評價",
+      "count": "389 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8%E3%80%8B&serp_type=trends&trend_fbid=1191314873463593"
     },
     {
       "title": "台中眺高聖誕訂位秒殺額滿",
       "description": "台中景觀餐廳眺高迎來聖誕熱潮，12月25日等熱門時段線上訂位迅速額滿",
-      "count": "261 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9C%BA%E9%AB%98&serp_type=trends&trend_fbid=1670234721242696"
+      "count": "267 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9C%BA%E9%AB%98&serp_type=trends&trend_fbid=1706997557582193"
     },
     {
-      "title": "銀山溫泉晴朗無雪未見雪景",
-      "description": "山形縣銀山溫泉12月10日晴朗無雪，預訂冬季行程的旅客未能如願見到雪景",
-      "count": "688 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%8A%80%E5%B1%B1%E6%BA%AB%E6%B3%89&serp_type=trends&trend_fbid=2256756768524468"
+      "title": "Nscale暫停美資料中心工程",
+      "description": "英國AI雲端公司Nscale因融資未全數到位，分階段暫停西維吉尼亞州園區工程",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Nscale&serp_type=trends&trend_fbid=2323844795144708"
+    },
+    {
+      "title": "明道吳克群出席文聯恐挨罰",
+      "description": "藝人明道與吳克群以代表身分出席北京中國文聯大會，陸委會指已違反兩岸條例最高罰50萬",
+      "count": "153 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%98%8E%E9%81%93%E8%88%87%E5%90%B3%E5%85%8B%E7%BE%A4&serp_type=trends&trend_fbid=1154736260596479"
     }
   ]
 }
