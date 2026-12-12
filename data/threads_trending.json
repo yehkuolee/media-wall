@@ -1,23 +1,11 @@
 {
-  "updated_at": "2026-12-13T02:05:13.015929+08:00",
+  "updated_at": "2026-12-13T03:05:14.782853+08:00",
   "topics": [
     {
-      "title": "王品尾牙邀蕭敬騰演出遭抵制",
-      "description": "王品集團尾牙邀請蕭敬騰擔任壓軸嘉賓，部分消費者因其政治立場宣布拒絕前往旗下餐廳消費",
+      "title": "王品尾牙邀蕭敬騰遭抵制",
+      "description": "王品集團尾牙邀請蕭敬騰演出，部分消費者因其兩岸政治立場發起抵制行動",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%93%81%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=1887824515977456"
-    },
-    {
-      "title": "田馥甄巡演唱《諷刺的情書》",
-      "description": "田馥甄展開「要去什麼地方」巡演首場演出，現場演唱《諷刺的情書》並公開完整歌單",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%94%B0%E9%A6%A5%E7%94%84&serp_type=trends&trend_fbid=2437704920390476"
-    },
-    {
-      "title": "emoji2emoji符號對話",
-      "description": "emoji2emoji提供全球陌生人隨機連線，使用者全程僅能以表情符號進行匿名對話",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=emoji2emoji&serp_type=trends&trend_fbid=1493517539386092"
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%93%81%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=1543603614352612"
     },
     {
       "title": "陳沂喊話蔡康永看爆料遭抵制",
@@ -26,70 +14,82 @@
       "link": "https://www.threads.com/search?q=%E9%99%B3%E6%B2%82&serp_type=trends&trend_fbid=1493084133013399"
     },
     {
+      "title": "顏社21週年演唱會登場",
+      "description": "顏社K21演唱會登場，蛋堡攜手JABBERLOOP重現《過程》",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%A1%8F%E7%A4%BE&serp_type=trends&trend_fbid=1639841037812677"
+    },
+    {
+      "title": "TWS李炅潣翻唱改編Rap",
+      "description": "TWS翻唱《Love Options》，李炅潣在改編Rap中展現摘眼鏡與音色轉換",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E7%82%85%E6%BD%A3&serp_type=trends&trend_fbid=1054850154299324"
+    },
+    {
+      "title": "田馥甄小巨蛋唱《諷刺的情書》",
+      "description": "田馥甄在台北小巨蛋演唱會驚喜演唱《諷刺的情書》，高音表現獲得歌迷讚賞",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%94%B0%E9%A6%A5%E7%94%84&serp_type=trends&trend_fbid=29944136265199252"
+    },
+    {
+      "title": "美秀集團台中Legacy開唱",
+      "description": "美秀集團《等無》巡迴於12月12日至13日在台中Legacy舉行，吸引歌迷到場觀演",
+      "count": "352 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E7%A7%80%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=2459708924859220"
+    },
+    {
+      "title": "《戀愛兄妹2》公開出演者IG",
+      "description": "韓國實境秀《戀愛兄妹2》10位嘉賓個人IG全數公開，東秀與旼敘等手足互動展現感情走向",
+      "count": "131 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%88%80%E6%84%9B%E5%85%84%E5%A6%B92%E3%80%8B&serp_type=trends&trend_fbid=1146282658303606"
+    },
+    {
+      "title": "吳海嫄精緻舞台造型獲讚",
+      "description": "NMIXX隊長吳海嫄近期展現如公主般的甜美服裝造型與外貌，舞台表現備受肯定",
+      "count": "304 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%90%B3%E6%B5%B7%E5%AB%84&serp_type=trends&trend_fbid=1718723296290238"
+    },
+    {
+      "title": "防彈少年團唱《Look Here》",
+      "description": "防彈少年團在吉隆坡巡演首日驚喜演唱《Look Here》，時隔多年重返舞台",
+      "count": "314 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%98%B2%E5%BD%88%E5%B0%91%E5%B9%B4%E5%9C%98&serp_type=trends&trend_fbid=1158024829928328"
+    },
+    {
       "title": "時代櫻花季傳邀金希澈利特",
       "description": "活動釋出卡司線索，Super Junior成員金希澈與利特傳將合體登台演出",
-      "count": "618 則貼文",
+      "count": "630 則貼文",
       "link": "https://www.threads.com/search?q=%E6%99%82%E4%BB%A3%E6%AB%BB%E8%8A%B1%E5%AD%A3&serp_type=trends&trend_fbid=1163012949665575"
+    },
+    {
+      "title": "《辛亥隧道》辦特映徐若瑄現身",
+      "description": "改編自都市傳說的電影《辛亥隧道》舉辦特映，徐若瑄現身映後與觀眾互動",
+      "count": "264 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%BE%9B%E4%BA%A5%E9%9A%A7%E9%81%93%E3%80%8B&serp_type=trends&trend_fbid=29804525592475955"
+    },
+    {
+      "title": "滅火器高雄巨蛋開唱政要現身",
+      "description": "滅火器在高雄巨蛋開唱，陳其邁與沈伯洋等政要現身觀眾席與歌迷親切互動",
+      "count": "406 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%BB%85%E7%81%AB%E5%99%A8%E6%A8%82%E5%9C%98&serp_type=trends&trend_fbid=1596016669128832"
+    },
+    {
+      "title": "Music Bank東京開唱",
+      "description": "多組K-pop藝人於東京音樂節演出，錄製內容預計12月底播出",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=Music%20Bank&serp_type=trends&trend_fbid=1520572179948938"
     },
     {
       "title": "彭佳慧社頭開唱改編《舊夢》",
       "description": "彭佳慧受邀登上彰化社頭觀光節開唱，將在地芭樂與襪子融入經典歌曲《舊夢》歌詞",
-      "count": "146 則貼文",
+      "count": "149 則貼文",
       "link": "https://www.threads.com/search?q=%E5%BD%AD%E4%BD%B3%E6%85%A7&serp_type=trends&trend_fbid=2612863739119333"
-    },
-    {
-      "title": "幻藍小熊登新北耶誕城開唱",
-      "description": "女團GENBLUE幻藍小熊穿紅色聖誕裝亮相新北耶誕城，帶來《BADASS》等曲目熱力唱跳",
-      "count": "295 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B9%BB%E8%97%8D%E5%B0%8F%E7%86%8A&serp_type=trends&trend_fbid=29790123333945405"
     },
     {
       "title": "仁愛國小營養午餐現鼠便",
       "description": "台北市仁愛國小營養午餐傳出含老鼠排泄物，並遭指在選前隱匿通報延後處理",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BB%81%E6%84%9B%E5%9C%8B%E5%B0%8F&serp_type=trends&trend_fbid=1771912171217903"
-    },
-    {
-      "title": "李炅潣翻唱舞台獲歌迷讚賞",
-      "description": "TWS成員李炅潣翻唱《戀愛的條件》，改編Rap詞並以摘眼鏡動作展現舞台魅力",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E7%82%85%E6%BD%A3&serp_type=trends&trend_fbid=924473594022103"
-    },
-    {
-      "title": "BTS唱《Look Here》",
-      "description": "BTS在吉隆坡演唱會將《Look Here》選為首首隨機曲目",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8ALook%20Here%E3%80%8B&serp_type=trends&trend_fbid=1814483403109610"
-    },
-    {
-      "title": "黃鉉辰演唱會打鼓潑水與觀眾互動",
-      "description": "Stray Kids黃鉉辰在演唱會展現打鼓與潑水演出，韓知城台上踩壞其墨鏡成趣味插曲",
-      "count": "714 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E9%89%89%E8%BE%B0&serp_type=trends&trend_fbid=1139955182253212"
-    },
-    {
-      "title": "《辛亥隧道》辦特映徐若瑄現身",
-      "description": "改編自都市傳說的電影《辛亥隧道》舉辦特映，徐若瑄現身映後與觀眾互動",
-      "count": "253 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%BE%9B%E4%BA%A5%E9%9A%A7%E9%81%93%E3%80%8B&serp_type=trends&trend_fbid=1464409599238503"
-    },
-    {
-      "title": "雙子座流星雨登場社頂湧人潮",
-      "description": "屏東恆春社頂自然公園舉辦星空祭，吸引眾多民眾鋪野餐墊在草地上觀賞雙子座流星雨",
-      "count": "973 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9B%99%E5%AD%90%E5%BA%A7%E6%B5%81%E6%98%9F%E9%9B%A8&serp_type=trends&trend_fbid=2119365948708511"
-    },
-    {
-      "title": "許富凱壓軸獻唱冬戀蘭陽溫泉季",
-      "description": "歌手許富凱在宜蘭礁溪溫泉季晚會壓軸演出，獻唱多首經典曲目帶動全場氣氛",
-      "count": "106 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%A8%B1%E5%AF%8C%E5%87%B1&serp_type=trends&trend_fbid=1040671181662222"
-    },
-    {
-      "title": "《戀愛兄妹2》公開出演者IG",
-      "description": "韓國實境秀《戀愛兄妹2》10位嘉賓個人IG全數公開，東秀與旼敘等手足互動展現感情走向",
-      "count": "132 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%88%80%E6%84%9B%E5%85%84%E5%A6%B92%E3%80%8B&serp_type=trends&trend_fbid=1636105704379023"
+      "link": "https://www.threads.com/search?q=%E4%BB%81%E6%84%9B%E5%9C%8B%E5%B0%8F&serp_type=trends&trend_fbid=2976847742697340"
     }
   ]
 }
