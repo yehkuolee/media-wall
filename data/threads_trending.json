@@ -1,65 +1,77 @@
 {
-  "updated_at": "2026-12-13T21:05:14.374010+08:00",
+  "updated_at": "2026-12-13T22:05:12.900355+08:00",
   "topics": [
     {
-      "title": "朴軫永台灣開唱掀抵制退票潮",
-      "description": "JYP創辦人朴軫永將來台開唱，因周子瑜道歉影片未下架而遭抵制退票",
-      "count": "230 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9C%B4%E8%BB%AB%E6%B0%B8&serp_type=trends&trend_fbid=1201013405945546"
+      "title": "日籍男大遠百偷拍遭民眾壓制",
+      "description": "一名日籍男子在大遠百涉嫌偷拍企圖逃逸，被現場熱心民眾與店員合力攔阻壓制",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A4%A7%E9%81%A0%E7%99%BE%E5%81%B7%E6%8B%8D&serp_type=trends&trend_fbid=4719379141651628"
+    },
+    {
+      "title": "朴軫永來台開唱遭抵制",
+      "description": "朴軫永宣布將來台舉辦演唱會，網友因周子瑜國旗事件發起抵制與退票",
+      "count": "258 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9C%B4%E8%BB%AB%E6%B0%B8&serp_type=trends&trend_fbid=1684103366447655"
+    },
+    {
+      "title": "台鐵南迴線電力故障雙向中斷",
+      "description": "台鐵南迴線大武至瀧溪區間電車線無電，導致428次列車一度受困隧道且多班延誤",
+      "count": "",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5%E5%8D%97%E8%BF%B4%E7%B7%9A&serp_type=trends&trend_fbid=2084612332209801"
+    },
+    {
+      "title": "中和廟口廣濟宮一帶火警",
+      "description": "新北市中和廟口廣濟宮周邊發生火災竄出濃煙，警消獲報全力搶救並疏導交通",
+      "count": "147 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%AD%E5%92%8C%E5%BB%9F%E5%8F%A3&serp_type=trends&trend_fbid=1805661417216350"
+    },
+    {
+      "title": "華裔廚師梁傑財地鐵遇襲身亡",
+      "description": "紐約華裔廚師梁傑財搭地鐵遭圍毆不治，全美多地民眾集會悼念並要求正義",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A2%81%E5%82%91%E8%B2%A1&serp_type=trends&trend_fbid=1482622527332411"
+    },
+    {
+      "title": "朴成淏發私訊向粉絲示愛",
+      "description": "BOYNEXTDOOR成員朴成淏在私訊平台分享心聲並表達愛意，使部分粉絲感動落淚",
+      "count": "841 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9C%B4%E6%88%90%E6%B7%8F&serp_type=trends&trend_fbid=2031965857469584"
     },
     {
       "title": "CORTIS翻唱BTS經典歌曲",
-      "description": "男團CORTIS在日本舞台帶來特別表演，翻唱防彈少年團經典曲《Boy In Luv》",
+      "description": "男團CORTIS於音樂節目翻唱防彈少年團歌曲，舞台表現獲歌迷讚賞",
       "count": "2 萬則貼文",
-      "link": "https://www.threads.com/search?q=CORTIS&serp_type=trends&trend_fbid=4098985937064768"
+      "link": "https://www.threads.com/search?q=CORTIS&serp_type=trends&trend_fbid=1960693045017697"
+    },
+    {
+      "title": "觀音山硬漢嶺現低空雲海",
+      "description": "新北觀音山硬漢嶺12月13日傍晚出現低空雲海，夕陽映照吸引登山客捕捉美景",
+      "count": "175 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%A7%80%E9%9F%B3%E5%B1%B1%E9%9B%B2%E6%B5%B7&serp_type=trends&trend_fbid=4732505913698146"
+    },
+    {
+      "title": "米津玄師歌迷自製巡演應援物",
+      "description": "米津玄師巡演在即，歌迷自製貼紙與明信片等應援物，並相約在演唱會現場互相交換",
+      "count": "741 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1490178599923389"
+    },
+    {
+      "title": "富士山馬拉松河口湖登場",
+      "description": "2026富士山馬拉松吸引眾多跑者齊聚河口湖，沿途飽覽美景並獲精緻獎牌",
+      "count": "882 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A6%AC%E6%8B%89%E6%9D%BE&serp_type=trends&trend_fbid=1867496754453316"
+    },
+    {
+      "title": "碧潭小王子展閉幕煙火秀登場",
+      "description": "新北碧潭施放300秒小王子閉幕煙火秀，現場並結合咖啡節市集吸引遊客",
+      "count": "45 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%A2%A7%E6%BD%AD%E9%A2%A8%E6%99%AF%E5%8D%80&serp_type=trends&trend_fbid=1159423010204514"
     },
     {
       "title": "北一女中迎123週年校慶",
       "description": "眾多校友返校慶祝北一女中校慶，畢業儀隊校友跨屆登台演出成焦點",
-      "count": "257 則貼文",
+      "count": "259 則貼文",
       "link": "https://www.threads.com/search?q=%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD&serp_type=trends&trend_fbid=2162564284429642"
-    },
-    {
-      "title": "觀音山硬漢嶺現壯麗雲海",
-      "description": "新北觀音山硬漢嶺傍晚湧現低空雲海與夕陽晚霞，吸引大批民眾登山拍攝",
-      "count": "149 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%A7%80%E9%9F%B3%E5%B1%B1%E9%9B%B2%E6%B5%B7&serp_type=trends&trend_fbid=1647070697168866"
-    },
-    {
-      "title": "亞尼克生乳捲盲盒掀開箱潮",
-      "description": "亞尼克推出生乳捲盲盒吸引民眾試手氣，消費者紛紛開箱分享並發起口味交換",
-      "count": "68 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%9E%E5%B0%BC%E5%85%8B%E7%9B%B2%E7%9B%92&serp_type=trends&trend_fbid=1113421948407231"
-    },
-    {
-      "title": "社頭織襪芭樂節買氣熱絡",
-      "description": "彰化社頭織襪芭樂節吸引大批民眾採買，周邊湧現車潮且玖壹壹登台壓軸",
-      "count": "802 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%A4%BE%E9%A0%AD%E7%B9%94%E8%A5%AA%E8%8A%AD%E6%A8%82%E7%AF%80&serp_type=trends&trend_fbid=1313652500945083"
-    },
-    {
-      "title": "徐承宰與金元昊衛冕年終賽男雙",
-      "description": "韓國男雙組合徐承宰與金元昊在杭州擊敗中國對手，成功衛冕BWF年終賽冠軍",
-      "count": "",
-      "link": "https://www.threads.com/search?q=%E5%BE%90%E6%89%BF%E5%AE%B0%E8%88%87%E9%87%91%E5%85%83%E6%98%8A&serp_type=trends&trend_fbid=1711269357017348"
-    },
-    {
-      "title": "孫易磊出席應援粉絲見面會",
-      "description": "膳魔師為旅日選手孫易磊舉辦見面會，規劃尋寶與簽名等環節與球迷互動",
-      "count": "115 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%AD%AB%E6%98%93%E7%A3%8A&serp_type=trends&trend_fbid=1638354117535084"
-    },
-    {
-      "title": "玩家重溫《薩爾達傳說：時之笛》",
-      "description": "經典遊戲《薩爾達傳說：時之笛》掀熱潮，眾人分享迷宮進度、操作技巧與轉售二手片",
-      "count": "274 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%96%A9%E7%88%BE%E9%81%94%E5%82%B3%E8%AA%AA%EF%BC%9A%E6%99%82%E4%B9%8B%E7%AC%9B%E3%80%8B&serp_type=trends&trend_fbid=3009934109355783"
-    },
-    {
-      "title": "越後湯澤降雪不足影響滑雪場",
-      "description": "日本越後湯澤12月中旬積雪低於常態，部分滑雪場因融雪暫無法營運",
-      "count": "220 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%BE%A4&serp_type=trends&trend_fbid=3005782833129997"
     },
     {
       "title": "TXT高雄巨蛋演唱會門票售罄",
@@ -68,28 +80,16 @@
       "link": "https://www.threads.com/search?q=TXT&serp_type=trends&trend_fbid=1769002667914593"
     },
     {
-      "title": "《流亡黯道 2》開放免費遊玩",
-      "description": "《流亡黯道 2》開放免費遊玩，吸引大量玩家展開拓荒並組隊冒險",
-      "count": "81 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%B5%81%E4%BA%A1%E9%BB%AF%E9%81%93%202%E3%80%8B&serp_type=trends&trend_fbid=1132242219816535"
+      "title": "越後湯澤降雪不足影響滑雪場",
+      "description": "日本越後湯澤12月中旬積雪低於常態，部分滑雪場因融雪暫無法營運",
+      "count": "205 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%BE%A4&serp_type=trends&trend_fbid=3005782833129997"
     },
     {
-      "title": "奧田伊呂波遭爆戀愛緋聞",
-      "description": "《週刊文春》爆料乃木坂46成員奧田伊呂波戀愛，傳出已交往約一年半",
-      "count": "",
-      "link": "https://www.threads.com/search?q=%E5%A5%A7%E7%94%B0%E4%BC%8A%E5%91%82%E6%B3%A2&serp_type=trends&trend_fbid=1876958770003365"
-    },
-    {
-      "title": "Faker大阪見面會挑戰劍玉",
-      "description": "Faker在T1大阪活動挑戰劍玉，空檔看教學影片並幽默稱小兵死光很難過",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Faker&serp_type=trends&trend_fbid=2928116977572119"
-    },
-    {
-      "title": "STAYREAL快閃周邊熱銷售罄",
-      "description": "STAYREAL快閃活動吸引粉絲朝聖，扭蛋與限定卡片相繼發放完畢並售罄",
-      "count": "200 則貼文",
-      "link": "https://www.threads.com/search?q=STAYREAL&serp_type=trends&trend_fbid=3249138815477698"
+      "title": "蔡其昌看演唱會被誤認王義川",
+      "description": "蔡其昌在高雄巨蛋看滅火器演唱會遭認成王義川，發文澄清引來王義川幽默回應",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%94%A1%E5%85%B6%E6%98%8C&serp_type=trends&trend_fbid=1975236890584224"
     }
   ]
 }
