@@ -1,23 +1,65 @@
 {
-  "updated_at": "2026-12-14T08:05:12.475647+08:00",
+  "updated_at": "2026-12-14T09:05:15.443273+08:00",
   "topics": [
+    {
+      "title": "BTS公布日本巡演日程",
+      "description": "官方規劃在北海道及東京展開多場演出，並分階段開放會員進行門票抽選",
+      "count": "15 萬則貼文",
+      "link": "https://www.threads.com/search?q=BTS&serp_type=trends&trend_fbid=1490137675778772"
+    },
     {
       "title": "蘇巧慧缺席賴清德餐會",
       "description": "蘇巧慧請假缺席賴清德宴請候選人的餐敘，隨後現身顏社演唱會現場",
-      "count": "632 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%98%87%E5%B7%A7%E6%85%A7&serp_type=trends&trend_fbid=1187739857033797"
+      "count": "680 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%98%87%E5%B7%A7%E6%85%A7&serp_type=trends&trend_fbid=1649610393582965"
     },
     {
-      "title": "BIGBANG東京巨蛋合體開唱",
-      "description": "BIGBANG於東京巨蛋展開20週年巡演，大聲、G-DRAGON與太陽合體登台",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=BIGBANG&serp_type=trends&trend_fbid=1052404451241768"
+      "title": "閃電狼遭逆轉無緣AIC八強",
+      "description": "閃電狼在AIC瑞士輪遭ONE Team以2比3逆轉淘汰，無緣晉級八強賽",
+      "count": "431 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%96%83%E9%9B%BB%E7%8B%BC&serp_type=trends&trend_fbid=4695940790728502"
     },
     {
-      "title": "胡恂舞發布新單曲《捂著心跳》",
-      "description": "歌手胡恂舞正式推出新單曲《捂著心跳》，並在演出活動中帶來現場首唱",
-      "count": "260 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%83%A1%E6%81%82%E8%88%9E&serp_type=trends&trend_fbid=1470421655248347"
+      "title": "胡恂舞推出新單曲《捂著心跳》",
+      "description": "新作《捂著心跳》英文名為《Hush.》，歌手胡恂舞以清新甜美曲風帶動二創熱潮",
+      "count": "269 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%83%A1%E6%81%82%E8%88%9E&serp_type=trends&trend_fbid=1858989345314033"
+    },
+    {
+      "title": "聯準會宣布升息1碼",
+      "description": "因通膨偏高，聯準會調升基準利率至4%至4.25%並暗示恐續升息",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%81%AF%E6%BA%96%E6%9C%83&serp_type=trends&trend_fbid=2626211904514403"
+    },
+    {
+      "title": "大遠百男子涉偷拍遭壓制",
+      "description": "一名男子在大遠百涉嫌偷拍企圖逃跑，現場民眾與店員合力將其壓制並報警",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A4%A7%E9%81%A0%E7%99%BE%E5%81%B7%E6%8B%8D&serp_type=trends&trend_fbid=2407299663007936"
+    },
+    {
+      "title": "Toyz直播吐槽館長賣貨影片",
+      "description": "網紅Toyz直播觀看陳之漢推銷豬肉酥與高粱酒等宣傳影片並進行即時評論",
+      "count": "296 則貼文",
+      "link": "https://www.threads.com/search?q=Toyz&serp_type=trends&trend_fbid=1931640888190068"
+    },
+    {
+      "title": "陳忻玥登新北耶誕城開唱",
+      "description": "陳忻玥在2026新北耶誕城演出，現場演唱多首歌曲並與李杰明同台飆唱",
+      "count": "374 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%B3%E5%BF%BB%E7%8E%A5&serp_type=trends&trend_fbid=2000457884596313"
+    },
+    {
+      "title": "米津玄師劇場版主題曲上架",
+      "description": "米津玄師為《藥師少女的獨語》創作的主題曲正式上架，同步公開親繪封面",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1643386730339869"
+    },
+    {
+      "title": "奇美聖誕週末熱鬧登場",
+      "description": "奇美博物館展開聖誕週末活動，吸引民眾觀賞大型聖誕樹、逛市集與野餐",
+      "count": "293 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A5%87%E7%BE%8E%E8%81%96%E8%AA%95%E9%80%B1%E6%9C%AB&serp_type=trends&trend_fbid=1173868292034358"
     },
     {
       "title": "Meta Muse傳資安與停權疑慮",
@@ -26,70 +68,28 @@
       "link": "https://www.threads.com/search?q=Meta%20Muse&serp_type=trends&trend_fbid=1427869459145784"
     },
     {
-      "title": "日籍男子台中大遠百偷拍遭逮",
-      "description": "一名日籍男子涉嫌在台中大遠百更衣室偷拍，逃逸時遭民眾合力壓制並被警方移送法辦",
-      "count": "30 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%97%A5%E7%B1%8D%E7%94%B7%E5%AD%90&serp_type=trends&trend_fbid=40654377534207587"
+      "title": "市川動植物園獼猴胖奇病逝",
+      "description": "市川市動植物園人氣獼猴胖奇因病離世，園方於正門外設置獻花台供民眾悼念",
+      "count": "2 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=1774900490886961"
     },
     {
-      "title": "《復仇者聯盟：末日崛起》上映",
-      "description": "《復仇者聯盟：末日崛起》於多地上映，影迷搶購預售票並分享最佳音效與銀幕指南",
-      "count": "492 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B&serp_type=trends&trend_fbid=29758207230465911"
+      "title": "FNC男團成員跨團合作舞蹈",
+      "description": "崔敏煥與姜澯熙等五位FNC男團成員身穿王子服裝，合作演出《好きすぎて滅》挑戰",
+      "count": "",
+      "link": "https://www.threads.com/search?q=FNC%E5%A8%9B%E6%A8%82&serp_type=trends&trend_fbid=1019929500636021"
     },
     {
-      "title": "示威者以亞細亞的孤兒為標語",
-      "description": "中國示威者在美國反亞裔仇恨遊行中使用源自吳濁流小說的「亞細亞的孤兒」標語",
+      "title": "抗議者舉亞細亞的孤兒標語",
+      "description": "海外反歧視遊行出現《亞細亞的孤兒》標語，被指挪用台灣作家吳濁流著作符號",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%9E%E7%B4%B0%E4%BA%9E%E7%9A%84%E5%AD%A4%E5%85%92&serp_type=trends&trend_fbid=1651577230101514"
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E4%BA%9E%E7%B4%B0%E4%BA%9E%E7%9A%84%E5%AD%A4%E5%85%92%E3%80%8B&serp_type=trends&trend_fbid=30191246250461208"
     },
     {
-      "title": "歌迷準備米津玄師演唱會應援",
-      "description": "隨著臺北大巨蛋演出將近，歌迷陸續公開貼紙與徽章等自製應援物的發放交換資訊",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1638771687506846"
-    },
-    {
-      "title": "閃電狼遭逆轉無緣晉級八強",
-      "description": "《傳說對決》閃電狼遭ONE Team以3比2逆轉淘汰，隊伍後續可能面臨重組",
-      "count": "412 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%96%83%E9%9B%BB%E7%8B%BC&serp_type=trends&trend_fbid=2000672690907798"
-    },
-    {
-      "title": "幻藍小熊登新北耶誕城開唱",
-      "description": "女團在巨星耶誕演唱會熱力唱跳，接連帶來《Last Christmas》等曲目",
-      "count": "273 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B9%BB%E8%97%8D%E5%B0%8F%E7%86%8A&serp_type=trends&trend_fbid=1713553617004337"
-    },
-    {
-      "title": "陳忻玥登新北耶誕城開唱",
-      "description": "陳忻玥在2026新北耶誕城演出，現場演唱多首歌曲並與李杰明同台飆唱",
-      "count": "363 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E5%BF%BB%E7%8E%A5&serp_type=trends&trend_fbid=2000457884596313"
-    },
-    {
-      "title": "《藥師少女的獨語》播出第59集",
-      "description": "動畫《藥師少女的獨語》最新集數「宴」正式上線，觀眾期待下週名場面與後續劇情",
-      "count": "379 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%97%A5%E5%B8%AB%E5%B0%91%E5%A5%B3%E7%9A%84%E7%8D%A8%E8%AA%9E%E3%80%8B&serp_type=trends&trend_fbid=1519650486978944"
-    },
-    {
-      "title": "《絲之歌》推免費擴充悲慟之海",
-      "description": "《空洞騎士：絲之歌》推出免費擴充《悲慟之海》，新增釣魚系統、空戰機制與新頭目",
-      "count": "34 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E7%A9%BA%E6%B4%9E%E9%A8%8E%E5%A3%AB%EF%BC%9A%E7%B5%B2%E4%B9%8B%E6%AD%8C%E3%80%8B&serp_type=trends&trend_fbid=1140112738859269"
-    },
-    {
-      "title": "水晶宮2比1擊敗曼聯",
-      "description": "英超第15輪賽事水晶宮主場2比1戰勝曼聯，賽後曼聯憑淨勝球優勢排在第19名",
-      "count": "645 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B0%B4%E6%99%B6%E5%AE%AE&serp_type=trends&trend_fbid=3063145597356116"
-    },
-    {
-      "title": "63 ANGEL台北公演落幕",
-      "description": "日本表演團體63 ANGEL迎來15週年，於12月在台北順利完成第四回台灣特別公演",
-      "count": "260 則貼文",
-      "link": "https://www.threads.com/search?q=63%20ANGEL&serp_type=trends&trend_fbid=1586480163333137"
+      "title": "韓劇《百日謊言》迎來完結",
+      "description": "韓劇《百日謊言》全劇十六集完結，深刻結局描寫歷史動盪與自由價值",
+      "count": "568 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80%E3%80%8B&serp_type=trends&trend_fbid=1039968821770594"
     }
   ]
 }
