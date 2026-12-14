@@ -1,8 +1,13 @@
 {
- "updated_at": "2026-12-14T10:46:22+08:00",
+ "updated_at": "2026-12-14T10:51:28+08:00",
  "items": [
   {
-   "title": "實測GPT-6.3 Astra 黑悟空製作人喊慘絕人寰",
+   "title": "30秒吃完烤全雞豪豪失敗 店家被灌爆",
+   "link": "https://www.chinatimes.com/realtimenews/20261214000043-260404",
+   "first_seen": "2026-12-14T10:51:28+08:00"
+  },
+  {
+   "title": "實測最新GPT 黑悟空製作人喊慘絕人寰",
    "link": "https://www.chinatimes.com/realtimenews/20261214001346-260405",
    "first_seen": "2026-12-14T10:46:22+08:00"
   },
@@ -25,11 +30,6 @@
    "title": "何欣純小內閣出爐 首波名單一次看",
    "link": "https://www.chinatimes.com/realtimenews/20261214001353-260407",
    "first_seen": "2026-12-14T09:24:51+08:00"
-  },
-  {
-   "title": "台股強彈近千點 台積電狂拉70元",
-   "link": "https://www.chinatimes.com/realtimenews/20261214001306-260410",
-   "first_seen": "2026-12-14T09:04:29+08:00"
   }
  ]
 }
