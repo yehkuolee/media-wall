@@ -1,17 +1,23 @@
 {
-  "updated_at": "2026-12-14T18:05:14.244793+08:00",
+  "updated_at": "2026-12-14T19:05:14.622609+08:00",
   "topics": [
     {
       "title": "Threads傳系統故障",
       "description": "Threads出現重複貼文及瀏覽量無法正常顯示等狀況，多名用戶回報異常",
-      "count": "61 萬則貼文",
+      "count": "62 萬則貼文",
       "link": "https://www.threads.com/search?q=Threads&serp_type=trends&trend_fbid=1582416957026624"
     },
     {
       "title": "韓國YOZM優格登台開賣",
       "description": "韓國乾噎優格品牌YOZM進駐台灣7-11門市，單盒附果醬售價249元",
-      "count": "70 則貼文",
+      "count": "88 則貼文",
       "link": "https://www.threads.com/search?q=YOZM&serp_type=trends&trend_fbid=1885762132767206"
+    },
+    {
+      "title": "法拉利領隊Vasseur請辭",
+      "description": "法拉利接受領隊Fred Vasseur請辭，由執行長Benedetto Vigna暫代",
+      "count": "798 則貼文",
+      "link": "https://www.threads.com/search?q=Fred%20Vasseur&serp_type=trends&trend_fbid=2185775238707253"
     },
     {
       "title": "何欣純公布首波台中市府小內閣",
@@ -20,28 +26,16 @@
       "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=2410537649771847"
     },
     {
+      "title": "蔡依林演唱會門票開售",
+      "description": "蔡依林巡演門票全面開售吸引歌迷搶購，系統一度卡在付款確認後陸續順利出票",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%94%A1%E4%BE%9D%E6%9E%97&serp_type=trends&trend_fbid=30374044328866847"
+    },
+    {
       "title": "滅火器首登高雄巨蛋開唱",
       "description": "滅火器樂團一連兩天在高雄巨蛋舉辦演唱會，吸引陳其邁與滿場歌迷力挺",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%BB%85%E7%81%AB%E5%99%A8%E6%A8%82%E5%9C%98&serp_type=trends&trend_fbid=1864154001399087"
-    },
-    {
-      "title": "日本獼猴胖奇因病離世",
-      "description": "千葉市川市動植物園人氣日本獼猴胖奇於12月11日因病離世，得年1歲4個月",
-      "count": "2 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=29778266845143459"
-    },
-    {
-      "title": "GEODNET在台招募私設基準站",
-      "description": "境外業者GEODNET招募民眾私設GNSS基準站，安全單位示警恐助共軍提升打擊精度",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=GEODNET&serp_type=trends&trend_fbid=2610926266092254"
-    },
-    {
-      "title": "OpenAI發表GPT-6.3",
-      "description": "OpenAI推出旗艦模型GPT-6.3 Astra，主打提升推理能力並降低運算成本",
-      "count": "8 千則貼文",
-      "link": "https://www.threads.com/search?q=OpenAI&serp_type=trends&trend_fbid=1182999077566555"
+      "link": "https://www.threads.com/search?q=%E6%BB%85%E7%81%AB%E5%99%A8%E6%A8%82%E5%9C%98&serp_type=trends&trend_fbid=1864154001399087"
     },
     {
       "title": "竹北發放鄭朝方特調洗手乳",
@@ -50,46 +44,52 @@
       "link": "https://www.threads.com/search?q=%E9%84%AD%E6%9C%9D%E6%96%B9&serp_type=trends&trend_fbid=1027750343126521"
     },
     {
+      "title": "米津玄師發行新曲《春が灯り》",
+      "description": "米津玄師為《劇場版 藥師少女的獨語》打造主題曲《春が灯り》，並公開親繪封面",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1189185620502889"
+    },
+    {
+      "title": "OpenAI發表GPT-6.3",
+      "description": "OpenAI推出旗艦模型GPT-6.3 Astra，主打提升推理能力並降低運算成本",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=OpenAI&serp_type=trends&trend_fbid=1182999077566555"
+    },
+    {
       "title": "五月天電影首映登大巨蛋",
       "description": "五月天《5525 昨日重現》首映會於臺北大巨蛋登場，結合巨幕放映與團員映後演出",
       "count": "4 千則貼文",
       "link": "https://www.threads.com/search?q=%E4%BA%94%E6%9C%88%E5%A4%A9&serp_type=trends&trend_fbid=2240332029862819"
     },
     {
-      "title": "CORTIS翻唱BTS經典歌曲",
-      "description": "CORTIS於音樂節換上學院風制服，重新演繹防彈少年團經典歌曲〈Boy In Luv〉",
-      "count": "2 萬則貼文",
-      "link": "https://www.threads.com/search?q=CORTIS&serp_type=trends&trend_fbid=1774716133993927"
+      "title": "GEODNET招募民眾在台設站",
+      "description": "定位業者GEODNET在台招募架設基準站，國防部示警具國安風險並密切掌握情資",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=GEODNET&serp_type=trends&trend_fbid=1883454276122920"
     },
     {
-      "title": "富士山馬拉松於河口湖落幕",
-      "description": "2026年富士山馬拉松在河口湖順利完賽，賽道美景與麝香葡萄等補給物資獲得好評",
-      "count": "860 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A6%AC%E6%8B%89%E6%9D%BE&serp_type=trends&trend_fbid=2235673443653058"
+      "title": "日本獼猴Punch因病離世",
+      "description": "千葉縣市川市動植物園人氣日本獼猴Punch因病離世，得年1歲4個月",
+      "count": "5 萬則貼文",
+      "link": "https://www.threads.com/search?q=Punch&serp_type=trends&trend_fbid=2713877622404843"
+    },
+    {
+      "title": "Meta旗下服務大當機後恢復",
+      "description": "Facebook與IG等多項平台中午發生連線異常，官方搶修後已陸續恢復正常",
+      "count": "20 萬則貼文",
+      "link": "https://www.threads.com/search?q=Meta&serp_type=trends&trend_fbid=1823182083144650"
     },
     {
       "title": "Toyz直播酸館長中國賣貨",
       "description": "Toyz假釋返港後開直播，指陳之漢在中國電商推銷的豬肉酥刻意強加台灣價值",
-      "count": "435 則貼文",
+      "count": "474 則貼文",
       "link": "https://www.threads.com/search?q=Toyz&serp_type=trends&trend_fbid=1723376572697134"
     },
     {
-      "title": "台中大遠百偷拍男遭合力制伏",
-      "description": "一名男子在台中大遠百試衣間涉嫌偷拍企圖逃跑，遭家屬與熱心路人合力制伏",
-      "count": "99 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%A4%A7%E9%81%A0%E7%99%BE%E5%81%B7%E6%8B%8D&serp_type=trends&trend_fbid=4126000101028997"
-    },
-    {
-      "title": "金道勳回應TWS四人舞台發言",
-      "description": "TWS成員金道勳針對四人翻唱舞台公開發聲，粉絲出面澄清其言論遭到過度解讀",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E9%81%93%E5%8B%B3&serp_type=trends&trend_fbid=2109955610390346"
-    },
-    {
-      "title": "雙城論壇上海先遣團抵台場勘",
-      "description": "上海先遣團提前抵台參訪水資源中心與動物園，雙城論壇預計簽署合作備忘錄",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87&serp_type=trends&trend_fbid=1049046304904967"
+      "title": "BIGBANG高雄加場門票開賣",
+      "description": "2027年BIGBANG高雄加場門票開賣，歌迷成功搶購相約世運",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=BIGBANG&serp_type=trends&trend_fbid=2242873056623031"
     }
   ]
 }
