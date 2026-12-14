@@ -1,53 +1,65 @@
 {
-  "updated_at": "2026-12-14T10:05:12.660120+08:00",
+  "updated_at": "2026-12-14T11:05:13.218443+08:00",
   "topics": [
     {
-      "title": "何欣純公布台中市副市長人選",
-      "description": "台中市長當選人何欣純公布首波小內閣，宣布由張廖萬堅與林傑出任副市長",
+      "title": "何欣純公布台中市小內閣",
+      "description": "台中市長當選人何欣純公布首波13人團隊，張廖萬堅與林傑出任副市長",
       "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=1472840701603949"
+      "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=28627028146974132"
     },
     {
-      "title": "BTS公布日本巡演日程",
-      "description": "官方規劃在北海道及東京展開多場演出，並分階段開放會員進行門票抽選",
-      "count": "15 萬則貼文",
-      "link": "https://www.threads.com/search?q=BTS&serp_type=trends&trend_fbid=1490137675778772"
+      "title": "粉絲澄清金道勳直播發言",
+      "description": "粉絲指出TWS金道勳提及四人特別舞台的發言遭誤解，強調其原意代表全員一體",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E9%81%93%E5%8B%B3&serp_type=trends&trend_fbid=4345855432225322"
+    },
+    {
+      "title": "RESCENE將展開南韓巡演",
+      "description": "南韓女團RESCENE預計前往大田、光州與釜山巡演，門票僅透過Coupang Play販售",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=RESCENE&serp_type=trends&trend_fbid=2133480320665855"
+    },
+    {
+      "title": "Copter與Bank泰劇完結",
+      "description": "泰劇《Fool in Love》迎來第20集完結，主演Copter與Bank出席終映活動",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8AFool%20in%20Love%E3%80%8B&serp_type=trends&trend_fbid=1836059990844404"
+    },
+    {
+      "title": "雙城論壇16日台北登場",
+      "description": "台北上海雙城論壇將在晶華酒店舉行，上海先遣踩線團已抵台進行場勘",
+      "count": "718 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87&serp_type=trends&trend_fbid=2121665968483017"
     },
     {
       "title": "金唱片獎人氣藝人投票開跑",
       "description": "第41屆金唱片獎人氣獎於APP開放投票，BTS與PLAVE等粉絲全力動員",
-      "count": "40 則貼文",
+      "count": "43 則貼文",
       "link": "https://www.threads.com/search?q=%E9%87%91%E5%94%B1%E7%89%87%E7%8D%8E&serp_type=trends&trend_fbid=1184152774303163"
     },
     {
-      "title": "《鬼滅之刃》快閃展台北登場",
-      "description": "《鬼滅之刃》快閃展在台北信義登場，現場吸引大量預約中籤的粉絲搶購周邊",
+      "title": "ufotable快閃展台北登場",
+      "description": "ufotable快閃展於台北信義區登場，現場販售限定周邊與餐飲吸引粉絲排隊",
       "count": "",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E9%AC%BC%E6%BB%85%E4%B9%8B%E5%88%83%E3%80%8B%E5%BF%AB%E9%96%83%E5%B1%95&serp_type=trends&trend_fbid=2340296980147349"
+      "link": "https://www.threads.com/search?q=ufotable%E5%BF%AB%E9%96%83%E5%B1%95&serp_type=trends&trend_fbid=1195774586311557"
     },
     {
-      "title": "Astra生成可遊玩3D遊戲",
-      "description": "創作者運用OpenAI模型成功生成F1賽車與開放世界等多種可遊玩虛擬場景",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=GPT-6.3%20Astra&serp_type=trends&trend_fbid=1860336791946647"
+      "title": "日籍男大遠百偷拍遭民眾壓制",
+      "description": "一名日本籍男子在大遠百涉嫌偷拍企圖逃跑，遭多名熱心民眾合力圍捕制服",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A4%A7%E9%81%A0%E7%99%BE%E5%81%B7%E6%8B%8D&serp_type=trends&trend_fbid=2211506546380849"
     },
     {
-      "title": "胡恂舞推出新單曲《捂著心跳》",
-      "description": "歌手胡恂舞發布清新單曲《捂著心跳》，吸引許多歌迷收聽並改編翻唱",
-      "count": "290 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%83%A1%E6%81%82%E8%88%9E&serp_type=trends&trend_fbid=1710361907462158"
-    },
-    {
-      "title": "日本小獼猴胖奇病逝",
-      "description": "千葉縣市川市動植物園小獼猴胖奇12月11日病逝，享年1歲4個月",
+      "title": "日本獼猴胖奇因病離世",
+      "description": "千葉縣市川市動植物園1歲日本獼猴胖奇日前因病離世，園方設置獻花台供民眾悼念",
       "count": "2 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=1381102944002712"
+      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=1819617776008917"
     },
     {
-      "title": "ITZY將登高雄時代櫻花季",
-      "description": "2027時代櫻花季公開首波陣容，韓國女團ITZY確定於3月12日在高雄登台",
-      "count": "169 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%99%82%E4%BB%A3%E6%AB%BB%E8%8A%B1%E5%AD%A3&serp_type=trends&trend_fbid=1651662256272263"
+      "title": "Claude Duet全面開放",
+      "description": "Anthropic旗下AI代理Claude Duet取消候補名單，全面開放付費用戶使用",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=Claude%20Duet&serp_type=trends&trend_fbid=2684545705348069"
     },
     {
       "title": "ONE Team逆轉擊敗閃電狼",
@@ -56,40 +68,28 @@
       "link": "https://www.threads.com/search?q=ONE%20Team&serp_type=trends&trend_fbid=1168318572789549"
     },
     {
-      "title": "大遠百男子涉偷拍遭壓制",
-      "description": "一名男子在大遠百涉嫌偷拍企圖逃跑，現場民眾與店員合力將其壓制並報警",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A4%A7%E9%81%A0%E7%99%BE%E5%81%B7%E6%8B%8D&serp_type=trends&trend_fbid=2407299663007936"
+      "title": "胡恂舞推出新單曲《捂著心跳》",
+      "description": "歌手胡恂舞發布清新單曲《捂著心跳》，吸引許多歌迷收聽並改編翻唱",
+      "count": "312 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%83%A1%E6%81%82%E8%88%9E&serp_type=trends&trend_fbid=1710361907462158"
     },
     {
-      "title": "韓劇《百日謊言》正式完結",
-      "description": "金裕貞與朴珍榮主演的韓劇《百日謊言》迎來完結，以日本殖民統治時期為背景描寫亂世抉擇",
-      "count": "591 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80%E3%80%8B&serp_type=trends&trend_fbid=1863580988223433"
-    },
-    {
-      "title": "聯準會決議升息一碼",
-      "description": "美國聯準會將基準利率調升至4.00%至4.25%，並釋出未來可能持續升息的訊號",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%81%AF%E6%BA%96%E6%9C%83&serp_type=trends&trend_fbid=2292492481296278"
-    },
-    {
-      "title": "Toyz直播調侃館長電商商品",
-      "description": "實況主Toyz在直播中評析陳之漢於中國電商推廣的高粱與肉酥等商品",
-      "count": "320 則貼文",
-      "link": "https://www.threads.com/search?q=Toyz&serp_type=trends&trend_fbid=1813364513293018"
-    },
-    {
-      "title": "韓漫《在我懷中死去》推1C特惠",
-      "description": "韓國BL漫畫《在我懷中死去》推出限時1C特價，以深情角色設定與精緻分鏡獲好評",
-      "count": "168 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%9C%A8%E6%88%91%E6%87%B7%E4%B8%AD%E6%AD%BB%E5%8E%BB%E3%80%8B&serp_type=trends&trend_fbid=1908238010187264"
-    },
-    {
-      "title": "美遊行現《亞細亞的孤兒》標語",
-      "description": "中國民眾在美反歧視遊行使用《亞細亞的孤兒》標語，被指忽視原著歷史脈絡",
+      "title": "富士山馬拉松順利完賽",
+      "description": "2026富士山馬拉松落幕，跑者在低溫下眺望美景並完成全馬等賽事",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E4%BA%9E%E7%B4%B0%E4%BA%9E%E7%9A%84%E5%AD%A4%E5%85%92%E3%80%8B&serp_type=trends&trend_fbid=1162711113127289"
+      "link": "https://www.threads.com/search?q=%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A6%AC%E6%8B%89%E6%9D%BE&serp_type=trends&trend_fbid=1159873810269011"
+    },
+    {
+      "title": "OpenAI推出Astra模型",
+      "description": "OpenAI推出新模型GPT-6.3 Astra，支援影音解析與長時間自主除錯",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=GPT-6.3%20Astra&serp_type=trends&trend_fbid=1481059383375518"
+    },
+    {
+      "title": "米津玄師台北演唱會歌迷備應援",
+      "description": "為迎接米津玄師台北大巨蛋演唱會，歌迷自製徽章小卡等應援物並整理交換發放資訊",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=2711169649342738"
     }
   ]
 }
