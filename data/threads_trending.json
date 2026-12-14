@@ -1,11 +1,41 @@
 {
-  "updated_at": "2026-12-14T16:05:16.548759+08:00",
+  "updated_at": "2026-12-14T17:05:13.714315+08:00",
   "topics": [
+    {
+      "title": "日本獼猴胖奇因病離世",
+      "description": "千葉市川市動植物園人氣日本獼猴胖奇於12月11日因病離世，得年1歲4個月",
+      "count": "2 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=29778266845143459"
+    },
     {
       "title": "何欣純公布首波市府小內閣",
       "description": "台中市長當選人何欣純公布首波13人小內閣名單，副市長由張廖萬堅與林傑出任",
       "count": "5 千則貼文",
       "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=1693431149080501"
+    },
+    {
+      "title": "金道勳回應TWS四人舞台發言",
+      "description": "TWS成員金道勳針對四人翻唱舞台公開發聲，粉絲出面澄清其言論遭到過度解讀",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E9%81%93%E5%8B%B3&serp_type=trends&trend_fbid=2109955610390346"
+    },
+    {
+      "title": "Meta旗下平台大規模當機",
+      "description": "Facebook與IG等平台出現連線異常，部分用戶帳號遭自動登出且無法發文",
+      "count": "20 萬則貼文",
+      "link": "https://www.threads.com/search?q=Meta&serp_type=trends&trend_fbid=1504730348432818"
+    },
+    {
+      "title": "BIGBANG高雄加場開賣",
+      "description": "BIGBANG高雄世運演唱會加開場次，門票於12月14日上午全面啟售",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=BIGBANG&serp_type=trends&trend_fbid=1475515418044931"
+    },
+    {
+      "title": "沈伯洋直播獲逾200萬贊助",
+      "description": "立委沈伯洋線上直播在80分鐘內收到超過200萬元贊助，牽涉政治人物收益申報法規",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2386452328838290"
     },
     {
       "title": "Ozone開唱新北歡樂耶誕城",
@@ -14,16 +44,10 @@
       "link": "https://www.threads.com/search?q=Ozone&serp_type=trends&trend_fbid=1511453764384173"
     },
     {
-      "title": "市川市動植物園設獻花台悼念獼猴",
-      "description": "日本市川市動植物園在正門外設獻花台供民眾悼念小獼猴Punch，呼籲致哀勿攜帶食品",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B8%82%E5%B7%9D%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92&serp_type=trends&trend_fbid=2278383483089695"
-    },
-    {
-      "title": "BTS宣布日本巡演加場",
-      "description": "世界巡演《ARIRANG》將在札幌與東京加開9場，預計動員66萬名觀眾",
-      "count": "14 萬則貼文",
-      "link": "https://www.threads.com/search?q=BTS&serp_type=trends&trend_fbid=910943645409385"
+      "title": "Astra可依文字草圖生成遊戲",
+      "description": "使用者提供簡單文字或草圖，即可讓GPT-6.3 Astra建構出可遊玩的遊戲與3D模型",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=GPT-6.3%20Astra&serp_type=trends&trend_fbid=1185817247273741"
     },
     {
       "title": "大遠百偷拍男遭民眾合力制伏",
@@ -32,64 +56,40 @@
       "link": "https://www.threads.com/search?q=%E5%A4%A7%E9%81%A0%E7%99%BE%E5%81%B7%E6%8B%8D&serp_type=trends&trend_fbid=1720523963420833"
     },
     {
-      "title": "沈伯洋直播獲逾200萬贊助",
-      "description": "立委沈伯洋線上直播在80分鐘內收到超過200萬元贊助，牽涉政治人物收益申報法規",
-      "count": "2 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2386452328838290"
-    },
-    {
-      "title": "2026富士山馬拉松圓滿落幕",
-      "description": "賽事吸引眾多跑者跨海挑戰全馬與環湖路線，沿途飽覽壯麗美景並分享完賽紀錄",
-      "count": "935 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A6%AC%E6%8B%89%E6%9D%BE&serp_type=trends&trend_fbid=2008868890518809"
-    },
-    {
-      "title": "Astra可依文字草圖生成遊戲",
-      "description": "使用者提供簡單文字或草圖，即可讓GPT-6.3 Astra建構出可遊玩的遊戲與3D模型",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=GPT-6.3%20Astra&serp_type=trends&trend_fbid=1185817247273741"
-    },
-    {
-      "title": "粉絲澄清金道勳直播發言",
-      "description": "粉絲指出TWS金道勳提及四人特別舞台的發言遭誤解，強調其原意代表全員一體",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E9%81%93%E5%8B%B3&serp_type=trends&trend_fbid=4345855432225322"
-    },
-    {
-      "title": "《空洞騎士：絲之歌》擴充上線",
-      "description": "《空洞騎士：絲之歌》首部免費擴充《悲傷之海》正式上線，新增海洋區域與釣魚玩法",
-      "count": "35 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E7%A9%BA%E6%B4%9E%E9%A8%8E%E5%A3%AB%EF%BC%9A%E7%B5%B2%E4%B9%8B%E6%AD%8C%E3%80%8B&serp_type=trends&trend_fbid=1164333093194728"
-    },
-    {
-      "title": "米津玄師創作藥師少女主題曲",
-      "description": "電影《藥師少女的獨語》主題曲〈春が灯り〉由米津玄師創作，親繪封面新歌已於串流上線",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1652053956955444"
-    },
-    {
-      "title": "BIGBANG高雄加場門票完售",
-      "description": "BIGBANG高雄演唱會加場門票開賣，吸引歌迷搶購並迅速售罄",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=BIGBANG&serp_type=trends&trend_fbid=1538415971434052"
-    },
-    {
-      "title": "雙城論壇上海先遣團抵台場勘",
-      "description": "雙城論壇定於12月16日在台北登場，上海先遣代表團已提前抵台參訪市政設施",
-      "count": "989 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87&serp_type=trends&trend_fbid=3073509739662705"
+      "title": "SFT台灣汽車潮流文化祭落幕",
+      "description": "2026 SFT台灣汽車潮流文化祭於大台南會展中心落幕，現場展出逾400輛精選改裝車",
+      "count": "13 則貼文",
+      "link": "https://www.threads.com/search?q=SFT%20%E5%8F%B0%E7%81%A3%E6%B1%BD%E8%BB%8A%E6%BD%AE%E6%B5%81%E6%96%87%E5%8C%96%E7%A5%AD&serp_type=trends&trend_fbid=2147147206170172"
     },
     {
       "title": "Toyz直播評館長AI帶貨",
       "description": "實況主Toyz在直播觀看陳之漢AI帶貨影片，質疑其在中國電商以包裝台灣價值手法推銷",
-      "count": "386 則貼文",
+      "count": "404 則貼文",
       "link": "https://www.threads.com/search?q=Toyz&serp_type=trends&trend_fbid=1743756620653332"
     },
     {
-      "title": "中國人遊行舉亞細亞的孤兒標語",
-      "description": "部分中國人在美反歧視遊行舉「亞細亞的孤兒」標語，台灣民眾指該詞源自台灣文學脈絡",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%9E%E7%B4%B0%E4%BA%9E%E7%9A%84%E5%AD%A4%E5%85%92&serp_type=trends&trend_fbid=3087664154912821"
+      "title": "BTS宣布日本巡演加場",
+      "description": "世界巡演《ARIRANG》將在札幌與東京加開9場，預計動員66萬名觀眾",
+      "count": "14 萬則貼文",
+      "link": "https://www.threads.com/search?q=BTS&serp_type=trends&trend_fbid=910943645409385"
+    },
+    {
+      "title": "雙城論壇上海先遣團抵台場勘",
+      "description": "雙城論壇定於12月16日在台北登場，上海先遣代表團已提前抵台參訪市政設施",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87&serp_type=trends&trend_fbid=3073509739662705"
+    },
+    {
+      "title": "2026富士山馬拉松圓滿落幕",
+      "description": "賽事吸引眾多跑者跨海挑戰全馬與環湖路線，沿途飽覽壯麗美景並分享完賽紀錄",
+      "count": "891 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A6%AC%E6%8B%89%E6%9D%BE&serp_type=trends&trend_fbid=2008868890518809"
+    },
+    {
+      "title": "閃電狼AIC落敗無緣八強",
+      "description": "《傳說對決》閃電狼在AIC遭逆轉淘汰，現有五人陣容恐面臨重組",
+      "count": "597 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%96%83%E9%9B%BB%E7%8B%BC&serp_type=trends&trend_fbid=1188397120503585"
     }
   ]
 }
