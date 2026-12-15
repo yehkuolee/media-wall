@@ -1,6 +1,11 @@
 {
- "updated_at": "2026-12-15T09:04:01+08:00",
+ "updated_at": "2026-12-15T09:09:07+08:00",
  "items": [
+  {
+   "title": "台股下殺逾700點 台積電跌破2千元",
+   "link": "https://www.chinatimes.com/realtimenews/20261215001402-260410",
+   "first_seen": "2026-12-15T09:09:07+08:00"
+  },
   {
    "title": "桃園新屋大火 29歲母與2幼子葬身火窟",
    "link": "https://www.chinatimes.com/realtimenews/20261215001184-260402",
@@ -25,11 +30,6 @@
    "title": "國1仁德段統聯客運撞大貨車 13人送醫",
    "link": "https://www.chinatimes.com/realtimenews/20261215001098-260402",
    "first_seen": "2026-12-15T08:02:52+08:00"
-  },
-  {
-   "title": "美股收黑 費半跌3% 台指期夜盤跌474點",
-   "link": "https://www.chinatimes.com/realtimenews/20261215000972-260410",
-   "first_seen": "2026-12-15T07:37:25+08:00"
   }
  ]
 }
