@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-15T09:05:15.604318+08:00",
+  "updated_at": "2026-12-15T10:05:12.884284+08:00",
   "topics": [
+    {
+      "title": "BBC推出調查紀錄片《上岸》",
+      "description": "英國廣播公司推出紀錄片《上岸》，探討中國畢業生就業困境並揭發買職缺騙局",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E4%B8%8A%E5%B2%B8%E3%80%8B&serp_type=trends&trend_fbid=1951018502947724"
+    },
+    {
+      "title": "MISAMO將登時代櫻花季開唱",
+      "description": "時代櫻花季公布卡司，MISAMO確定於2027年3月13日在高雄夢時代廣場登場",
+      "count": "229 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%99%82%E4%BB%A3%E6%AB%BB%E8%8A%B1%E5%AD%A3&serp_type=trends&trend_fbid=1206825191694265"
+    },
+    {
+      "title": "觀眾期待《The Body》",
+      "description": "Netflix影集《The Body》以壓抑張力受矚目，觀眾聚焦角色情感並期待後續",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8AThe%20Body%E3%80%8B&serp_type=trends&trend_fbid=1700145495033676"
+    },
+    {
+      "title": "金鍾炫與李炫周公開認愛",
+      "description": "金鍾炫經紀公司證實與李炫周交往中，但否認外界盛傳的同居傳聞",
+      "count": "132 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E9%8D%BE%E7%82%AB&serp_type=trends&trend_fbid=1004298432335340"
+    },
+    {
+      "title": "OpenAI推出Astra模型",
+      "description": "OpenAI新旗艦模型Astra具音訊與影像感知功能，支援3D遊戲生成與車輛診斷",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=GPT-6.3%20Astra&serp_type=trends&trend_fbid=1887365485778612"
+    },
+    {
+      "title": "國防部編321億採購無人機",
+      "description": "這項逾321億元的標案預計採購2299套無人機系統，明訂排除陸資並於2027年開標",
+      "count": "128 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8E%A1%E8%B3%BC&serp_type=trends&trend_fbid=29679288245069762"
+    },
     {
       "title": "鄭朝方具育兒與寵物照顧經驗",
       "description": "新竹縣長當選人鄭朝方曾照顧出生十五天嬰兒，累計帶過七個小孩並兼職遛狗",
@@ -8,88 +44,52 @@
       "link": "https://www.threads.com/search?q=%E9%84%AD%E6%9C%9D%E6%96%B9&serp_type=trends&trend_fbid=29570929685906507"
     },
     {
-      "title": "蘋果釋出iOS 27.3",
-      "description": "蘋果釋出iOS 27.3，Siri AI支援繁體中文並更新健康與Safari功能",
+      "title": "蘋果釋出iOS 27.3更新",
+      "description": "新版iOS 27.3首度開放Siri AI支援繁體中文，並帶來全新健康App與安全修補",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=iOS%2027.3&serp_type=trends&trend_fbid=29606377582348753"
+      "link": "https://www.threads.com/search?q=iOS%2027.3&serp_type=trends&trend_fbid=1479351867046266"
     },
     {
-      "title": "金鍾炫與李玹珠承認戀情",
-      "description": "經紀公司證實金鍾炫與李玹珠交往中，但否認同居等其他傳聞",
-      "count": "20 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E9%8D%BE%E7%82%AB%E8%88%87%E6%9D%8E%E7%8E%B9%E7%8F%A0&serp_type=trends&trend_fbid=1182329177858962"
-    },
-    {
-      "title": "馬文君提案刪除陸軍無人機預算",
-      "description": "立委馬文君以營區施工為由提案刪除陸軍近5000萬元無人機預算，陸軍則主張有巡察需求",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%A6%AC%E6%96%87%E5%90%9B&serp_type=trends&trend_fbid=2359058418214465"
-    },
-    {
-      "title": "TWS翻唱《戀愛的條件》",
-      "description": "男團TWS釋出翻唱BESTie《戀愛的條件》直拍影片吸引大量觀看",
+      "title": "沈伯洋開直播與支持者互動",
+      "description": "立委沈伯洋在YouTube開啟直播，支持者相約鎖定收看並留言贊助",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=TWS&serp_type=trends&trend_fbid=2086987768924200"
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1676086600167462"
     },
     {
-      "title": "日本人氣幼猴胖奇離世",
-      "description": "市川市動植物園1歲幼猴胖奇於12月11日離世，生前常抱玩偶融入猴群",
+      "title": "支持者聲援蔣萬安籲停止攻擊",
+      "description": "沈伯洋支持者持續檢視台北市政並表態不發動罷免，挺蔣支持者則呼籲停止選後攻擊",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=924094827393594"
+      "link": "https://www.threads.com/search?q=%E8%94%A3%E8%90%AC%E5%AE%89&serp_type=trends&trend_fbid=1471791747869918"
     },
     {
-      "title": "甲骨文最新財報優於預期",
-      "description": "甲骨文公布單季營收年增38%至221億美元，獲利與雲端業績雙雙超越預期",
+      "title": "甲骨文季度營收獲利超預期",
+      "description": "甲骨文單季營收達221億美元且獲利優於預期，受雲端基礎設施成長帶動",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%94%B2%E9%AA%A8%E6%96%87&serp_type=trends&trend_fbid=2243177623295406"
+      "link": "https://www.threads.com/search?q=%E7%94%B2%E9%AA%A8%E6%96%87&serp_type=trends&trend_fbid=1463076009141124"
     },
     {
-      "title": "個人版Gemini Agent上線",
-      "description": "Google推出個人版Gemini Agent，可整合郵件與行事曆協助排程",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Gemini%20Agent&serp_type=trends&trend_fbid=1015414541153609"
+      "title": "假冒Apple禮品卡扣款詐騙現蹤",
+      "description": "詐騙訊息謊稱Apple ID購買9萬元禮品卡扣款失敗，要求聯繫假LINE客服",
+      "count": "85 則貼文",
+      "link": "https://www.threads.com/search?q=Apple%E7%A6%AE%E5%93%81%E5%8D%A1%E8%A9%90%E9%A8%99&serp_type=trends&trend_fbid=1448514237497503"
     },
     {
-      "title": "輝達遭降評股價跌至近期低點",
-      "description": "多家投行因AI支出疑慮調降輝達長期營收預估，其股價收跌約3.1%",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%BC%9D%E9%81%94&serp_type=trends&trend_fbid=2637118756757402"
-    },
-    {
-      "title": "亞洲明星盛典高雄登場",
-      "description": "2026年亞洲明星盛典於高雄國家體育場舉行，眾多藝人接連登台演出吸引大批歌迷",
-      "count": "24 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%9E%E6%B4%B2%E6%98%8E%E6%98%9F%E7%9B%9B%E5%85%B8&serp_type=trends&trend_fbid=1205607958600754"
-    },
-    {
-      "title": "日產公開全新Skyline",
-      "description": "日產先行亮相第14代Skyline，搭載3.0升雙渦輪引擎，預計2027年春季上市",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=Nissan%20Skyline&serp_type=trends&trend_fbid=2564883574007040"
-    },
-    {
-      "title": "黃國昌推模仿片調侃街拍事件",
-      "description": "實況主在街頭直播拍街景遭路人詢問國安問題，立委黃國昌推出模仿影片調侃",
+      "title": "黃國昌街頭拿蘋果示範拍片",
+      "description": "黃國昌在網路節目中手持蘋果拍攝，示範以「在拍Apple」回應街景拍攝的國安疑慮",
       "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%9C%8B%E6%98%8C&serp_type=trends&trend_fbid=1132736319598005"
+      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%9C%8B%E6%98%8C&serp_type=trends&trend_fbid=1172235472461668"
     },
     {
-      "title": "川普盼與伊朗協議重申無核底線",
-      "description": "美國總統川普表示希望與德黑蘭達成協議，同時重申伊朗絕不能擁有核武器",
+      "title": "美股四大指數全面收跌",
+      "description": "受科技股賣壓與升息疑慮影響，道瓊跌逾1%且費半指數重挫3.07%",
+      "count": "7 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E8%82%A1&serp_type=trends&trend_fbid=1701290858211707"
+    },
+    {
+      "title": "卓榮泰拒副署立院三讀法案",
+      "description": "行政院長卓榮泰多次未副署國會法案，朝野聚焦副署權界限與立院倒閣權",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B7%9D%E6%99%AE&serp_type=trends&trend_fbid=2512946535781389"
-    },
-    {
-      "title": "韓國YOZM優格登台開賣",
-      "description": "韓國人氣品牌YOZM乾噎希臘優格進駐台灣超商，單盒售價新台幣249元",
-      "count": "170 則貼文",
-      "link": "https://www.threads.com/search?q=YOZM%E5%84%AA%E6%A0%BC&serp_type=trends&trend_fbid=1845345636612779"
-    },
-    {
-      "title": "卓榮泰對立院法案11次不副署",
-      "description": "行政院長卓榮泰對立法院三讀法案累計11次不副署，各方聚焦權力分立與制衡機制",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8D%93%E6%A6%AE%E6%B3%B0&serp_type=trends&trend_fbid=1164686633204103"
+      "link": "https://www.threads.com/search?q=%E5%8D%93%E6%A6%AE%E6%B3%B0&serp_type=trends&trend_fbid=40729973443314436"
     }
   ]
 }
