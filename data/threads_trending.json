@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:05:13.180621+08:00",
+  "updated_at": "2026-12-16T11:05:15.995616+08:00",
   "topics": [
     {
       "title": "BESTie爭節目一位遭反超",
@@ -8,10 +8,22 @@
       "link": "https://www.threads.com/search?q=BESTie&serp_type=trends&trend_fbid=2718699271904954"
     },
     {
-      "title": "《復仇者聯盟：末日崛起》上映",
-      "description": "許多影迷清晨前往各地影城排隊搶看首場放映，並領取特典套票與電影海報",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7&serp_type=trends&trend_fbid=1554458116499845"
+      "title": "朴軫永台北演唱會遭呼籲抵制",
+      "description": "因JYP官方地圖抹除台灣與周子瑜事件，朴軫永台北演唱會遭民眾呼籲抵制",
+      "count": "345 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9C%B4%E8%BB%AB%E6%B0%B8&serp_type=trends&trend_fbid=1648971713109050"
+    },
+    {
+      "title": "國泰CUBE卡公布新權益",
+      "description": "國泰世華CUBE卡調整2027上半年權益，移除超商與訂房平台並調高哩程兌換門檻",
+      "count": "302 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%9C%8B%E6%B3%B0CUBE%E5%8D%A1&serp_type=trends&trend_fbid=2202866693647706"
+    },
+    {
+      "title": "新海誠將發表全新動畫電影",
+      "description": "新海誠預計於12月17日舉行新作發表會，公開繼《鈴芽之旅》後睽違4年的最新電影",
+      "count": "202 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%B0%E6%B5%B7%E8%AA%A0&serp_type=trends&trend_fbid=2154513678514470"
     },
     {
       "title": "網紅赴西藏拍藏服寫真",
@@ -20,46 +32,34 @@
       "link": "https://www.threads.com/search?q=%E8%A5%BF%E8%97%8F%E6%97%85%E9%81%8A&serp_type=trends&trend_fbid=2758114061293710"
     },
     {
-      "title": "國安基金研擬擴編至2兆元",
-      "description": "立法院審查條例修正草案，朝野研擬將國安基金規模擴編至最高2兆元",
-      "count": "423 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91&serp_type=trends&trend_fbid=1845354243356044"
-    },
-    {
-      "title": "虛擬男團SKI:PHIX正式出道",
-      "description": "SHICS企劃推出四人虛擬男團SKI:PHIX，並公開出道單曲MV與3D演出",
-      "count": "330 則貼文",
-      "link": "https://www.threads.com/search?q=SKI%3APHIX&serp_type=trends&trend_fbid=3114796242200908"
-    },
-    {
-      "title": "中市府說明耶誕嘉年華預算與設計",
-      "description": "針對耶誕嘉年華預算與展區裝置設計，台中市新聞局表示經費涵蓋三大展區並要求廠商釐清",
-      "count": "632 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF&serp_type=trends&trend_fbid=1122817574124447"
-    },
-    {
       "title": "台積電股價跌破2000元",
       "description": "受美股與權值股走弱拖累，台積電跌破2000元，台股早盤重挫千點",
       "count": "1 萬則貼文",
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB&serp_type=trends&trend_fbid=1192205033364394"
     },
     {
-      "title": "沈伯洋直播獲逾350萬贊助",
-      "description": "立委沈伯洋開直播組裝鋼彈與推薦書籍，吸引逾16萬人同時在線並獲350萬元贊助",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2251410305799522"
+      "title": "SKI:PHIX正式出道",
+      "description": "虛擬男團SKI:PHIX正式出道，公開出道曲《Everlight Chaser》",
+      "count": "367 則貼文",
+      "link": "https://www.threads.com/search?q=SKI%3APHIX&serp_type=trends&trend_fbid=40950706351211722"
+    },
+    {
+      "title": "新青安3.0最高貸1500萬",
+      "description": "新青安3.0依家庭資格劃分最高1500萬元額度，並提供最長5年寬限期",
+      "count": "77 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%893.0&serp_type=trends&trend_fbid=4628117384144143"
+    },
+    {
+      "title": "台中耶誕嘉年華裝置遭指撞款",
+      "description": "台中耶誕奇幻城堡遭指與電商商品撞款，市府表示燈飾為原創設計並已要求廠商釐清",
+      "count": "655 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF&serp_type=trends&trend_fbid=1205065769011003"
     },
     {
       "title": "陶晶瑩接雙城論壇主持棒",
       "description": "陶晶瑩擔任2026台北上海雙城論壇主論壇主持人，創下首位藝人主持紀錄",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B6%E6%99%B6%E7%91%A9&serp_type=trends&trend_fbid=3251211988420691"
-    },
-    {
-      "title": "台灣多地清晨現火燒雲",
-      "description": "全台多地清晨日出出現火燒雲景觀，天際染上粉橘與橘紅色漸層霞光",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%81%AB%E7%87%92%E9%9B%B2&serp_type=trends&trend_fbid=2079452489339297"
+      "link": "https://www.threads.com/search?q=%E9%99%B6%E6%99%B6%E7%91%A9&serp_type=trends&trend_fbid=1477713140559125"
     },
     {
       "title": "《沙丘3》上映吸引影迷進戲院",
@@ -68,16 +68,16 @@
       "link": "https://www.threads.com/search?q=%E6%B2%99%E4%B8%983&serp_type=trends&trend_fbid=2357091688469560"
     },
     {
-      "title": "《信號2》播至第5集劇情反轉",
-      "description": "韓劇《信號2》播出至第5集，時間線改寫與多重反轉情節讓觀眾期待剩餘3集收尾",
-      "count": "318 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E4%BF%A1%E8%99%9F2%E3%80%8B&serp_type=trends&trend_fbid=1789591116126286"
+      "title": "Stray Kids巨蛋開唱",
+      "description": "Stray Kids於12月12日在台北大巨蛋開唱，演出結束後歌迷依然沉浸其中",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=Stray%20Kids&serp_type=trends&trend_fbid=4614351898893497"
     },
     {
-      "title": "Stray Kids歌迷交換互動畫面",
-      "description": "Stray Kids演唱會落幕，歌迷分享心得並互相徵求交換近距離互動畫面",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=Stray%20Kids&serp_type=trends&trend_fbid=1720536662389101"
+      "title": "沈伯洋直播獲350萬贊助",
+      "description": "立委沈伯洋直播組模型並推薦書單，累計獲得逾350萬元贊助且書籍售罄",
+      "count": "3 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1511510057837710"
     },
     {
       "title": "輝達暫停出貨中國多款AI晶片",
@@ -86,10 +86,10 @@
       "link": "https://www.threads.com/search?q=%E8%BC%9D%E9%81%94&serp_type=trends&trend_fbid=1355073556709727"
     },
     {
-      "title": "新青安3.0公布房貸額度與資格",
-      "description": "新青安3.0依家庭類別最高可貸1500萬元，申貸者須未滿50歲且年所得200萬元以下",
-      "count": "81 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%893.0&serp_type=trends&trend_fbid=1935292854307271"
+      "title": "《信號2》第五集揭對講機秘密",
+      "description": "韓劇《信號2》第五集揭露對講機秘密，全季共八集進入結局倒數",
+      "count": "319 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E4%BF%A1%E8%99%9F2%E3%80%8B&serp_type=trends&trend_fbid=1755282766223806"
     }
   ]
 }
