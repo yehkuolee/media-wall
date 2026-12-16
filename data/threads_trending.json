@@ -1,53 +1,47 @@
 {
-  "updated_at": "2026-12-17T04:05:16.674135+08:00",
+  "updated_at": "2026-12-17T05:05:12.687072+08:00",
   "topics": [
+    {
+      "title": "Tomorrowland預登記",
+      "description": "Tomorrowland Thailand將於2027年登陸芭達雅，現已開放購票預先登記",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=Tomorrowland&serp_type=trends&trend_fbid=1147096524825268"
+    },
+    {
+      "title": "《復仇者聯盟5》正式上映",
+      "description": "《復仇者聯盟5》上映，觀眾聚焦索爾命運、尚氣與末日博士表現及片尾彩蛋",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5%E3%80%8B&serp_type=trends&trend_fbid=2204533813759205"
+    },
+    {
+      "title": "李正皓分析中共網軍介選",
+      "description": "李正皓指出中科天機投入千萬打造網軍，利用AI投放並瞄準2028大選",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E6%AD%A3%E7%9A%93&serp_type=trends&trend_fbid=1203037359049181"
+    },
+    {
+      "title": "SJ-D&E直播慶出道15週年",
+      "description": "東海與銀赫於15週年紀念直播公開先行曲《FACE CHECK》MV並吹蠟燭慶祝",
+      "count": "702 則貼文",
+      "link": "https://www.threads.com/search?q=SUPER%20JUNIOR-D%26E&serp_type=trends&trend_fbid=1825326242058267"
+    },
     {
       "title": "《神魔之塔》推約會大作戰加倍",
       "description": "《神魔之塔》推出《約會大作戰》合作加倍活動，玩家分享十香與狂三等角色抽取戰果",
-      "count": "58 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%A5%9E%E9%AD%94%E4%B9%8B%E5%A1%94&serp_type=trends&trend_fbid=1108899682175596"
+      "count": "60 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%A5%9E%E9%AD%94%E4%B9%8B%E5%A1%94&serp_type=trends&trend_fbid=2364670494293354"
+    },
+    {
+      "title": "盧秀燕提捷運七線齊發規劃",
+      "description": "台中市長盧秀燕視察捷運藍線工程並主張多線同步推進，說明藍線歷經七年中央審查核定",
+      "count": "9 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9B%A7%E7%A7%80%E7%87%95&serp_type=trends&trend_fbid=1132792046249841"
     },
     {
       "title": "民眾黨團發函北大索沈伯洋資料",
       "description": "民眾黨立院黨團以問政為由發函臺北大學，要求限期提供立委沈伯洋任教時的兼職與研究資料",
       "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B0%91%E7%9C%BE%E9%BB%A8%E5%9C%98&serp_type=trends&trend_fbid=1854224849146336"
-    },
-    {
-      "title": "比特幣跌破4.5萬美元",
-      "description": "比特幣價格下探4.4萬美元附近，市場恐慌與貪婪指數降至個位數的極度恐慌區間",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%AF%94%E7%89%B9%E5%B9%A3&serp_type=trends&trend_fbid=4502130480052414"
-    },
-    {
-      "title": "織田翔希決定加盟讀賣巨人",
-      "description": "獲第一指名的橫濱高中投手織田翔希，經松井秀喜遊說後決定加盟讀賣巨人隊",
-      "count": "602 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%B9%94%E7%94%B0%E7%BF%94%E5%B8%8C&serp_type=trends&trend_fbid=2148427719115968"
-    },
-    {
-      "title": "MBC歌謠大祭典公布主持陣容",
-      "description": "《2026 MBC 歌謠大祭典》由Karina、珉豪與道勳主持，台灣確定同步轉播",
-      "count": "65 則貼文",
-      "link": "https://www.threads.com/search?q=MBC%E6%AD%8C%E8%AC%A0%E5%A4%A7%E7%A5%AD%E5%85%B8&serp_type=trends&trend_fbid=1330683019233061"
-    },
-    {
-      "title": "朱俐靜冥誕歌迷發文思念",
-      "description": "已故歌手朱俐靜迎來冥誕，歌迷與好友紛紛發文悼念並重溫代表作《存在的力量》",
-      "count": "140 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9C%B1%E4%BF%90%E9%9D%9C&serp_type=trends&trend_fbid=2044902449516800"
-    },
-    {
-      "title": "邱鋒澤直播示範端便當跑酷",
-      "description": "邱鋒澤在直播中親自示範手持麻婆豆腐便當在公園奔跑，實測迅速移動中如何端平便當",
-      "count": "458 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%82%B1%E9%8B%92%E6%BE%A4&serp_type=trends&trend_fbid=2926159447780783"
-    },
-    {
-      "title": "黃仁勳閉門聽證證詞遭國會審查",
-      "description": "黃仁勳在美閉門聽證坦承與外籍女性有性關係，國會正審查其證詞是否涉偽證與國安風險",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E4%BB%81%E5%8B%B3&serp_type=trends&trend_fbid=1970669590561796"
+      "link": "https://www.threads.com/search?q=%E6%B0%91%E7%9C%BE%E9%BB%A8%E5%9C%98&serp_type=trends&trend_fbid=1166028792798655"
     },
     {
       "title": "寬宏售票全面鎖定會員帳號",
@@ -56,40 +50,46 @@
       "link": "https://www.threads.com/search?q=%E5%AF%AC%E5%AE%8F%E5%94%AE%E7%A5%A8&serp_type=trends&trend_fbid=1000230759495188"
     },
     {
-      "title": "中華電信網路傳斷線降速",
-      "description": "部分用戶反映中華電信寬頻與行動網路連線中斷且網速變慢，影響上網與電視收看",
-      "count": "666 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1&serp_type=trends&trend_fbid=1481492830114865"
+      "title": "邱莉莉勝出台南綠營議長假投票",
+      "description": "民進黨台南市議會黨團假投票由邱莉莉搭檔余柷青勝出，林志展等13名議員離席拒投",
+      "count": "518 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%82%B1%E8%8E%89%E8%8E%89&serp_type=trends&trend_fbid=29520686627594285"
     },
     {
-      "title": "盧秀燕主張台中捷運7線齊發",
-      "description": "台中市長盧秀燕稱捷運藍線歷經中央審查7年核定，並提出捷運7線齊發構想",
-      "count": "9 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9B%A7%E7%A7%80%E7%87%95&serp_type=trends&trend_fbid=1900081347897403"
+      "title": "邱鋒澤直播示範端便當跑步",
+      "description": "邱鋒澤在直播中手拿便當於公園跑步，實測約33秒完成並分享平穩不晃動的訣竅",
+      "count": "459 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%82%B1%E9%8B%92%E6%BE%A4&serp_type=trends&trend_fbid=2427295048084677"
+    },
+    {
+      "title": "朱俐靜冥誕歌迷發文思念",
+      "description": "已故歌手朱俐靜迎來冥誕，歌迷與好友紛紛發文悼念並重溫代表作《存在的力量》",
+      "count": "142 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9C%B1%E4%BF%90%E9%9D%9C&serp_type=trends&trend_fbid=1704351494807331"
     },
     {
       "title": "《小孩才做選擇》辦首映記者會",
       "description": "公視台語台家庭劇《小孩才做選擇》舉辦特映會，預計12月20日起每週日首播",
       "count": "298 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%B0%8F%E5%AD%A9%E6%89%8D%E5%81%9A%E9%81%B8%E6%93%87%E3%80%8B&serp_type=trends&trend_fbid=1848498906383345"
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%B0%8F%E5%AD%A9%E6%89%8D%E5%81%9A%E9%81%B8%E6%93%87%E3%80%8B&serp_type=trends&trend_fbid=1478524887115890"
     },
     {
-      "title": "陶晶瑩接雙城論壇主持",
-      "description": "藝人陶晶瑩接下台北與上海雙城論壇主持，有人揚言抵制亦有人表達支持",
+      "title": "陶晶瑩首度主持雙城論壇",
+      "description": "第17屆雙城論壇打破慣例由陶晶瑩主持，台北市長蔣萬安肯定其專業表現",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B6%E6%99%B6%E7%91%A9&serp_type=trends&trend_fbid=1343694464547815"
+      "link": "https://www.threads.com/search?q=%E9%99%B6%E6%99%B6%E7%91%A9&serp_type=trends&trend_fbid=1157359967188664"
     },
     {
-      "title": "民進黨南市議長假投票邱莉莉勝",
-      "description": "民進黨台南市黨團假投票由邱莉莉與余柷青勝出，十三名議員因質疑程序離席抗議",
-      "count": "527 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%82%B1%E8%8E%89%E8%8E%89&serp_type=trends&trend_fbid=3311187589078604"
+      "title": "黃仁勳於聽證會坦承婚外情",
+      "description": "黃仁勳在美國國會閉門聽證會坦承婚外情，議員針對其證詞與國安風險展開調查",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%BB%83%E4%BB%81%E5%8B%B3&serp_type=trends&trend_fbid=1484471837152504"
     },
     {
-      "title": "威立秀草莓大福訂單排到年後",
-      "description": "土城名店威立秀預約電話難以撥通，現場湧現排隊登記人潮，訂單已排至春節後",
-      "count": "123 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A8%81%E7%AB%8B%E7%A7%80&serp_type=trends&trend_fbid=1844127470365823"
+      "title": "《復仇者聯盟：末日崛起》上映",
+      "description": "漫威電影《復仇者聯盟：末日崛起》上映，呈現索爾等角色面對末日博士的情節",
+      "count": "7 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B&serp_type=trends&trend_fbid=1027036603234253"
     }
   ]
 }
