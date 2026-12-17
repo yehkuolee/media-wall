@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T05:05:12.673955+08:00",
+  "updated_at": "2026-12-18T06:05:13.166030+08:00",
   "topics": [
     {
       "title": "台灣現首例本土茲卡病例",
       "description": "台中一名無出國史男性確診本土茲卡病毒，其活動的太平區步道已列為風險區",
-      "count": "452 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8C%B2%E5%8D%A1%E7%97%85%E6%AF%92&serp_type=trends&trend_fbid=2406823106802109"
+      "count": "456 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%8C%B2%E5%8D%A1%E7%97%85%E6%AF%92&serp_type=trends&trend_fbid=1623209162905772"
     },
     {
       "title": "鄭銘謙與高金枝立院爆口角",
@@ -14,28 +14,58 @@
       "link": "https://www.threads.com/search?q=%E9%84%AD%E9%8A%98%E8%AC%99&serp_type=trends&trend_fbid=2175647183084443"
     },
     {
-      "title": "榮梓杉涉強姦遭刑事拘留",
-      "description": "男演員榮梓杉因涉嫌強姦遭北京警方依法刑事拘留，案件正進一步偵辦中",
-      "count": "40 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A6%AE%E6%A2%93%E6%9D%89&serp_type=trends&trend_fbid=1507092298049957"
+      "title": "于北辰力挺賴清德嚴整軍紀",
+      "description": "退役少將于北辰表示總統為三軍統帥，將領起立報告為軍中常態應遵守紀律",
+      "count": "885 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%8E%E5%8C%97%E8%BE%B0&serp_type=trends&trend_fbid=1471064521907550"
+    },
+    {
+      "title": "榮梓杉涉強姦案遭北京警方刑拘",
+      "description": "北京警方通報依法刑事拘留涉嫌強姦案的榮梓杉，其主演作品面臨後續處置",
+      "count": "39 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A6%AE%E6%A2%93%E6%9D%89&serp_type=trends&trend_fbid=1616680236895700"
     },
     {
       "title": "盧特尼克稱黃仁勳未危害國安",
       "description": "美國商務部長盧特尼克在聽證會表示黃仁勳未危害國安且不知情走私，帶動輝達股價反彈",
-      "count": "820 則貼文",
+      "count": "859 則貼文",
       "link": "https://www.threads.com/search?q=%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B&serp_type=trends&trend_fbid=1170119692069876"
-    },
-    {
-      "title": "Toyz實況GTA 6誤信觀眾跳車",
-      "description": "Toyz在實況《俠盜獵車手6》時聽信觀眾加速說法，於行駛中按鍵跳車並當場崩潰",
-      "count": "380 則貼文",
-      "link": "https://www.threads.com/search?q=Toyz&serp_type=trends&trend_fbid=1944996536861288"
     },
     {
       "title": "金鐘鉉逝世九週年粉絲悼念",
       "description": "12月18日逢SHINee金鐘鉉逝世九週年，粉絲分享其生前音樂與影像表達思念",
-      "count": "150 則貼文",
+      "count": "152 則貼文",
       "link": "https://www.threads.com/search?q=%E9%87%91%E9%90%98%E9%89%89&serp_type=trends&trend_fbid=1541908327751240"
+    },
+    {
+      "title": "《復仇者聯盟：末日崛起》上映",
+      "description": "《復仇者聯盟：末日崛起》上映，影迷讚賞角色回歸與彩蛋，部分觀眾則指節奏混亂",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B&serp_type=trends&trend_fbid=1493672639372659"
+    },
+    {
+      "title": "Toyz實況GTA 6誤信觀眾跳車",
+      "description": "Toyz在實況《俠盜獵車手6》時聽信觀眾加速說法，於行駛中按鍵跳車並當場崩潰",
+      "count": "385 則貼文",
+      "link": "https://www.threads.com/search?q=Toyz&serp_type=trends&trend_fbid=1944996536861288"
+    },
+    {
+      "title": "Maya Ongaku台北演出",
+      "description": "日本樂團Maya Ongaku在台北舉辦專場演出，帶來如冥想般的沉浸式音樂體驗",
+      "count": "78 則貼文",
+      "link": "https://www.threads.com/search?q=Maya%20Ongaku&serp_type=trends&trend_fbid=2045095199497120"
+    },
+    {
+      "title": "《沙丘：第三部》上映掀觀影熱潮",
+      "description": "電影《沙丘：第三部》上映，視覺美學與音樂水準獲得觀眾高度盛讚",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%99%E4%B8%98&serp_type=trends&trend_fbid=1152582857672641"
+    },
+    {
+      "title": "都敬秀高雄流行音樂中心開唱",
+      "description": "韓國歌手都敬秀在高雄舉辦巡迴演唱會，歌迷積極準備手機支架與毛毯等應援物",
+      "count": "226 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%83%BD%E6%95%AC%E7%A7%80&serp_type=trends&trend_fbid=2560337494456895"
     },
     {
       "title": "教育部推校事會議退場",
@@ -44,52 +74,22 @@
       "link": "https://www.threads.com/search?q=%E6%A0%A1%E4%BA%8B%E6%9C%83%E8%AD%B0&serp_type=trends&trend_fbid=1854360669204857"
     },
     {
-      "title": "嘉義高中學生集結聲援導師",
-      "description": "因高一生挑釁教師，嘉義高中上百名學生自發在校內集結聲援並宣示反霸凌",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%98%89%E7%BE%A9%E9%AB%98%E4%B8%AD&serp_type=trends&trend_fbid=1468779911558209"
+      "title": "周子瑜攜愛犬作客強尼節目",
+      "description": "TWICE周子瑜攜愛犬亮相NCT強尼節目，暢談領養Kaya與Butter的溫馨契機",
+      "count": "478 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%91%A8%E5%AD%90%E7%91%9C&serp_type=trends&trend_fbid=2295649651293197"
     },
     {
-      "title": "子瑜攜愛犬作客網路節目",
-      "description": "TWICE子瑜攜愛犬作客《Johnny的小鬼當家》，分享當初同時領養兩隻狗的契機",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%AD%90%E7%91%9C&serp_type=trends&trend_fbid=1715836019917751"
+      "title": "Gummy B推出新歌《腳印》",
+      "description": "饒舌歌手Gummy B推出電影《嘻哈糶手》原聲帶歌曲《腳印》，已於各大串流平台上線",
+      "count": "665 則貼文",
+      "link": "https://www.threads.com/search?q=Gummy%20B&serp_type=trends&trend_fbid=30149457108074435"
     },
     {
-      "title": "《沙丘：第三部》上映掀觀影熱潮",
-      "description": "電影《沙丘：第三部》上映，視覺美學與音樂水準獲得觀眾高度盛讚",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%99%E4%B8%98&serp_type=trends&trend_fbid=1824046848884768"
-    },
-    {
-      "title": "HBL男甲12強複賽開打",
-      "description": "115學年度高中籃球甲級聯賽男子複賽於新竹開打，成功高中擊敗南山高中",
-      "count": "586 則貼文",
-      "link": "https://www.threads.com/search?q=HBL&serp_type=trends&trend_fbid=1951200362927659"
-    },
-    {
-      "title": "ICLR公布論文審查結果",
-      "description": "機器學習頂級會議ICLR公布論文審查結果，學者與學生分享錄取成果",
-      "count": "223 則貼文",
-      "link": "https://www.threads.com/search?q=ICLR&serp_type=trends&trend_fbid=1171400925587872"
-    },
-    {
-      "title": "《復仇者聯盟：末日崛起》上映",
-      "description": "《復仇者聯盟：末日崛起》上映，影迷盛讚驚喜伏筆，部分觀眾反映節奏與剪輯問題",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B&serp_type=trends&trend_fbid=1666338294506654"
-    },
-    {
-      "title": "外界籲查黃國昌高雄大學紀錄",
-      "description": "民眾黨團發函索沈伯洋資料，外界籲比照發文高雄大學查黃國昌任教紀錄",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%9C%8B%E6%98%8C&serp_type=trends&trend_fbid=1714373863526872"
-    },
-    {
-      "title": "五月天大巨蛋放映電影驚喜開唱",
-      "description": "五月天在台北大巨蛋舉辦電影放映活動，團員於映後驚喜現身並加碼演唱逾90分鐘",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%94%E6%9C%88%E5%A4%A9&serp_type=trends&trend_fbid=1166527806349712"
+      "title": "FourStrangers斷線掀尋人",
+      "description": "許多人在FourStrangers四人聊天室斷線後，紛紛發文尋找剛才匹配到的聊伴",
+      "count": "127 則貼文",
+      "link": "https://www.threads.com/search?q=FourStrangers&serp_type=trends&trend_fbid=1604313315050419"
     }
   ]
 }
