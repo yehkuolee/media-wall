@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-17T15:05:20.076573+08:00",
+  "updated_at": "2026-12-17T16:05:17.643492+08:00",
   "topics": [
-    {
-      "title": "咖啡店老闆辱罵老師後關帳",
-      "description": "永和一間咖啡店老闆因孩子問題公開辱罵老師，事後刪除相關貼文並關閉帳號",
-      "count": "245 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%92%96%E5%95%A1%E5%BA%97%E8%80%81%E9%97%86&serp_type=trends&trend_fbid=1893789768719801"
-    },
     {
       "title": "賴清德演講中斷質問發笑學員",
       "description": "總統賴清德赴國防大學演說時因學員交談發笑，當場中斷發言並要求校長唐華處置",
@@ -14,40 +8,52 @@
       "link": "https://www.threads.com/search?q=%E8%B3%B4%E6%B8%85%E5%BE%B7&serp_type=trends&trend_fbid=1163946593230238"
     },
     {
+      "title": "嘉義高中學生霸凌老師遭聲討",
+      "description": "嘉義高中一學生因對老師無禮與霸凌，多名校友與學生挺身為老師發聲並集體聲討",
+      "count": "568 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%98%89%E7%BE%A9%E9%AB%98%E4%B8%AD&serp_type=trends&trend_fbid=1163635173250314"
+    },
+    {
+      "title": "咖啡店老闆辱罵老師後關帳",
+      "description": "永和一間咖啡店老闆因孩子問題公開辱罵老師，事後刪除相關貼文並關閉帳號",
+      "count": "269 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%92%96%E5%95%A1%E5%BA%97%E8%80%81%E9%97%86&serp_type=trends&trend_fbid=1833764751102273"
+    },
+    {
       "title": "安娜的檔案宣布停止營運",
       "description": "影子圖書館 Anna's Archive 因失去伺服器存取權停止運作，多數資料已備份",
-      "count": "253 則貼文",
+      "count": "315 則貼文",
       "link": "https://www.threads.com/search?q=Anna%27s%20Archive&serp_type=trends&trend_fbid=2659821527867801"
+    },
+    {
+      "title": "田馥甄烏鴉盲盒引發搶購潮",
+      "description": "田馥甄小巨蛋演唱會周邊烏鴉盲盒每日現貨迅速售罄，吸引歌迷排隊搶購與交換款式",
+      "count": "143 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%83%8F%E9%B4%89%E7%9B%B2%E7%9B%92&serp_type=trends&trend_fbid=1644319663604346"
+    },
+    {
+      "title": "黃國昌邀管中閔任遴選召集人",
+      "description": "黃國昌提議將2028總統提名門票公開徵才，並邀管中閔擔任候選人遴選委員會召集人",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%9C%8B%E6%98%8C&serp_type=trends&trend_fbid=957867167292760"
+    },
+    {
+      "title": "手搖飲模擬遊戲《55男》推出",
+      "description": "Sam Aoteman推出《55男 一人手搖飲生存模擬器》，模擬手搖店流程",
+      "count": "15 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A55%E7%94%B7%20%E4%B8%80%E4%BA%BA%E6%89%8B%E6%90%96%E9%A3%B2%E7%94%9F%E5%AD%98%E6%A8%A1%E6%93%AC%E5%99%A8%E3%80%8B&serp_type=trends&trend_fbid=3510271469144500"
     },
     {
       "title": "陳思宏《泳褲》入選高中國文課本",
       "description": "翰林高中國文課本收錄陳思宏散文《泳褲》，有人認為描寫過於直白，支持者則肯定文學價值",
-      "count": "695 則貼文",
+      "count": "765 則貼文",
       "link": "https://www.threads.com/search?q=%E9%99%B3%E6%80%9D%E5%AE%8F&serp_type=trends&trend_fbid=1502361458519936"
     },
     {
-      "title": "TXT高雄巨蛋演唱會宣布加場",
-      "description": "TOMORROW X TOGETHER高雄巨蛋演唱會將於2027年3月5日加場，12月20日全面開賣",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=TXT&serp_type=trends&trend_fbid=1687393636500114"
-    },
-    {
-      "title": "文化部宣傳費凍結600萬",
-      "description": "立法院教委會初審決議文化部媒體宣傳費不予刪減，併案凍結600萬元待提報告",
+      "title": "陳其邁赴中山醫學大學演講",
+      "description": "陳其邁前往中山醫學大學發表演講，何欣純亦現身現場，聚焦相關行程與抵達時間",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%96%87%E5%8C%96%E9%83%A8&serp_type=trends&trend_fbid=1145075768516292"
-    },
-    {
-      "title": "麻古茶坊推咖啡新品",
-      "description": "麻古茶坊開賣拾捌啡凡咖啡系列，於門市購買指定組合即限量贈送Cu Cu杯",
-      "count": "75 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A&serp_type=trends&trend_fbid=2716538792131060"
-    },
-    {
-      "title": "李珠珢穿聖誕裝跳韓團舞",
-      "description": "富邦勇士啦啦隊員李珠珢身穿紅色聖誕裝亮相，在中場演出韓團舞蹈並獲 G-Dragon 按讚",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E7%8F%A0%E7%8F%A2&serp_type=trends&trend_fbid=1161233656760010"
+      "link": "https://www.threads.com/search?q=%E9%99%B3%E5%85%B6%E9%82%81&serp_type=trends&trend_fbid=1776804913386977"
     },
     {
       "title": "央行理監事會估升息半碼",
@@ -56,40 +62,34 @@
       "link": "https://www.threads.com/search?q=%E5%A4%AE%E8%A1%8C&serp_type=trends&trend_fbid=1023352857507332"
     },
     {
-      "title": "德陽艦進水傾斜已扶正",
-      "description": "停泊在安平港的退役軍艦德陽艦因船艙進水傾斜，經緊急排水與修補後已順利扶正",
+      "title": "PLAVE咖啡廳開放一月預約",
+      "description": "PLAVE官方咖啡廳開放一月份場次預約，粉絲迎來結果並尋求同行夥伴",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BE%B7%E9%99%BD%E8%89%A6&serp_type=trends&trend_fbid=1511352624512115"
+      "link": "https://www.threads.com/search?q=PLAVE&serp_type=trends&trend_fbid=1172439898599094"
     },
     {
-      "title": "遠大售票提蔡依林演唱會補償",
-      "description": "遠大售票針對蔡依林大巨蛋演唱會付款異常發送重新付款通知，部分票券需補差額",
-      "count": "343 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%81%A0%E5%A4%A7%E5%94%AE%E7%A5%A8&serp_type=trends&trend_fbid=4721773321414445"
+      "title": "《偶像學園》街機安可第二彈開跑",
+      "description": "街機推出簽名卡與聯名卡等新款式，並帶動代抽代購與二手轉售交易潮",
+      "count": "391 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%81%B6%E5%83%8F%E5%AD%B8%E5%9C%92%E3%80%8B&serp_type=trends&trend_fbid=1472117747847354"
+    },
+    {
+      "title": "馬拉松運動博覽會台北登場",
+      "description": "2026馬拉松運動博覽會於花博爭艷館展出，現場展售裝備並開放跑者領取台北馬物資",
+      "count": "189 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%A6%AC%E6%8B%89%E6%9D%BE%E9%81%8B%E5%8B%95%E5%8D%9A%E8%A6%BD%E6%9C%83&serp_type=trends&trend_fbid=2269274553655157"
+    },
+    {
+      "title": "《快打旋風 6》推出平衡更新",
+      "description": "《快打旋風 6》發布新版本平衡調整，更新多名角色招式性能並調整戰鬥系統機制",
+      "count": "55 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BF%AB%E6%89%93%E6%97%8B%E9%A2%A8%206%E3%80%8B&serp_type=trends&trend_fbid=1195037442905975"
     },
     {
       "title": "台北101換賈永婕LINE頭像",
       "description": "台北101官方LINE帳號換上賈永婕個人照片以宣傳會員之夜活動",
       "count": "2 千則貼文",
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8C%97101&serp_type=trends&trend_fbid=2359909501434521"
-    },
-    {
-      "title": "《哈利波特》影集倫敦首映",
-      "description": "HBO影集《哈利波特－神秘的魔法石》於倫敦舉行全球首映，全新主演陣容齊聚亮相",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9&serp_type=trends&trend_fbid=1908917133869603"
-    },
-    {
-      "title": "SKZOO首爾冬季快閃店登場",
-      "description": "Stray Kids與SKZOO冬季快閃店在首爾梨泰院開幕，展出限定周邊並持續至明年1月",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=SKZOO&serp_type=trends&trend_fbid=1158633390102224"
-    },
-    {
-      "title": "金塊與快艇達成多球員交易",
-      "description": "金塊送出 Aaron Gordon 換來八村壘等三名球員，並將團隊薪資降至稅線以下",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E5%A1%8A&serp_type=trends&trend_fbid=1394323719312934"
     }
   ]
 }
