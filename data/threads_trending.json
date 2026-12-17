@@ -1,17 +1,23 @@
 {
-  "updated_at": "2026-12-17T13:05:13.333195+08:00",
+  "updated_at": "2026-12-17T14:05:13.013260+08:00",
   "topics": [
     {
-      "title": "陳思宏《泳褲》選入高中課本",
-      "description": "翰林版高中國文課本選入作家陳思宏散文《泳褲》，內容提及身材焦慮與自我接納",
-      "count": "495 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E6%80%9D%E5%AE%8F&serp_type=trends&trend_fbid=2189260315312356"
+      "title": "陳思宏《泳褲》入選高中國文課本",
+      "description": "翰林高中國文課本收錄陳思宏散文《泳褲》，有人認為描寫過於直白，支持者則肯定文學價值",
+      "count": "600 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%B3%E6%80%9D%E5%AE%8F&serp_type=trends&trend_fbid=1935916190926939"
     },
     {
       "title": "遠大售票提蔡依林演唱會補償",
       "description": "遠大售票針對蔡依林大巨蛋演唱會付款異常發送重新付款通知，部分票券需補差額",
-      "count": "298 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%81%A0%E5%A4%A7%E5%94%AE%E7%A5%A8&serp_type=trends&trend_fbid=1669780914177823"
+      "count": "321 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%81%A0%E5%A4%A7%E5%94%AE%E7%A5%A8&serp_type=trends&trend_fbid=4721773321414445"
+    },
+    {
+      "title": "文化部宣傳費凍結600萬",
+      "description": "立法院教委會初審決議文化部媒體宣傳費不予刪減，併案凍結600萬元待提報告",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%87%E5%8C%96%E9%83%A8&serp_type=trends&trend_fbid=1145075768516292"
     },
     {
       "title": "傅崐萁率藍委推動藍白合",
@@ -20,22 +26,34 @@
       "link": "https://www.threads.com/search?q=%E5%82%85%E5%B4%90%E8%90%81&serp_type=trends&trend_fbid=1150392671167452"
     },
     {
-      "title": "AMAZE女孩周邊預購網站卡頓",
-      "description": "台日交流賽AMAZE女孩周邊開放預購，湧入大量搶購人潮致網站卡頓與結帳延遲",
-      "count": "10 則貼文",
-      "link": "https://www.threads.com/search?q=AMAZE%E5%A5%B3%E5%AD%A9&serp_type=trends&trend_fbid=29533038303014498"
-    },
-    {
-      "title": "李珠珢聖誕裝應援獲GD按讚",
-      "description": "李珠珢在富邦勇士主場換上紅色聖誕裝跳舞應援，演出影片獲藝人GD在IG按讚",
+      "title": "金塊交易Aaron Gordon",
+      "description": "金塊將Aaron Gordon等人送往快艇，換回八村壘等戰力並成功降低團隊薪資",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E7%8F%A0%E7%8F%A2&serp_type=trends&trend_fbid=1483506479818090"
+      "link": "https://www.threads.com/search?q=Aaron%20Gordon&serp_type=trends&trend_fbid=2251229378937745"
     },
     {
-      "title": "屏東創意桌曆發放掀搶領潮",
-      "description": "屏東縣政府推出2027年限量創意桌曆與農民曆，多處站點迅速被民眾領取一空",
-      "count": "285 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B1%8F%E6%9D%B1%E6%A1%8C%E6%9B%86&serp_type=trends&trend_fbid=2353008235555333"
+      "title": "TXT高雄演唱會宣布加場",
+      "description": "TXT巡迴演唱會高雄站將於2027年3月5日加開演出，門票12月20日全面開賣",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=TXT&serp_type=trends&trend_fbid=1806948857041824"
+    },
+    {
+      "title": "《哈利波特》影集倫敦首映",
+      "description": "HBO影集《哈利波特－神秘的魔法石》於倫敦舉行全球首映，全新主演陣容齊聚亮相",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9&serp_type=trends&trend_fbid=1908917133869603"
+    },
+    {
+      "title": "麻古茶坊推咖啡新品",
+      "description": "麻古茶坊開賣拾捌啡凡咖啡系列，於門市購買指定組合即限量贈送Cu Cu杯",
+      "count": "70 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A&serp_type=trends&trend_fbid=2716538792131060"
+    },
+    {
+      "title": "全台預售屋解約量創新高",
+      "description": "受房貸緊縮政策夾擊，全台預售屋解約累計達5150件且總金額破863億元",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%A0%90%E5%94%AE%E5%B1%8B%E8%A7%A3%E7%B4%84&serp_type=trends&trend_fbid=2070726903592431"
     },
     {
       "title": "營養午餐現鼠患家長自組便當團",
@@ -44,52 +62,34 @@
       "link": "https://www.threads.com/search?q=%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90&serp_type=trends&trend_fbid=1845694173356338"
     },
     {
-      "title": "沈伯洋推薦銅鑼燒迅速售罄",
-      "description": "立委沈伯洋推薦的銅鑼燒攤商赴北院擺攤，吸引大批民眾排隊並迅速售完",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%8A%85%E9%91%BC%E7%87%92&serp_type=trends&trend_fbid=1696694868853962"
+      "title": "屏東縣府發放限量創意桌曆",
+      "description": "屏東縣政府攜手創作者推出2027年創意桌曆與農民曆，開放民眾免費限量索取",
+      "count": "316 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B1%8F%E6%9D%B1%E6%A1%8C%E6%9B%86&serp_type=trends&trend_fbid=1519113010323009"
+    },
+    {
+      "title": "台日交流賽門票熱門區完售",
+      "description": "台日棒球國際交流賽開放卡友優先購票，熱門內野區域隨即迅速完售",
+      "count": "448 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%97%A5%E4%BA%A4%E6%B5%81%E8%B3%BD&serp_type=trends&trend_fbid=1632006958614293"
+    },
+    {
+      "title": "李珠珢穿聖誕裝登富邦主場應援",
+      "description": "富邦啦啦隊員李珠珢在勇士主題週穿著兔耳聖誕裝，於中場帶來多首熱門舞蹈表演",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E7%8F%A0%E7%8F%A2&serp_type=trends&trend_fbid=1846347846417025"
+    },
+    {
+      "title": "台北馬博覽會花博爭艷館登場",
+      "description": "2026馬拉松運動博覽會於花博登場，現場設有品牌攤位並開放領取物資",
+      "count": "126 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8C%97%E9%A6%AC%E5%8D%9A%E8%A6%BD%E6%9C%83&serp_type=trends&trend_fbid=1829596948316181"
     },
     {
       "title": "時代櫻花季公布售票時程",
       "description": "2027時代櫻花季公布場地座位規劃，預計12月24日於ibon全面開賣",
-      "count": "198 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%99%82%E4%BB%A3%E6%AB%BB%E8%8A%B1%E5%AD%A3&serp_type=trends&trend_fbid=29503032352658964"
-    },
-    {
-      "title": "台中國際插畫博覽會將登場",
-      "description": "2026台中國際插畫博覽會將於12月24日登場，參展創作者陸續公布攤位與周邊資訊",
       "count": "223 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%9C%8B%E9%9A%9B%E6%8F%92%E7%95%AB%E5%8D%9A%E8%A6%BD%E6%9C%83&serp_type=trends&trend_fbid=4524600894455588"
-    },
-    {
-      "title": "五月天大巨蛋首唱《棠棣賦》",
-      "description": "五月天四名成員現身臺北大巨蛋活動，同台演奏並首度合體演唱新歌《棠棣賦》",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%94%E6%9C%88%E5%A4%A9&serp_type=trends&trend_fbid=1186041867676166"
-    },
-    {
-      "title": "台日棒球交流賽門票開賣",
-      "description": "2027台日棒球交流賽將於臺北大巨蛋登場，賽事門票已全面開放球迷搶購",
-      "count": "196 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%97%A5%E6%A3%92%E7%90%83%E4%BA%A4%E6%B5%81%E8%B3%BD&serp_type=trends&trend_fbid=29745730475092704"
-    },
-    {
-      "title": "FC Mobile推出年度回顧",
-      "description": "EA在手遊《FC Mobile》推出年度回顧，呈現遊玩時長與最佳陣容等球會紀錄",
-      "count": "338 則貼文",
-      "link": "https://www.threads.com/search?q=FC%20Mobile&serp_type=trends&trend_fbid=1717000493335313"
-    },
-    {
-      "title": "羅智強助理遭指騎定位電動車",
-      "description": "照片指稱羅智強助理騎乘裝有定位裝置電動車，另有比對指出特徵並不相符",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%BE%85%E6%99%BA%E5%BC%B7&serp_type=trends&trend_fbid=4562808527198560"
-    },
-    {
-      "title": "Two Strangers匿名聊天掀熱潮",
-      "description": "Two Strangers主打免註冊隨機文字配對，吸引大批網友交流並掀起尋人潮",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=Two%20Strangers&serp_type=trends&trend_fbid=2626641631136706"
+      "link": "https://www.threads.com/search?q=%E6%99%82%E4%BB%A3%E6%AB%BB%E8%8A%B1%E5%AD%A3&serp_type=trends&trend_fbid=29503032352658964"
     }
   ]
 }
