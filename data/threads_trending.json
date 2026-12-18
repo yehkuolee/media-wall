@@ -1,41 +1,35 @@
 {
-  "updated_at": "2026-12-18T22:05:18.618468+08:00",
+  "updated_at": "2026-12-18T23:05:13.311121+08:00",
   "topics": [
+    {
+      "title": "日本北海道外海發生7.2強震",
+      "description": "日本北海道東方外海發生規模7.2地震，最大震度達5強且多地有感",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%E5%9C%B0%E9%9C%87&serp_type=trends&trend_fbid=2107927816578008"
+    },
     {
       "title": "保險同業爭相招募富邦業務員",
       "description": "保險經紀人積極尋求增員，吸引富邦人壽業務員自薦並展開同業交流",
-      "count": "296 則貼文",
+      "count": "301 則貼文",
       "link": "https://www.threads.com/search?q=%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD&serp_type=trends&trend_fbid=1308997464758579"
     },
     {
-      "title": "北海道外海發生7.2地震",
-      "description": "日本北海道東方海域發生規模7.2地震，最大震度5強，氣象廳指無海嘯威脅",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%E5%9C%B0%E9%9C%87&serp_type=trends&trend_fbid=4572953889642897"
-    },
-    {
-      "title": "BESTie奪出道首個一位",
-      "description": "女團BESTie以《戀愛的條件》在《音樂銀行》奪得首冠，並於歌謠大祝祭演出",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=BESTie&serp_type=trends&trend_fbid=30105787142391885"
-    },
-    {
       "title": "王世堅不滿殺警案改判無期",
-      "description": "台南殺警案凶嫌二審改判無期徒刑，立委王世堅痛斥判決並要求法官下台",
-      "count": "624 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E4%B8%96%E5%A0%85&serp_type=trends&trend_fbid=1509003067870415"
+      "description": "台南殺警案二審改判無期徒刑，立委王世堅痛批法官沽名釣譽並要求下台",
+      "count": "761 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E4%B8%96%E5%A0%85&serp_type=trends&trend_fbid=2002873714428924"
     },
     {
-      "title": "小熊菓子芙菲小圓餅掀排隊熱潮",
-      "description": "小熊菓子芙菲小圓餅吸引民眾在門市與板橋快閃店搶購，草莓與肉鬆等口味受歡迎",
+      "title": "權恩妃崔叡娜翻唱Ma Boy",
+      "description": "權恩妃與崔叡娜在《KBS歌謠大祝祭》合體，翻唱SISTAR19名曲《Ma Boy》",
+      "count": "79 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%AC%8A%E6%81%A9%E5%A6%83%20%E5%B4%94%E5%8F%A1%E5%A8%9C&serp_type=trends&trend_fbid=1005320098940401"
+    },
+    {
+      "title": "小熊菓子快閃店現排隊潮",
+      "description": "彰化小熊菓子推出多款口味芙菲小圓餅，吸引民眾在板橋快閃店及門市排隊購買",
       "count": "73 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B0%8F%E7%86%8A%E8%8F%93%E5%AD%90&serp_type=trends&trend_fbid=2391315238308101"
-    },
-    {
-      "title": "顧客將食用餐點放回壽司郎軌道",
-      "description": "民眾將碰過及吃過的餐點放回壽司郎軌道並拍下影片，相關畫面遭通報官方要求提告",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A3%BD%E5%8F%B8%E9%83%8E&serp_type=trends&trend_fbid=1649661346914220"
+      "link": "https://www.threads.com/search?q=%E5%B0%8F%E7%86%8A%E8%8F%93%E5%AD%90&serp_type=trends&trend_fbid=1172224515197623"
     },
     {
       "title": "假冒Apple簡訊謊稱異常消費",
@@ -44,52 +38,58 @@
       "link": "https://www.threads.com/search?q=%E8%A9%90%E9%A8%99%E7%B0%A1%E8%A8%8A&serp_type=trends&trend_fbid=1641631750611280"
     },
     {
-      "title": "台鋼雄鷹王博玄求婚成功",
-      "description": "台鋼雄鷹選手王博玄向女友求婚成功，邁入人生新階段並收穫球迷祝福",
-      "count": "59 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%8D%9A%E7%8E%84&serp_type=trends&trend_fbid=1086543514473329"
-    },
-    {
-      "title": "立法院通過普發一萬元動支案",
-      "description": "立法院表決通過2357億元預算先行動支案，普發現金一萬元有望於春節前發放",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%99%AE%E7%99%BC%E7%8F%BE%E9%87%91&serp_type=trends&trend_fbid=4494928330770553"
-    },
-    {
-      "title": "CLAN QUEEN橫濱開唱",
-      "description": "樂團預計2027年10月於橫濱體育館舉辦個唱，官方粉絲俱樂部先行抽選已開跑",
-      "count": "172 則貼文",
-      "link": "https://www.threads.com/search?q=CLAN%20QUEEN&serp_type=trends&trend_fbid=1555630346480508"
-    },
-    {
-      "title": "田馥甄小巨蛋開唱",
-      "description": "歌手田馥甄在台北小巨蛋舉辦演唱會，吸引大批歌迷購票觀賞並搶購週邊商品",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%94%B0%E9%A6%A5%E7%94%84&serp_type=trends&trend_fbid=2325936704867081"
-    },
-    {
-      "title": "《光與夜之戀》公開全新3D建模",
-      "description": "手遊《光與夜之戀》陸服於官方直播與宣傳影片中，公開全新3D角色建模與更新內容",
-      "count": "264 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%89%E8%88%87%E5%A4%9C%E4%B9%8B%E6%88%80&serp_type=trends&trend_fbid=1512955924273912"
+      "title": "金在中睽違18年登KBS歌謠祭",
+      "description": "金在中登上KBS歌謠大祝祭舞台獻唱，睽違18年再度重返該音樂盛會",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E5%9C%A8%E4%B8%AD&serp_type=trends&trend_fbid=1159421520050591"
     },
     {
       "title": "橫山昌義稱不刻意迎合女玩家",
       "description": "受訪談及女性玩家增加，《人中之龍》總指揮橫山昌義直言不刻意迎合，銷量不減便無所謂",
-      "count": "91 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A9%AB%E5%B1%B1%E6%98%8C%E7%BE%A9&serp_type=trends&trend_fbid=1943427499973176"
+      "count": "95 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A9%AB%E5%B1%B1%E6%98%8C%E7%BE%A9&serp_type=trends&trend_fbid=30237760629175813"
     },
     {
-      "title": "金在中重返KBS歌謠大祝祭",
-      "description": "金在中以吸血鬼造型登上KBS歌謠大祝祭，睽違18年攜手樂團帶來舞台表演",
-      "count": "8 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E5%9C%A8%E4%B8%AD&serp_type=trends&trend_fbid=1488663912736327"
+      "title": "BESTie奪音樂銀行冠軍",
+      "description": "BESTie憑藉舊歌逆行爆紅，出道13年後奪得《音樂銀行》首座音樂節目冠軍",
+      "count": "3 萬則貼文",
+      "link": "https://www.threads.com/search?q=BESTie&serp_type=trends&trend_fbid=1872801660626859"
     },
     {
-      "title": "SHOPLINE涉陸資違法遭起訴",
-      "description": "北檢認定SHOPLINE涉嫌掩飾陸資非法在台營運，依法起訴相關負責人並發布通緝",
-      "count": "244 則貼文",
-      "link": "https://www.threads.com/search?q=SHOPLINE&serp_type=trends&trend_fbid=29410227191920312"
+      "title": "勞保紓困貸款開跑首日系統壅塞",
+      "description": "土地銀行承辦勞保紓困貸款開放申請，首日湧入大量人潮致線上系統一度當機",
+      "count": "298 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8B%9E%E4%BF%9D%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE&serp_type=trends&trend_fbid=30009076778716213"
+    },
+    {
+      "title": "盧特尼克赴參院為晶片管制辯護",
+      "description": "美商務部長盧特尼克出席參議院聽證會，針對晶片出口管制政策答辯並回應質詢",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B&serp_type=trends&trend_fbid=3841410882663957"
+    },
+    {
+      "title": "佔地遊戲湧入大量玩家點擊",
+      "description": "《Claim Your Country》玩家點擊擴張地圖領土，伺服器一度壅塞",
+      "count": "619 則貼文",
+      "link": "https://www.threads.com/search?q=Claim%20Your%20Country&serp_type=trends&trend_fbid=2178478876097656"
+    },
+    {
+      "title": "SHOPLINE涉中資營運遭起訴",
+      "description": "台北地檢署認定SHOPLINE涉隱匿中資在台營運，依兩岸條例起訴在台公司與負責人",
+      "count": "255 則貼文",
+      "link": "https://www.threads.com/search?q=SHOPLINE&serp_type=trends&trend_fbid=1484344873872055"
+    },
+    {
+      "title": "《光與夜之戀》公開角色3D建模",
+      "description": "《光與夜之戀》預計12月25日推出全新3D內容與卡池，官方搶先公開角色建模",
+      "count": "352 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%85%89%E8%88%87%E5%A4%9C%E4%B9%8B%E6%88%80&serp_type=trends&trend_fbid=2107702936565340"
+    },
+    {
+      "title": "8席立委補選3月13日投票",
+      "description": "中選會公告第11屆8席立委缺額補選定於2027年3月13日投票",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8&serp_type=trends&trend_fbid=1805876917139954"
     }
   ]
 }
