@@ -1,23 +1,41 @@
 {
-  "updated_at": "2026-12-18T17:05:16.315914+08:00",
+  "updated_at": "2026-12-18T18:05:14.718500+08:00",
   "topics": [
     {
-      "title": "假冒Apple簡訊誘加假客服",
-      "description": "詐騙集團發送假冒Apple的iMessage簡訊，以異常訂單誘騙民眾加入假客服",
-      "count": "100 則貼文",
-      "link": "https://www.threads.com/search?q=iMessage%E8%A9%90%E9%A8%99&serp_type=trends&trend_fbid=2878757825872859"
+      "title": "民眾頻收假冒Apple詐騙訊息",
+      "description": "詐騙訊息常假借Apple ID異常扣款誘騙聯繫假客服，官方提醒切勿提供個資",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Apple%E8%A9%90%E9%A8%99&serp_type=trends&trend_fbid=1643721696835716"
+    },
+    {
+      "title": "立院通過普發一萬先行動支案",
+      "description": "為拚農曆春節前發放，立法院表決通過普發現金一萬元預算先行動支案",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%99%AE%E7%99%BC%E7%8F%BE%E9%87%91&serp_type=trends&trend_fbid=2212070206067153"
+    },
+    {
+      "title": "橫山昌義稱不迎合女性玩家",
+      "description": "人中之龍工作室負責人橫山昌義表示，即使女性粉絲全數離開，也不會刻意迎合女性族群",
+      "count": "71 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A9%AB%E5%B1%B1%E6%98%8C%E7%BE%A9&serp_type=trends&trend_fbid=1155309137320973"
+    },
+    {
+      "title": "傅崐萁點名韓國瑜戰2028總統",
+      "description": "傅崐萁談及藍營2028總統布局時點名韓國瑜，部分支持者亦期盼其再次參選",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%9F%93%E5%9C%8B%E7%91%9C&serp_type=trends&trend_fbid=1718795423368629"
+    },
+    {
+      "title": "徐巧芯留言嘲諷賴清德強調軍紀",
+      "description": "賴清德要求部隊重視軍紀，立委徐巧芯公開留言「誰不會笑出來」表達嘲諷",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BE%90%E5%B7%A7%E8%8A%AF&serp_type=trends&trend_fbid=2398478010938842"
     },
     {
       "title": "張禹宣評軍紀稱統帥不表態失職",
       "description": "張禹宣針對軍紀問題表示指責者不懂軍人，若總統賴清德未反應才是失職丟臉",
-      "count": "496 則貼文",
+      "count": "615 則貼文",
       "link": "https://www.threads.com/search?q=%E5%BC%B5%E7%A6%B9%E5%AE%A3&serp_type=trends&trend_fbid=2257449521852745"
-    },
-    {
-      "title": "蘇巧慧反擊民眾黨立院調查提案",
-      "description": "針對民眾黨提案調查曠世智能公司，蘇巧慧指私設刑堂並重申經營權非胞妹所有",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%98%87%E5%B7%A7%E6%85%A7&serp_type=trends&trend_fbid=1725719225633389"
     },
     {
       "title": "台南殺警案二審改判無期徒刑",
@@ -26,22 +44,22 @@
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E6%AE%BA%E8%AD%A6%E6%A1%88&serp_type=trends&trend_fbid=1815320882866006"
     },
     {
-      "title": "《花木蘭》推出全新盲盒模型",
-      "description": "《花木蘭》全新盲盒系列收錄多款經典角色，隱藏版為金蟋蟀與木須籤筒",
-      "count": "253 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%B1%E6%9C%A8%E8%98%AD&serp_type=trends&trend_fbid=1871189057367785"
+      "title": "雌猴Moe徘徊尋找離世胖奇",
+      "description": "日本市川市動植物園獼猴胖奇離世，生前照顧牠的雌猴Moe在園區徘徊尋找",
+      "count": "6 千則貼文",
+      "link": "https://www.threads.com/search?q=Moe&serp_type=trends&trend_fbid=3093356187689380"
     },
     {
-      "title": "首波大陸冷氣團週末襲台",
-      "description": "入冬首波大陸冷氣團週六晚間南下，中部以北低溫下探10度，全台轉雨降溫",
-      "count": "242 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A4%A7%E9%99%B8%E5%86%B7%E6%B0%A3%E5%9C%98&serp_type=trends&trend_fbid=1528968935766448"
+      "title": "LATENCY台北演唱會開賣",
+      "description": "韓國樂團LATENCY台北專場門票開賣，提供一般票與限量VIP加購套組",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=LATENCY&serp_type=trends&trend_fbid=2084670422240204"
     },
     {
-      "title": "屏東限量桌曆開放免費索取",
-      "description": "屏東縣府發放2027年限量創意桌曆與農民曆，多處據點迅速被民眾排隊領取完畢",
-      "count": "289 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B1%8F%E6%9D%B1%E6%A1%8C%E6%9B%86&serp_type=trends&trend_fbid=1713299090432613"
+      "title": "《戀愛兄妹2》第六集迎新進展",
+      "description": "節目安排汽車電影院與秘密衣櫃約會，嘉賓在手足出謀劃策下展開多角互動",
+      "count": "133 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%88%80%E6%84%9B%E5%85%84%E5%A6%B92%E3%80%8B&serp_type=trends&trend_fbid=1157563420218240"
     },
     {
       "title": "鍘美藝術節發起人控主辦未善後",
@@ -50,46 +68,28 @@
       "link": "https://www.threads.com/search?q=%E9%8D%98%E7%BE%8E%E8%97%9D%E8%A1%93%E7%AF%80&serp_type=trends&trend_fbid=1526380302757390"
     },
     {
-      "title": "《復仇者聯盟：末日崛起》上映",
-      "description": "漫威《復仇者聯盟：末日崛起》上映掀熱潮，視聽場面與多元宇宙劇情受到矚目",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B&serp_type=trends&trend_fbid=4768065583426268"
+      "title": "中華郵政公告職階人員招考",
+      "description": "中華郵政預計正備取共2832名職階人員，1月20日起開放報名，3月舉行筆試",
+      "count": "167 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%AD%E8%8F%AF%E9%83%B5%E6%94%BF&serp_type=trends&trend_fbid=1916958359535834"
     },
     {
-      "title": "日本獼猴Moe喪伴後頻繁徘徊",
-      "description": "市川市動植物園獼猴胖奇離世，雌猴Moe在舊地徘徊尋找且出現焦躁行為",
-      "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=Moe&serp_type=trends&trend_fbid=1535932608593544"
-    },
-    {
-      "title": "EmiBonnie宣布辦見面會",
-      "description": "泰國女星組合EmiBonnie將於2027年1月在台北辦見面會，門票12月26日開賣",
-      "count": "80 則貼文",
-      "link": "https://www.threads.com/search?q=EmiBonnie&serp_type=trends&trend_fbid=41446463008285291"
-    },
-    {
-      "title": "長者鬧台鐵博愛座遭拒載",
-      "description": "男子在台鐵區間車指責傷者坐博愛座並喧嘩，遭列車長解除契約拒載致列車延誤",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8D%9A%E6%84%9B%E5%BA%A7&serp_type=trends&trend_fbid=2653548571775940"
-    },
-    {
-      "title": "蔣萬安力挺陶晶瑩主持雙城論壇",
-      "description": "藝人陶晶瑩受邀主持雙城論壇，台北市長蔣萬安在現場公開力挺並呼籲尊重多元聲音",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B6%E6%99%B6%E7%91%A9&serp_type=trends&trend_fbid=1661375012139893"
-    },
-    {
-      "title": "圭賢首爾展開亞洲巡演",
-      "description": "圭賢於首爾啟動個人亞洲巡演，場外吸引大批歌迷排隊購買與交換周邊商品",
-      "count": "398 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%9C%AD%E8%B3%A2&serp_type=trends&trend_fbid=1745589346909613"
+      "title": "陽光女子合唱團拍五月天新MV",
+      "description": "電影原班人馬為五月天〈後來的我們〉打造12分鐘永恆版MV，改寫結局彌補遺憾",
+      "count": "226 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%BD%E5%85%89%E5%A5%B3%E5%AD%90%E5%90%88%E5%94%B1%E5%9C%98&serp_type=trends&trend_fbid=3571360176375282"
     },
     {
       "title": "Kapook品牌限量套裝售罄",
       "description": "泰國藝人Kapook旗下品牌限量套裝迅速完售，考慮開放預購",
-      "count": "202 則貼文",
+      "count": "208 則貼文",
       "link": "https://www.threads.com/search?q=Kapook&serp_type=trends&trend_fbid=1551203433563985"
+    },
+    {
+      "title": "民眾黨提案查胞妉 蘇巧慧反擊",
+      "description": "民眾黨立院黨團提案調查曢世智能補助，蘇巧慧反擊強調公司非胞妉所有",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%98%87%E5%B7%A7%E6%85%A7&serp_type=trends&trend_fbid=1208376165479842"
     }
   ]
 }
