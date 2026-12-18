@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-18T09:05:13.632261+08:00",
+  "updated_at": "2026-12-18T10:05:12.894383+08:00",
   "topics": [
+    {
+      "title": "嘉義高中學生集結聲援老師",
+      "description": "因有學生午休挑釁老師，嘉義高中學生自發集結走廊聲援並宣示反霸凌",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%98%89%E7%BE%A9%E9%AB%98%E4%B8%AD&serp_type=trends&trend_fbid=1482512130704278"
+    },
     {
       "title": "台指期夜盤大漲突破4萬點",
       "description": "受美股與費半指數大漲激勵，台指期夜盤飆漲逾1,500點並衝破4萬點大關",
@@ -8,22 +14,10 @@
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%8C%87%E6%9C%9F&serp_type=trends&trend_fbid=2577005432710737"
     },
     {
-      "title": "盧特尼克聽證會強勢辯護",
-      "description": "美國商務部長盧特尼克於參院聽證會駁斥監管指控，帶動輝達股價大漲逾10%",
+      "title": "盧特尼克聽證會發言挺輝達",
+      "description": "美國商務部長盧特尼克在聽證會為黃仁勳辯護並捍衛政策，帶動輝達股價大漲逾10%",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B&serp_type=trends&trend_fbid=1488060826840635"
-    },
-    {
-      "title": "金鐘鉉逝世9週年歌迷悼念",
-      "description": "SHINee成員金鐘鉉逝世屆滿9週年，歌迷紛紛分享舞台與回憶表達長久思念",
-      "count": "173 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E9%90%98%E9%89%89&serp_type=trends&trend_fbid=1599791652172865"
-    },
-    {
-      "title": "《沙丘：第三部》正式上映",
-      "description": "《沙丘：第三部》正式上映，聚焦保羅命運抉擇及安雅泰勒喬伊與羅伯派汀森表現",
-      "count": "949 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8%E3%80%8B&serp_type=trends&trend_fbid=1112203661847666"
+      "link": "https://www.threads.com/search?q=%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B&serp_type=trends&trend_fbid=1694161802395817"
     },
     {
       "title": "Komi Komi閃粉外套售罄",
@@ -32,28 +26,16 @@
       "link": "https://www.threads.com/search?q=Komi%20Komi&serp_type=trends&trend_fbid=1652799246081690"
     },
     {
-      "title": "賴清德演講口頭糾正違紀軍官",
-      "description": "賴清德於國防大學演講時點名交談軍官，當場予以口頭糾正並指示校方免予處分",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B3%B4%E6%B8%85%E5%BE%B7&serp_type=trends&trend_fbid=3048867365456930"
+      "title": "金鐘鉉逝世9週年歌迷悼念",
+      "description": "SHINee成員金鐘鉉逝世屆滿9週年，歌迷紛紛分享舞台與回憶表達長久思念",
+      "count": "190 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E9%90%98%E9%89%89&serp_type=trends&trend_fbid=1599791652172865"
     },
     {
-      "title": "子瑜攜愛犬登上Johnny節目",
-      "description": "TWICE子瑜在節目中分享領養愛犬故事，並展現繪畫技巧與評價後輩演出",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%AD%90%E7%91%9C&serp_type=trends&trend_fbid=2725256271256681"
-    },
-    {
-      "title": "榮梓杉涉強姦遭北京警方刑拘",
-      "description": "男星榮梓杉與一名周姓男子因涉嫌強姦，遭北京警方依法採取刑事拘留",
-      "count": "44 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A6%AE%E6%A2%93%E6%9D%89&serp_type=trends&trend_fbid=1423886203155242"
-    },
-    {
-      "title": "央行升息半碼放寬房市管制",
-      "description": "中央銀行理監事會決議調升重貼現率至2.125%，同時放寬多項房市信用管制措施",
-      "count": "9 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A4%AE%E8%A1%8C&serp_type=trends&trend_fbid=1170605742023616"
+      "title": "《沙丘：第三部》正式上映",
+      "description": "《沙丘：第三部》正式上映，聚焦保羅命運抉擇及安雅泰勒喬伊與羅伯派汀森表現",
+      "count": "922 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8%E3%80%8B&serp_type=trends&trend_fbid=1112203661847666"
     },
     {
       "title": "高金枝質詢反嗆鄭銘謙說謊",
@@ -68,28 +50,46 @@
       "link": "https://www.threads.com/search?q=%E8%B3%88%E6%B0%B8%E5%A9%95&serp_type=trends&trend_fbid=29930874113191415"
     },
     {
-      "title": "《KBS歌謠大祝祭》登場直播",
-      "description": "2026年《KBS歌謠大祝祭》於18日晚間直播，多組藝人帶來年末合作與翻唱舞台",
-      "count": "165 則貼文",
-      "link": "https://www.threads.com/search?q=KBS%E6%AD%8C%E8%AC%A0%E5%A4%A7%E7%A5%9D%E7%A5%AD&serp_type=trends&trend_fbid=1855731772815874"
+      "title": "都敬秀巡演高雄場將登場",
+      "description": "都敬秀巡演將於高流登場，粉絲加緊練習應援歌曲並準備小物於現場發放",
+      "count": "244 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%83%BD%E6%95%AC%E7%A7%80&serp_type=trends&trend_fbid=1185926617148054"
+    },
+    {
+      "title": "台灣粉絲籌備金泰亨應援",
+      "description": "台灣防彈少年團粉絲串連全台拍攝應援影片，預計12月25日送給成員金泰亨",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E6%B3%B0%E4%BA%A8&serp_type=trends&trend_fbid=2362806281178256"
     },
     {
       "title": "台灣現首例本土茲卡病例",
       "description": "疾管署確認台中無出國史男性感染茲卡病毒，曾活動步道列為疫情風險區",
-      "count": "486 則貼文",
+      "count": "499 則貼文",
       "link": "https://www.threads.com/search?q=%E8%8C%B2%E5%8D%A1%E7%97%85%E6%AF%92&serp_type=trends&trend_fbid=1661930401520061"
     },
     {
-      "title": "日本動植物園小獼猴胖奇離世",
-      "description": "千葉縣市川市動植物園人氣小獼猴胖奇離世，民眾紛紛分享影像悼念",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=29618080214479956"
+      "title": "KBS歌謠大祝祭登場直播",
+      "description": "多組藝人完成預錄，於KBS歌謠大祝祭帶來多樣歌曲與翻唱舞台演出",
+      "count": "172 則貼文",
+      "link": "https://www.threads.com/search?q=KBS%E6%AD%8C%E8%AC%A0%E5%A4%A7%E7%A5%9D%E7%A5%AD&serp_type=trends&trend_fbid=1397025929041151"
     },
     {
-      "title": "ICLR公布論文審查結果",
-      "description": "機器學習頂級會議ICLR公布論文審查結果，學者與學生分享錄取成果",
-      "count": "256 則貼文",
-      "link": "https://www.threads.com/search?q=ICLR&serp_type=trends&trend_fbid=1183437367947257"
+      "title": "《No Way Out》釋出第7集",
+      "description": "AI BL劇《No Way Out》釋出第7集，呈現研究生韓宰熙與教授李泰新的互動",
+      "count": "2 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8ANo%20Way%20Out%E3%80%8B&serp_type=trends&trend_fbid=2095157367861524"
+    },
+    {
+      "title": "榮梓杉涉強姦遭北京警方刑拘",
+      "description": "演員榮梓杉涉嫌強姦罪遭北京警方刑事拘留，經紀公司已宣布與其終止合作",
+      "count": "50 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A6%AE%E6%A2%93%E6%9D%89&serp_type=trends&trend_fbid=1136314112737885"
+    },
+    {
+      "title": "BIGBANG展開世界巡演",
+      "description": "G-DRAGON、太陽與大聲合體展開巡演，接連於日本名古屋與東京巨蛋開唱",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=BIGBANG&serp_type=trends&trend_fbid=1181530964367164"
     }
   ]
 }
