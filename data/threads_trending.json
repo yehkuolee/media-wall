@@ -1,23 +1,47 @@
 {
-  "updated_at": "2026-12-19T23:05:13.893698+08:00",
+  "updated_at": "2026-12-20T00:05:14.072588+08:00",
   "topics": [
     {
-      "title": "HOOK新片解析霧社事件",
-      "description": "HOOK在《行萬里路》單元發布新片，透過文獻與實地走訪解析日治時期霧社事件",
+      "title": "HOOK推新片解析霧社事件",
+      "description": "創作者HOOK推出《行萬里路》台灣篇新片，結合文獻與實地走訪解析霧社事件",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=HOOK&serp_type=trends&trend_fbid=2113005619365346"
+      "link": "https://www.threads.com/search?q=HOOK&serp_type=trends&trend_fbid=1500431102039623"
     },
     {
-      "title": "殺警案改判苗博雅遭點名表態",
-      "description": "台南殺警案凶嫌改判無期徒刑，曾主張廢死立場的台北市議員苗博雅遭點名未公開表態",
+      "title": "《功夫》登Netflix前十",
+      "description": "九把刀執導電影《功夫》上線Netflix，在台港奪冠並登上全球收視前十名",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%8A%9F%E5%A4%AB%E3%80%8B&serp_type=trends&trend_fbid=1841302883756347"
+    },
+    {
+      "title": "中信個金尾牙邀多組藝人演出",
+      "description": "中國信託舉辦個金旺年會尾牙，除規劃抽獎外更邀盧廣仲及TRASH樂團等人登台演出",
+      "count": "55 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%AD%E4%BF%A1%E5%B0%BE%E7%89%99&serp_type=trends&trend_fbid=2312285219344219"
+    },
+    {
+      "title": "台玩家攻佔50國登遊戲榜首",
+      "description": "台灣玩家湧入《Claim Your Country》，攻佔50多國領土奪下排行榜首位",
+      "count": "840 則貼文",
+      "link": "https://www.threads.com/search?q=Claim%20Your%20Country&serp_type=trends&trend_fbid=1219199857445081"
+    },
+    {
+      "title": "《復仇者聯盟5》上映",
+      "description": "漫威新作《復仇者聯盟5》上映，影迷紛紛交換與轉售特典海報及限定收藏卡",
       "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8B%97%E5%8D%9A%E9%9B%85&serp_type=trends&trend_fbid=1478007660528833"
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5%E3%80%8B&serp_type=trends&trend_fbid=1613508990533977"
     },
     {
-      "title": "吳青峰微博遭充值後清理貼文",
-      "description": "吳青峰微博遭他人充值會員，隨即利用權限將內容設為半年可見並清理舊文",
-      "count": "124 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%90%B3%E9%9D%92%E5%B3%B0&serp_type=trends&trend_fbid=1691329792786552"
+      "title": "台派辦桌在高雄席開110桌",
+      "description": "聚餐活動以邁邁畢業場為名在高雄登場，由總舖師阿勇師掌杓端出多道菜餚",
+      "count": "508 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%B4%BE%E8%BE%A6%E6%A1%8C&serp_type=trends&trend_fbid=1124375200604002"
+    },
+    {
+      "title": "AI重製《一拳超人》動畫片段",
+      "description": "創作者利用AI修復《一拳超人》第三季戰鬥畫面，呈現流暢作畫品質",
+      "count": "345 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%80%E6%8B%B3%E8%B6%85%E4%BA%BA&serp_type=trends&trend_fbid=1034269329117408"
     },
     {
       "title": "北美館館慶免費開放推扭蛋",
@@ -26,70 +50,46 @@
       "link": "https://www.threads.com/search?q=%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8&serp_type=trends&trend_fbid=3307021396167598"
     },
     {
-      "title": "《復仇者聯盟：末日崛起》上映",
-      "description": "漫威新作吸引眾多觀眾進戲院觀賞，多重宇宙整合與英雄集結呈現亮點",
+      "title": "高雄動漫城火車站登場",
+      "description": "活動於12月19日至20日在高雄車站舉行，匯集動漫週邊市集與玩家交流",
+      "count": "92 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%AB%98%E9%9B%84%E5%8B%95%E6%BC%AB%E5%9F%8E&serp_type=trends&trend_fbid=1901306274199499"
+    },
+    {
+      "title": "李聖傑花蓮森林季開唱",
+      "description": "李聖傑在花蓮森林季演唱多首經典歌曲，並透露預計於2027年推出全新作品",
+      "count": "327 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E8%81%96%E5%82%91&serp_type=trends&trend_fbid=2067595313915490"
+    },
+    {
+      "title": "《我們這一攤》赴花園夜市錄影",
+      "description": "苗可麗與峮峮等人現身台南擺攤錄製《我們這一攤》，吸引眾多民眾排隊購買",
+      "count": "171 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%88%91%E5%80%91%E9%80%99%E4%B8%80%E6%94%A4&serp_type=trends&trend_fbid=4509268959311422"
+    },
+    {
+      "title": "黃偉哲音樂會獻唱發透卡",
+      "description": "台南市長黃偉哲在草地音樂會獻唱《大約在冬季》，並發送透卡與民眾互動",
+      "count": "445 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%81%89%E5%93%B2&serp_type=trends&trend_fbid=1492147695578814"
+    },
+    {
+      "title": "吳青峰微博遭充值後清理貼文",
+      "description": "吳青峰微博遭他人充值會員，隨即利用權限將內容設為半年可見並清理舊文",
+      "count": "124 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%90%B3%E9%9D%92%E5%B3%B0&serp_type=trends&trend_fbid=1460754786215503"
+    },
+    {
+      "title": "KARD台北演唱會加開座位區",
+      "description": "主辦單位宣布南韓團體KARD世界巡迴台北站加開二樓座位區",
+      "count": "203 則貼文",
+      "link": "https://www.threads.com/search?q=KARD&serp_type=trends&trend_fbid=1506215998314673"
+    },
+    {
+      "title": "台南殺警案林信吾二審改判無期",
+      "description": "殺害兩警的兇嫌林信吾一審判死，台南高分院二審認定其具更生可能逆轉改判無期徒刑",
       "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B&serp_type=trends&trend_fbid=1525856686408788"
-    },
-    {
-      "title": "黃偉哲發專屬透卡掀排隊潮",
-      "description": "台南市長黃偉哲在公開活動中親自發放專屬透卡，吸引大批民眾排隊領取與收集",
-      "count": "439 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%81%89%E5%93%B2&serp_type=trends&trend_fbid=2223821418220795"
-    },
-    {
-      "title": "岸本齊史將推火影忍者新連載",
-      "description": "《火影忍者》新作預計2027年於少年Jump展開短期連載，描繪鳴人當上火影前的故事",
-      "count": "37 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B2%B8%E6%9C%AC%E9%BD%8A%E5%8F%B2&serp_type=trends&trend_fbid=1017753597595994"
-    },
-    {
-      "title": "胡恂舞登台多場校園演唱會",
-      "description": "歌手胡恂舞近期於校園及戶外活動開唱，帶來《沒空想你》與新單曲《捂著心跳》",
-      "count": "169 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%83%A1%E6%81%82%E8%88%9E&serp_type=trends&trend_fbid=1908636776834354"
-    },
-    {
-      "title": "田馥甄唱《小幸運》笑虧歌迷",
-      "description": "田馥甄在小巨蛋清唱《小幸運》遇歌迷合唱零落，在台上幽默笑虧逗樂全場",
-      "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%94%B0%E9%A6%A5%E7%94%84&serp_type=trends&trend_fbid=1891984471954768"
-    },
-    {
-      "title": "李聖傑花蓮森林季壓軸開唱",
-      "description": "李聖傑於花蓮音樂活動帶來多首經典作品，並向現場歌迷透露預計2027年推出新歌",
-      "count": "301 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E8%81%96%E5%82%91&serp_type=trends&trend_fbid=1152954990958935"
-    },
-    {
-      "title": "奇美聖誕週末遇雨遊客撐傘野餐",
-      "description": "台南降雨影響奇美博物館戶外活動，現場遊客撐傘野餐，午後雨勢趨緩",
-      "count": "325 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A5%87%E7%BE%8E%E8%81%96%E8%AA%95%E9%80%B1%E6%9C%AB&serp_type=trends&trend_fbid=1721916612611649"
-    },
-    {
-      "title": "LINE Rangers舉辦華山活動",
-      "description": "《LINE Rangers 銀河特攻隊》在華山舉辦活動，李多慧到場與冒雨參與的粉絲互動",
-      "count": "80 則貼文",
-      "link": "https://www.threads.com/search?q=LINE%20Rangers&serp_type=trends&trend_fbid=2194314818122006"
-    },
-    {
-      "title": "台派辦桌在高雄席開110桌",
-      "description": "聚餐活動以邁邁畢業場為名在高雄登場，由總舖師阿勇師掌杓端出多道菜餚",
-      "count": "450 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%B4%BE%E8%BE%A6%E6%A1%8C&serp_type=trends&trend_fbid=2204548406803357"
-    },
-    {
-      "title": "高雄動漫城於火車站登場",
-      "description": "活動週末在車站地下街與連通道展開，現場設有動漫週邊、玩具及手作娃衣等攤位",
-      "count": "91 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%AB%98%E9%9B%84%E5%8B%95%E6%BC%AB%E5%9F%8E&serp_type=trends&trend_fbid=1671230914492580"
-    },
-    {
-      "title": "寶可夢GO復刻裝甲超夢團體戰",
-      "description": "《Pokémon GO》舉辦特別團體戰日，限時復刻裝甲超夢與多款複製寶可夢",
-      "count": "860 則貼文",
-      "link": "https://www.threads.com/search?q=Pok%C3%A9mon%20GO&serp_type=trends&trend_fbid=1879240603114748"
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E6%AE%BA%E8%AD%A6%E6%A1%88&serp_type=trends&trend_fbid=1417000016991712"
     }
   ]
 }
