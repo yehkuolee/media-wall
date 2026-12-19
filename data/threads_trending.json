@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-19T09:05:13.084124+08:00",
+  "updated_at": "2026-12-19T10:05:14.313176+08:00",
   "topics": [
+    {
+      "title": "呼籲勿搜尋黃色天空",
+      "description": "許多人呼籲勿因好奇搜尋「黃色天空」，表示內容極度噁心並提醒切勿觀看",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%BB%83%E8%89%B2%E5%A4%A9%E7%A9%BA&serp_type=trends&trend_fbid=1891655585587253"
+    },
     {
       "title": "黃國昌過往師生戀傳聞再起",
       "description": "立委黃國昌過去任教高雄大學時遭指控涉及師生戀，出現調閱性平紀錄檢驗其私德之主張",
       "count": "1 萬則貼文",
       "link": "https://www.threads.com/search?q=%E9%BB%83%E5%9C%8B%E6%98%8C&serp_type=trends&trend_fbid=1510358024373902"
-    },
-    {
-      "title": "呼籲勿搜尋黃色天空",
-      "description": "許多人呼籲勿因好奇搜尋「黃色天空」，表示內容極度噁心並提醒切勿觀看",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E8%89%B2%E5%A4%A9%E7%A9%BA&serp_type=trends&trend_fbid=1891655585587253"
     },
     {
       "title": "賈永婕封鎖多名網友帳號",
@@ -20,34 +20,16 @@
       "link": "https://www.threads.com/search?q=%E8%B3%88%E6%B0%B8%E5%A9%95&serp_type=trends&trend_fbid=1172999081787734"
     },
     {
-      "title": "7-Eleven開賣三麗鷗盲盒",
-      "description": "7-Eleven門市推出三麗鷗耳機收納包等周邊，民眾購買後轉售重複款式",
-      "count": "625 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%B8%89%E9%BA%97%E9%B7%97%E7%9B%B2%E7%9B%92&serp_type=trends&trend_fbid=2402412130582431"
+      "title": "Steam年度冬季特賣開跑",
+      "description": "平台多款遊戲祭出折扣，玩家紛紛分享特價推薦清單與選購建議",
+      "count": "2 萬則貼文",
+      "link": "https://www.threads.com/search?q=Steam&serp_type=trends&trend_fbid=1192930339756897"
     },
     {
-      "title": "沈伯洋推薦書單帶動買氣",
-      "description": "選後支持者響應沈伯洋推薦書單帶動買氣，亦有人呼籲保留生活空間",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2066085507390365"
-    },
-    {
-      "title": "秘密的偶像公主辦限定卡活動",
-      "description": "《秘密的偶像公主》舉辦限定卡片發放與紀念活動，吸引大批玩家與家長排隊領取",
-      "count": "310 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%A7%98%E5%AF%86%E7%9A%84%E5%81%B6%E5%83%8F%E5%85%AC%E4%B8%BB&serp_type=trends&trend_fbid=2154133665226617"
-    },
-    {
-      "title": "Google發布新AI模型",
-      "description": "Google推出新模型Gemini Helium，大幅降低token用量並提升編寫速度",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Gemini%20Helium&serp_type=trends&trend_fbid=1478355977810715"
-    },
-    {
-      "title": "臺北馬拉松早餐跑登場",
-      "description": "臺北馬拉松耶誕歡樂早餐跑在市民廣場開跑，設有9公里與3公里組別為賽事熱身",
-      "count": "334 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%87%BA%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE&serp_type=trends&trend_fbid=2105354033451576"
+      "title": "7-ELEVEN開賣三麗鷗盲盒",
+      "description": "7-ELEVEN推出三麗鷗絨毛鏡與耳機收納包盲盒，涵蓋Hello Kitty等角色",
+      "count": "624 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%89%E9%BA%97%E9%B7%97%E7%9B%B2%E7%9B%92&serp_type=trends&trend_fbid=1166548015753757"
     },
     {
       "title": "BESTie首奪音樂節目一位",
@@ -56,10 +38,40 @@
       "link": "https://www.threads.com/search?q=BESTie&serp_type=trends&trend_fbid=1767728668256980"
     },
     {
+      "title": "Google發布新AI模型",
+      "description": "Google推出新模型Gemini Helium，大幅降低token用量並提升編寫速度",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Gemini%20Helium&serp_type=trends&trend_fbid=1478355977810715"
+    },
+    {
+      "title": "各界悼念北捷捨身救人余家昶",
+      "description": "台北捷運攻擊事件滿一週年，各界緬懷見義勇為阻止犯嫌而犧牲的余家昶先生",
+      "count": "196 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BD%99%E5%AE%B6%E6%98%B6&serp_type=trends&trend_fbid=1547419947448133"
+    },
+    {
+      "title": "台北馬拉松早餐跑市民廣場登場",
+      "description": "台北馬拉松耶誕歡樂早餐跑在市民廣場登場，眾多跑者冒雨順利完賽",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE&serp_type=trends&trend_fbid=1478042031101555"
+    },
+    {
+      "title": "勞保紓困貸款開辦致系統塞車",
+      "description": "土銀線上申辦湧入大量人潮造成系統連線壅塞，緊急致歉調校並提供最高10萬元貸款",
+      "count": "335 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8B%9E%E4%BF%9D%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE&serp_type=trends&trend_fbid=1437373511577385"
+    },
+    {
       "title": "KOMI KOMI主理人發文致歉",
       "description": "服飾品牌KOMI KOMI主理人小芮針對閃粉外套狀況發布長文致歉，並說明終止合作始末",
       "count": "1 千則貼文",
       "link": "https://www.threads.com/search?q=KOMI%20KOMI&serp_type=trends&trend_fbid=1714528773665196"
+    },
+    {
+      "title": "《夢響年代》第2部上線",
+      "description": "宋慧喬與孔劉在《夢響年代》第2部成年篇重逢，攜手展開經紀人事業",
+      "count": "202 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3&serp_type=trends&trend_fbid=1065083493275695"
     },
     {
       "title": "網友發起連署促查于朦朧死因",
@@ -68,28 +80,16 @@
       "link": "https://www.threads.com/search?q=%E4%BA%8E%E6%9C%A6%E6%9C%A7&serp_type=trends&trend_fbid=1181451077909670"
     },
     {
-      "title": "BIGBANG特展台北站開展",
-      "description": "BIGBANG 20週年媒體展台北站開展，吸引歌迷揪團觀展並交流門票轉讓與代購",
-      "count": "26 則貼文",
-      "link": "https://www.threads.com/search?q=BIGBANG%E7%89%B9%E5%B1%95&serp_type=trends&trend_fbid=1551439730277538"
+      "title": "《秘密的偶像公主》發放限定卡",
+      "description": "卡片機台遊戲《秘密的偶像公主》舉辦活動，吸引大批玩家清晨排隊領取限量特典卡",
+      "count": "348 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%A7%98%E5%AF%86%E7%9A%84%E5%81%B6%E5%83%8F%E5%85%AC%E4%B8%BB&serp_type=trends&trend_fbid=4582806445368570"
     },
     {
-      "title": "《復仇者聯盟：末日崛起》上映",
-      "description": "漫威電影《復仇者聯盟：末日崛起》上映，觀眾肯定特效與情懷但對節奏與戲份持保留看法",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7&serp_type=trends&trend_fbid=1656360572179580"
-    },
-    {
-      "title": "各界悼念北捷捨身救人余家昶",
-      "description": "台北捷運攻擊事件滿一週年，各界緬懷見義勇為阻止犯嫌而犧牲的余家昶先生",
-      "count": "152 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BD%99%E5%AE%B6%E6%98%B6&serp_type=trends&trend_fbid=1547419947448133"
-    },
-    {
-      "title": "勞保紓困貸款開辦土銀系統塞車",
-      "description": "勞保紓困貸款開放申辦首日湧入大量民眾，承辦土地銀行系統一度壅塞並已進行調校",
-      "count": "337 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8B%9E%E4%BF%9D%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE&serp_type=trends&trend_fbid=2653170701865113"
+      "title": "沈伯洋推薦書單帶動買氣",
+      "description": "選後支持者響應沈伯洋推薦書單帶動買氣，亦有人呼籲保留生活空間",
+      "count": "3 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2066085507390365"
     }
   ]
 }
