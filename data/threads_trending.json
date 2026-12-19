@@ -1,71 +1,65 @@
 {
-  "updated_at": "2026-12-19T20:05:13.622240+08:00",
+  "updated_at": "2026-12-19T21:05:19.003630+08:00",
   "topics": [
     {
-      "title": "台南殺警案林信吾改判無期",
-      "description": "台南殺警案二審撤銷死刑判決，法官將凶嫌林信吾改判無期徒刑",
+      "title": "吳青峰陸續刪除微博貼文",
+      "description": "歌手吳青峰持續刪除微博上千條歷史紀錄，部分歌迷感到不捨，也有人支持他自由做自己",
+      "count": "121 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%90%B3%E9%9D%92%E5%B3%B0&serp_type=trends&trend_fbid=1858009135396743"
+    },
+    {
+      "title": "台南殺警案二審改判無期徒刑",
+      "description": "高等法院撤銷台南殺警案凶嫌死刑改判無期，民眾呼籲嚴格執行死刑嚴懲惡行",
       "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E6%AE%BA%E8%AD%A6%E6%A1%88&serp_type=trends&trend_fbid=1871326207138953"
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E6%AE%BA%E8%AD%A6%E6%A1%88&serp_type=trends&trend_fbid=4661739534152793"
+    },
+    {
+      "title": "姜棟元發影片致謝BESTie",
+      "description": "姜棟元在自創品牌影片使用《戀愛的條件》，呼應歌詞並公開致謝女團BESTie",
+      "count": "560 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A7%9C%E6%A3%9F%E5%85%83&serp_type=trends&trend_fbid=2689645158134896"
+    },
+    {
+      "title": "桃園德國聖誕市集登場",
+      "description": "桃園德國聖誕市集在藝文廣場登場，集結73個特色攤位與各類異國美食",
+      "count": "260 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A1%83%E5%9C%92%E5%BE%B7%E5%9C%8B%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86&serp_type=trends&trend_fbid=2594411271038277"
+    },
+    {
+      "title": "張文事件滿一週年民眾悼念",
+      "description": "台北車站與中山商圈張文事件屆滿一週年，民眾紛紛悼念罹難者並追思余家昶",
+      "count": "356 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E6%96%87%E4%BA%8B%E4%BB%B6&serp_type=trends&trend_fbid=1733421008218460"
+    },
+    {
+      "title": "台派辦桌高雄登場席開數十桌",
+      "description": "民眾齊聚高雄參與台派辦桌，現場品嚐經典菜色並熱絡交換應援小物",
+      "count": "307 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%B4%BE%E8%BE%A6%E6%A1%8C&serp_type=trends&trend_fbid=1507408324861466"
     },
     {
       "title": "李四川延攬周榆修任新北副市長",
       "description": "新北市長當選人李四川公布小內閣，由民眾黨周榆修接任副市長、楊智伃掌青年局",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E5%9B%9B%E5%B7%9D&serp_type=trends&trend_fbid=943804982055695"
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E5%9B%9B%E5%B7%9D&serp_type=trends&trend_fbid=2975412389499039"
     },
     {
-      "title": "岸本齊史執筆火影新連載",
-      "description": "2027年岸本齊史將在Jump展開火影新連載，描繪鳴人成為火影前的第七班故事",
-      "count": "29 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B2%B8%E6%9C%AC%E9%BD%8A%E5%8F%B2&serp_type=trends&trend_fbid=2005596797208316"
+      "title": "LE SSERAFIM大阪開唱",
+      "description": "南韓女團LE SSERAFIM於大阪巨蛋舉辦演唱會，吸引眾多歌迷現場與線上參與",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=LE%20SSERAFIM&serp_type=trends&trend_fbid=1530650545592747"
     },
     {
-      "title": "衛武營舉辦週末聖誕市集",
-      "description": "高雄衛武營聖誕市集登場，匯聚美食餐車與手作攤位，吸引民眾假日走逛",
-      "count": "532 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%A1%9B%E6%AD%A6%E7%87%9F&serp_type=trends&trend_fbid=1186525013795975"
+      "title": "屏東公園聖誕活動湧人潮",
+      "description": "屏東公園舉辦聖誕活動吸引大批人潮，周邊停車場客滿且車流壅塞，警方加強疏導交通",
+      "count": "426 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B1%8F%E6%9D%B1%E5%85%AC%E5%9C%92&serp_type=trends&trend_fbid=4529225387316026"
     },
     {
-      "title": "田馥甄小巨蛋舉辦演唱會",
-      "description": "田馥甄在台北小巨蛋開唱，以精心設計的舞台與演出曲目吸引眾多歌迷",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%94%B0%E9%A6%A5%E7%94%84&serp_type=trends&trend_fbid=1251214844230395"
-    },
-    {
-      "title": "台派辦桌活動席開數十桌",
-      "description": "台派辦桌邁邁畢業場於12月19日舉行，支持者齊聚宴席並交換應援物品",
-      "count": "284 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E6%B4%BE%E8%BE%A6%E6%A1%8C&serp_type=trends&trend_fbid=2236140370353880"
-    },
-    {
-      "title": "《死亡筆記本》沉浸展華山登場",
-      "description": "華山展出《死亡筆記本》沉浸展，結合經典場景與手機實境解謎並販售限定周邊",
-      "count": "606 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%AD%BB%E4%BA%A1%E7%AD%86%E8%A8%98%E6%9C%AC&serp_type=trends&trend_fbid=1666297341013872"
-    },
-    {
-      "title": "創作者掀用偏見畫AI風潮",
-      "description": "創作者透過生成式AI描繪台灣縣市居民與各行業刻板印象，以幽默自嘲細節標註生活特徵",
-      "count": "933 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%94%A8%E5%81%8F%E8%A6%8B%E7%95%AB&serp_type=trends&trend_fbid=2411140712986102"
-    },
-    {
-      "title": "BTS新加坡演唱會第二場登場",
-      "description": "BTS世界巡演新加坡站進行第二場演出與彩排，現場釋出彩排畫面與生日應援活動",
-      "count": "9 萬則貼文",
-      "link": "https://www.threads.com/search?q=BTS&serp_type=trends&trend_fbid=1907043550485734"
-    },
-    {
-      "title": "政院拍板中正紀念堂轉型計畫",
-      "description": "行政院原則同意文化部提案，推動中正紀念堂轉型為民主教育園區並負責展示規劃",
-      "count": "8 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82&serp_type=trends&trend_fbid=1827009731923614"
-    },
-    {
-      "title": "武聖夜市雨天照常營業",
-      "description": "台南週六降雨但武聖夜市攤商照常出攤，熟食小吃正常供應並提醒民眾注意路滑",
-      "count": "98 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%AD%A6%E8%81%96%E5%A4%9C%E5%B8%82&serp_type=trends&trend_fbid=1150604021072930"
+      "title": "王建民現身新聞盃上演二刀流",
+      "description": "王建民睽違8年出戰新聞盃軟棒賽上演二刀流，先發2局因失誤吞下非自責敗投",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E5%BB%BA%E6%B0%91&serp_type=trends&trend_fbid=1533546872003526"
     },
     {
       "title": "《復仇者聯盟：末日崛起》上映",
@@ -74,22 +68,28 @@
       "link": "https://www.threads.com/search?q=%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7&serp_type=trends&trend_fbid=1505318398460846"
     },
     {
-      "title": "可莉女孩新竹主場初登場應援",
-      "description": "排球啦啦隊可莉女孩於新竹工程師主場開幕戰初登場，韓籍成員李藝斌亮相帶領球迷應援",
-      "count": "82 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%AF%E8%8E%89%E5%A5%B3%E5%AD%A9&serp_type=trends&trend_fbid=1190431140250461"
+      "title": "政院拍板中正紀念堂轉型計畫",
+      "description": "行政院原則同意文化部提案，推動中正紀念堂轉型為民主教育園區並負責展示規劃",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82&serp_type=trends&trend_fbid=1827009731923614"
     },
     {
-      "title": "彰化歲末演唱會鹿港冒雨登場",
-      "description": "2026彰化歲末演唱會於鹿港體育場舉行，告五人壓軸演出吸引民眾冒雨到場觀賞",
-      "count": "260 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BD%B0%E5%8C%96%E6%AD%B2%E6%9C%AB%E6%BC%94%E5%94%B1%E6%9C%83&serp_type=trends&trend_fbid=1444682104089159"
+      "title": "李聖傑登花蓮森林季壓軸獻唱",
+      "description": "歌手李聖傑現身花蓮美崙山森林季首日活動，壓軸演唱多首經典歌曲吸引民眾觀賞",
+      "count": "207 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E8%81%96%E5%82%91&serp_type=trends&trend_fbid=2489522725125919"
     },
     {
-      "title": "《我的英雄學院》推第5部劇場版",
-      "description": "原作者堀越耕平首次出任總指揮，新作聚焦綠谷殘火消逝後的雄英生活",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%B8%E9%99%A2%E3%80%8B&serp_type=trends&trend_fbid=1801358220926023"
+      "title": "蔚藍檔案公開新活動與機制",
+      "description": "《蔚藍檔案》日服將於12月23日推出補習部新活動，並新增深層相談養成機制",
+      "count": "362 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%94%9A%E8%97%8D%E6%AA%94%E6%A1%88&serp_type=trends&trend_fbid=30179180228353625"
+    },
+    {
+      "title": "車侑城助富邦勇士奪開季6連勝",
+      "description": "富邦勇士迎戰領航猿，車侑城攻下17分助隊以86比78獲勝收下6連勝",
+      "count": "94 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%BB%8A%E4%BE%91%E5%9F%8E&serp_type=trends&trend_fbid=1887261242408510"
     }
   ]
 }
