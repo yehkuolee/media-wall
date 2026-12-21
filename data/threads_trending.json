@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-21T21:05:16.365021+08:00",
+  "updated_at": "2026-12-21T22:05:19.937418+08:00",
   "topics": [
+    {
+      "title": "NET蝴蝶結圍巾重新上架販售",
+      "description": "服飾品牌NET推出四色蝴蝶結毛毛圍巾，單條售價269元吸引民眾搶購",
+      "count": "214 則貼文",
+      "link": "https://www.threads.com/search?q=NET%E5%9C%8D%E5%B7%BE&serp_type=trends&trend_fbid=1613695955150084"
+    },
+    {
+      "title": "北市跨年威利看板裁掉主角",
+      "description": "台北市信義區《威利在哪裡？》看板僅截取右半頁，觀傳局澄清非誤植僅呈現意象",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A8%81%E5%88%A9%E5%9C%A8%E5%93%AA%E8%A3%A1&serp_type=trends&trend_fbid=946767521760231"
+    },
+    {
+      "title": "曾沛慈出席企業尾牙獻唱",
+      "description": "曾沛慈受邀出席華碩等企業尾牙活動，現場帶來《眼淚KTV》與《數到十》等歌曲演出",
+      "count": "822 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9B%BE%E6%B2%9B%E6%85%88&serp_type=trends&trend_fbid=1505083148229222"
+    },
     {
       "title": "網傳沈伯洋花16億競選行銷",
       "description": "網路流傳沈伯洋委託廣告行銷花費16億元，支持者駁斥該說法為抹黑",
@@ -8,88 +26,70 @@
       "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2262585921362162"
     },
     {
-      "title": "北市威利在哪裡看板缺主角",
-      "description": "信義區《威利在哪裡？》跨年看板僅呈現右半頁，未收錄主角所在的左半頁",
-      "count": "808 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A8%81%E5%88%A9%E5%9C%A8%E5%93%AA%E8%A3%A1&serp_type=trends&trend_fbid=2391749761576275"
-    },
-    {
-      "title": "奧美總監指台電人員為間諜",
-      "description": "奧美創意總監指稱台電外包測量員為間諜，事後關閉個人帳號並面臨民眾抵制",
-      "count": "599 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A5%A7%E7%BE%8E%E7%B8%BD%E7%9B%A3&serp_type=trends&trend_fbid=2220291528571543"
-    },
-    {
-      "title": "冬至吃小湯圓現創意新吃法",
-      "description": "迎接冬至，民眾除傳統紅白小湯圓外，也嘗試阿華田新口味及以茶飲為湯底的吃法",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E5%86%AC%E8%87%B3%E6%B9%AF%E5%9C%93&serp_type=trends&trend_fbid=2270395933884745"
-    },
-    {
-      "title": "《花束般的戀愛》獲觀眾共鳴",
-      "description": "日本電影《花束般的戀愛》描繪愛情與現實，特別放映吸引影迷相約觀影",
-      "count": "174 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%B1%E6%9D%9F%E8%88%AC%E7%9A%84%E6%88%80%E6%84%9B&serp_type=trends&trend_fbid=1945831119623697"
-    },
-    {
-      "title": "林信吾殺警案二審改判無期徒刑",
-      "description": "台南殺警案兇嫌林信吾二審獲撤銷死刑改判無期徒刑，內政部長劉世芳表態支持檢方上訴",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9E%97%E4%BF%A1%E5%90%BE&serp_type=trends&trend_fbid=1511190937871488"
-    },
-    {
-      "title": "何欣純宣布張擷程接數位局長",
-      "description": "台中市長當選人何欣純公布小內閣名單，宣布由27歲工程師張擷程出任數位發展局長",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E6%93%B7%E7%A8%8B&serp_type=trends&trend_fbid=1157745953838766"
-    },
-    {
-      "title": "勞保紓困貸款開放申請",
-      "description": "116年度勞保紓困貸款每人最高可貸10萬元，土地銀行受理申請至2027年1月4日",
-      "count": "57 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8B%9E%E4%BF%9D%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE&serp_type=trends&trend_fbid=4825960217730284"
-    },
-    {
-      "title": "TWICE台北快閃店開放預約",
-      "description": "TWICE 11週年台北快閃店開放時段登記，獲入場資格的粉絲擬協助代購",
+      "title": "冬至採買湯圓現創意吃法",
+      "description": "冬至前夕民眾採買湯圓過節，除特殊風味外更以現成飲品替代傳統糖水湯底",
       "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=TWICE&serp_type=trends&trend_fbid=1185259264095287"
+      "link": "https://www.threads.com/search?q=%E6%B9%AF%E5%9C%93&serp_type=trends&trend_fbid=1817263246170388"
     },
     {
-      "title": "軍校軍樂隊參演嘉義國際管樂節",
-      "description": "三軍官校與國防大學樂隊克服雨勢，在嘉義市國際管樂節帶來踩街遊行與音樂對決",
-      "count": "70 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%BB%8D%E6%A0%A1%E8%BB%8D%E6%A8%82%E9%9A%8A&serp_type=trends&trend_fbid=1834986004476012"
+      "title": "林信吾二審改判無期徒刑",
+      "description": "台南殺警案凶嫌林信吾二審改判無期徒刑，受害家屬要求檢方提起上訴",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E6%AE%BA%E8%AD%A6%E6%A1%88&serp_type=trends&trend_fbid=1173173365517499"
     },
     {
       "title": "賈永婕澄清愛犬便溺指控",
       "description": "面對前物管指控愛犬便溺未清並公開隱私，賈永婕發文致歉且嚴正指責對方違法",
-      "count": "793 則貼文",
+      "count": "765 則貼文",
       "link": "https://www.threads.com/search?q=%E8%B3%88%E6%B0%B8%E5%A9%95&serp_type=trends&trend_fbid=1161722163502344"
     },
     {
-      "title": "髭男dism首辦五大巨蛋巡演",
-      "description": "Official髭男dism迎接成軍15週年，將於2027年11月起舉辦9場五大巨蛋巡演",
-      "count": "342 則貼文",
-      "link": "https://www.threads.com/search?q=Official%E9%AB%AD%E7%94%B7dism&serp_type=trends&trend_fbid=1329297939352138"
+      "title": "羅智強蔣萬安發送明信片",
+      "description": "羅智強與蔣萬安在忠孝復興站發送光榮台灣明信片，吸引數千民眾排隊領取",
+      "count": "511 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%85%89%E6%A6%AE%E5%8F%B0%E7%81%A3&serp_type=trends&trend_fbid=2185276412072332"
     },
     {
-      "title": "翁曉玲稱投共不是投降",
-      "description": "立委翁曉玲稱投共不是投降，其先前曾提案調降現役軍人向敵人表忠之刑期",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%BF%81%E6%9B%89%E7%8E%B2&serp_type=trends&trend_fbid=1638669190895922"
+      "title": "聯發科大漲收復月線",
+      "description": "台股大盤強彈千點，聯發科終場上漲200元收在3830元並收復月線",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%81%AF%E7%99%BC%E7%A7%91&serp_type=trends&trend_fbid=4119204128386783"
     },
     {
-      "title": "沈伯洋支持者發起應援周邊發放",
-      "description": "自稱小水滴的沈伯洋支持者互相贈送胸章與提袋，開放免費認領應援物",
-      "count": "560 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%94%AF%E6%8C%81%E8%80%85&serp_type=trends&trend_fbid=2543253936202969"
+      "title": "《花束般的戀愛》獲觀眾共鳴",
+      "description": "日本電影《花束般的戀愛》描繪愛情與現實，特別放映吸引影迷相約觀影",
+      "count": "185 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%8A%B1%E6%9D%9F%E8%88%AC%E7%9A%84%E6%88%80%E6%84%9B&serp_type=trends&trend_fbid=1945831119623697"
     },
     {
-      "title": "板橋光復運動中心啟用試營運",
-      "description": "新北板橋光復運動中心正式啟用，至1月3日前全館開放免費體驗",
-      "count": "83 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%BF%E6%A9%8B%E5%85%89%E5%BE%A9%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83&serp_type=trends&trend_fbid=1741230324046429"
+      "title": "奧美總監公審台電外包測量員",
+      "description": "台灣奧美創意總監發文指台電測量員是間諜，引來抵制聲浪並遭呼籲向母公司申訴",
+      "count": "942 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A5%A7%E7%BE%8E%E5%BB%A3%E5%91%8A&serp_type=trends&trend_fbid=1647331076546907"
+    },
+    {
+      "title": "TWICE台北快閃店預約秒殺",
+      "description": "TWICE台北快閃店開放線上預約熱門時段全被搶光，粉絲發起商品代購",
+      "count": "3 萬則貼文",
+      "link": "https://www.threads.com/search?q=TWICE&serp_type=trends&trend_fbid=2636529283488018"
+    },
+    {
+      "title": "2026臺北馬拉松賽事落幕",
+      "description": "跑者在濕冷天氣下完成全馬與半馬賽事，紛紛記錄個人成績並致謝沿途熱心跑友",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%87%BA%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE&serp_type=trends&trend_fbid=2775944369506763"
+    },
+    {
+      "title": "五股夏綠地耶誕嘉年華登場",
+      "description": "活動設有主題燈飾與美食市集並推泰國蝦買一送一，展期持續至12月27日",
+      "count": "41 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%94%E8%82%A1%E5%A4%8F%E7%B6%A0%E5%9C%B0%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF&serp_type=trends&trend_fbid=2377562133085649"
+    },
+    {
+      "title": "Mr.Children台北開唱",
+      "description": "日本樂團Mr.Children巡演最終站即將登場，小巨蛋外牆已點亮主視覺",
+      "count": "820 則貼文",
+      "link": "https://www.threads.com/search?q=Mr.Children&serp_type=trends&trend_fbid=1157093543968926"
     }
   ]
 }
