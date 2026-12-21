@@ -1,53 +1,83 @@
 {
-  "updated_at": "2026-12-21T16:05:12.613625+08:00",
+  "updated_at": "2026-12-21T17:05:12.398606+08:00",
   "topics": [
     {
-      "title": "翁曉玲稱投共不等於投降",
-      "description": "國民黨立委翁曉玲發表「投共不等於投降」相關言論，闡述政治立場",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%BF%81%E6%9B%89%E7%8E%B2&serp_type=trends&trend_fbid=1593078299245330"
-    },
-    {
-      "title": "沈伯洋遭指選舉花16億公關費",
-      "description": "網路指稱沈伯洋在雙北選舉耗資16億元公關費，支持者駁斥該說法毫無根據",
+      "title": "沈伯洋遭傳花16億選舉行銷",
+      "description": "網路流傳沈伯洋投入16億元選舉行銷費，反對者駁斥為不實謠言並指其曾辦貸款",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1173538535279740"
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1834269560957393"
     },
     {
-      "title": "麥香紅茶成煮湯圓熱門湯底",
-      "description": "冬至前夕民眾實測以麥香紅茶代替糖水煮湯圓，兼具茶香解膩與省時效果",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BA%A5%E9%A6%99%E7%B4%85%E8%8C%B6&serp_type=trends&trend_fbid=2323951948180530"
+      "title": "民眾以紅茶當湯底煮湯圓",
+      "description": "冬至許多人嘗試以現成紅茶替代傳統糖水煮湯圓，省去熬煮步驟並增添茶香",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B4%85%E8%8C%B6%E7%85%AE%E6%B9%AF%E5%9C%93&serp_type=trends&trend_fbid=1668555327467125"
     },
     {
-      "title": "陳亭妃公布就職主視覺",
-      "description": "台南市長當選人陳亭妃公布就職主視覺，並聘任設計師許家綸為城市美學顧問",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%B3%E4%BA%AD%E5%A6%83&serp_type=trends&trend_fbid=1681562843457480"
+      "title": "AI分析動物系長相生成合照",
+      "description": "民眾向AI輸入指令與照片分析相似動物，並生成同框合照與分享提示詞",
+      "count": "59 則貼文",
+      "link": "https://www.threads.com/search?q=AI%E5%8B%95%E7%89%A9%E7%B3%BB%E9%95%B7%E7%9B%B8&serp_type=trends&trend_fbid=1643528090354864"
     },
     {
       "title": "MÜST澄清未禁台鐵台南站彈琴",
       "description": "針對發函台鐵台南站鋼琴版權一事，MÜST說明僅為例行宣導且將協助公益授權",
-      "count": "602 則貼文",
-      "link": "https://www.threads.com/search?q=M%C3%9CST&serp_type=trends&trend_fbid=1846605133235016"
+      "count": "586 則貼文",
+      "link": "https://www.threads.com/search?q=M%C3%9CST&serp_type=trends&trend_fbid=1628069642408655"
+    },
+    {
+      "title": "陳亭妃公布就職典禮主視覺",
+      "description": "台南市長當選人陳亭妃公布就職典禮主視覺，並聘任設計師許家綸為城市美學顧問",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%B3%E4%BA%AD%E5%A6%83&serp_type=trends&trend_fbid=29283328114703236"
     },
     {
       "title": "何欣純宣布張擷程接數位局長",
       "description": "台中市長當選人何欣純公布小內閣名單，宣布由27歲工程師張擷程出任數位發展局長",
-      "count": "826 則貼文",
+      "count": "1 千則貼文",
       "link": "https://www.threads.com/search?q=%E5%BC%B5%E6%93%B7%E7%A8%8B&serp_type=trends&trend_fbid=2654140495088091"
+    },
+    {
+      "title": "行天宮發春聯湧現排隊人潮",
+      "description": "行天宮展開福贈春聯活動，排隊人潮一路延伸至廟外且需等候一至兩小時",
+      "count": "668 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%A1%8C%E5%A4%A9%E5%AE%AE&serp_type=trends&trend_fbid=3732669506891752"
+    },
+    {
+      "title": "QKD題材帶動光通訊概念股漲停",
+      "description": "量子金鑰分發題材發酵，吸引市場資金布局光學元件與衛星供應鏈，華星光等概念股強攻漲停",
+      "count": "246 則貼文",
+      "link": "https://www.threads.com/search?q=QKD&serp_type=trends&trend_fbid=2373687950049127"
+    },
+    {
+      "title": "印尼移工台北遊行訴求納勞基法",
+      "description": "印尼籍看護工在台北車站集結遊行，要求家事移工納入《勞基法》保障並調漲薪資",
+      "count": "9 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8D%B0%E5%B0%BC%E7%A7%BB%E5%B7%A5&serp_type=trends&trend_fbid=1035298202955479"
+    },
+    {
+      "title": "華碩尾牙普發2萬加碼年終",
+      "description": "施崇棠在華碩尾牙宣布每人普發2萬元且年終加碼2個月，現場席開逾800桌",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%8F%AF%E7%A2%A9&serp_type=trends&trend_fbid=1177422245005286"
+    },
+    {
+      "title": "淡江大學辦聖誕演唱會",
+      "description": "淡江大學於12月21日舉辦「聖淡江至」聖誕演唱會，學生紛紛尋求門票入場機會",
+      "count": "220 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8&serp_type=trends&trend_fbid=1185349993970338"
+    },
+    {
+      "title": "Hi-Fi Un!corn開唱",
+      "description": "韓國樂團Hi-Fi Un!corn在台北舉辦演唱會創下完售紀錄，順利完成演出",
+      "count": "147 則貼文",
+      "link": "https://www.threads.com/search?q=Hi-Fi%20Un!corn&serp_type=trends&trend_fbid=1870521030661568"
     },
     {
       "title": "KOCA舉辦聖誕許願活動",
       "description": "偶像週邊交易平台KOCA舉辦聖誕活動，用戶附商品連結許願盼獲心儀週邊",
-      "count": "1 萬則貼文",
+      "count": "9 千則貼文",
       "link": "https://www.threads.com/search?q=KOCA&serp_type=trends&trend_fbid=1190229507035776"
-    },
-    {
-      "title": "軍校樂隊冒雨登嘉義管樂節演出",
-      "description": "陸軍與空軍等多所軍校樂隊在嘉義市國際管樂節同場交流，克服雨勢完成演奏",
-      "count": "37 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%BB%8D%E6%A0%A1%E6%A8%82%E9%9A%8A&serp_type=trends&trend_fbid=1199976492523694"
     },
     {
       "title": "台南殺警林信吾二審改判無期",
@@ -56,40 +86,10 @@
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E6%AE%BA%E8%AD%A6%E6%A1%88&serp_type=trends&trend_fbid=41114796904801054"
     },
     {
-      "title": "河口湖降雪影響周邊交通",
-      "description": "日本關東降雪使河口湖積雪達9公分，周邊路段封閉且旅客行程受波及",
+      "title": "羅智強籲賴清德廢除廢死黨綱",
+      "description": "台南殺警案二審改判無期徒刑，羅智強呼籲兼任黨主席的總統賴清德廢除廢死黨綱",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%B3%E5%8F%A3%E6%B9%96&serp_type=trends&trend_fbid=2822970651430891"
-    },
-    {
-      "title": "AI測動物系長相掀熱潮",
-      "description": "使用者上傳照片由AI分析特徵並生成同框動物大片，紛紛公開結果與提示詞",
-      "count": "110 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8B%95%E7%89%A9%E7%B3%BB%E9%95%B7%E7%9B%B8&serp_type=trends&trend_fbid=1835337364368798"
-    },
-    {
-      "title": "QKD成資安防護新焦點",
-      "description": "量子金鑰分發技術獲產業界重視，利用光量子特性分發金鑰並帶動光通訊概念股",
-      "count": "64 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%8F%E5%AD%90%E9%87%91%E9%91%B0%E5%88%86%E7%99%BC&serp_type=trends&trend_fbid=29966164449670621"
-    },
-    {
-      "title": "《卿卿我我》推聖誕小鎮活動",
-      "description": "AI戀愛平台《卿卿我我》開放聖誕小鎮，玩家可自訂造型並與角色拍四格照",
-      "count": "285 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8D%BF%E5%8D%BF%E6%88%91%E6%88%91&serp_type=trends&trend_fbid=1121281147712861"
-    },
-    {
-      "title": "行天宮發春聯湧現排隊人潮",
-      "description": "行天宮展開福贈春聯活動，排隊人潮一路延伸至廟外且需等候一至兩小時",
-      "count": "665 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%A1%8C%E5%A4%A9%E5%AE%AE&serp_type=trends&trend_fbid=1484989896367736"
-    },
-    {
-      "title": "印尼移工台北遊行訴求納勞基法",
-      "description": "印尼籍看護工在台北車站集結遊行，要求家事移工納入《勞基法》保障並調漲薪資",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8D%B0%E5%B0%BC%E7%A7%BB%E5%B7%A5&serp_type=trends&trend_fbid=1035298202955479"
+      "link": "https://www.threads.com/search?q=%E7%BE%85%E6%99%BA%E5%BC%B7&serp_type=trends&trend_fbid=1177866894649618"
     }
   ]
 }
