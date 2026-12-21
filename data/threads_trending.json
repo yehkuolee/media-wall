@@ -1,95 +1,95 @@
 {
-  "updated_at": "2026-12-21T08:05:15.531727+08:00",
+  "updated_at": "2026-12-21T09:05:14.123288+08:00",
   "topics": [
     {
-      "title": "台南安定火警異味飄散",
-      "description": "台南市安定區21日凌晨發生火警，濃煙與刺鼻異味隨風飄散至永康及仁德等地區",
-      "count": "35 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%AE%89%E5%AE%9A%E7%81%AB%E8%AD%A6&serp_type=trends&trend_fbid=1857749532126830"
+      "title": "《復仇者聯盟：末日崛起》上映",
+      "description": "漫威電影《復仇者聯盟：末日崛起》正式上映，吸引大批影迷進場觀影",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7&serp_type=trends&trend_fbid=4516160461972801"
     },
     {
-      "title": "冷氣團來襲氣象署發布低溫特報",
-      "description": "受大陸冷氣團影響全台驟降溫，氣象署針對新北等縣市發布低溫特報",
+      "title": "台南安定工廠火警已撲滅",
+      "description": "台南市安定區工廠凌晨發生火警，消防局出動灌救後撲滅，濃煙飄散鄰近地區",
+      "count": "56 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%AE%89%E5%AE%9A%E7%81%AB%E8%AD%A6&serp_type=trends&trend_fbid=2965192177207929"
+    },
+    {
+      "title": "王世堅怒斥殺警案二審判決",
+      "description": "針對台南殺警案二審改判無期徒刑，立委王世堅痛斥廢死論述，在野人士則指其投票配合黨意",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E4%B8%96%E5%A0%85&serp_type=trends&trend_fbid=1748516230125429"
+    },
+    {
+      "title": "冷氣團發威10縣市發布低溫特報",
+      "description": "受大陸冷氣團影響，氣象署對10縣市發布低溫特報，局部地區下探10度且玉山降下冰珠",
       "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%86%B7%E6%B0%A3%E5%9C%98&serp_type=trends&trend_fbid=1177507798066656"
+      "link": "https://www.threads.com/search?q=%E5%86%B7%E6%B0%A3%E5%9C%98&serp_type=trends&trend_fbid=1162715119997674"
     },
     {
-      "title": "Toyz試吃館長豬肉酥當場吐出",
-      "description": "Toyz重啟美食公道伯開箱陳之漢的豬肉酥，稱其油耗味濃烈難嚥並提及AI宣傳影片",
-      "count": "716 則貼文",
-      "link": "https://www.threads.com/search?q=Toyz&serp_type=trends&trend_fbid=2182173129330366"
+      "title": "米津玄師大巨蛋開唱倒數",
+      "description": "米津玄師演唱會倒數一週，歌迷自製貼紙與徽章等無料應援物準備現場發放交換",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=5002492719980463"
+    },
+    {
+      "title": "Toyz開箱試吃館長電商食品",
+      "description": "Toyz在直播中試吃館長電商的豬肉酥與高粱，當場反胃嘔吐並給予毒舌評價",
+      "count": "787 則貼文",
+      "link": "https://www.threads.com/search?q=Toyz&serp_type=trends&trend_fbid=1713862556815601"
+    },
+    {
+      "title": "奇美博物館聖誕週末落幕",
+      "description": "奇美博物館聖誕週末活動落幕，現場設置大型聖誕樹與市集吸引大批民眾",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A5%87%E7%BE%8E%E5%8D%9A%E7%89%A9%E9%A4%A8&serp_type=trends&trend_fbid=2227664114626238"
+    },
+    {
+      "title": "美光財測放緩股價重挫6%",
+      "description": "美光公布最新財測顯示營收增長放緩，股價重挫6.22%並拖累半導體類股",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E5%85%89&serp_type=trends&trend_fbid=1643695634439638"
+    },
+    {
+      "title": "日本東京迎來今冬初雪",
+      "description": "東京市區與淺草等地降下雪花，民眾與旅客記錄街道被白雪點綴的冬日景象",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%B1%E4%BA%AC%E5%88%9D%E9%9B%AA&serp_type=trends&trend_fbid=1198774649699613"
+    },
+    {
+      "title": "Anthropic封鎖預訓練請求",
+      "description": "Anthropic宣布新Opus模型將預設封鎖預訓練請求，限制公開模型研發進展",
+      "count": "9 千則貼文",
+      "link": "https://www.threads.com/search?q=Anthropic&serp_type=trends&trend_fbid=2265587997727346"
     },
     {
       "title": "張麗善回應接新北副市長傳聞",
       "description": "面對接任新北市副市長傳聞，雲林縣長張麗善表示現階段會做好縣長職責，其餘卸任後再說",
-      "count": "228 則貼文",
+      "count": "413 則貼文",
       "link": "https://www.threads.com/search?q=%E5%BC%B5%E9%BA%97%E5%96%84&serp_type=trends&trend_fbid=1047888877628884"
     },
     {
-      "title": "MÜST澄清未禁止民眾彈琴",
-      "description": "中華音樂著作權協會澄清未提告台南車站鋼琴案，強調不禁止彈奏並協助公益授權",
-      "count": "535 則貼文",
-      "link": "https://www.threads.com/search?q=M%C3%9CST&serp_type=trends&trend_fbid=1849588042974201"
+      "title": "曾梓展接任台北市衛生局長",
+      "description": "台北市長蔣萬安公布小內閣人事，延攬曾任台中市衛生局長的曾梓展接任北市衛生局長",
+      "count": "459 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9B%BE%E6%A2%93%E5%B1%95&serp_type=trends&trend_fbid=2700771213670487"
     },
     {
-      "title": "Anthropic納入那指成分股",
-      "description": "受被動買盤推升市值破2兆美元，Anthropic正式列入那斯達克100指數",
-      "count": "9 千則貼文",
-      "link": "https://www.threads.com/search?q=Anthropic&serp_type=trends&trend_fbid=1849144209663698"
-    },
-    {
-      "title": "田馥甄小巨蛋演唱會最終場",
-      "description": "田馥甄演唱會最終場清唱多首經典曲目，好友Selina現身投幣互動",
+      "title": "小猴子胖奇離世",
+      "description": "民眾紛紛悼念離世的小猴子胖奇並分享生前影像",
       "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%94%B0%E9%A6%A5%E7%94%84&serp_type=trends&trend_fbid=2631361737331017"
+      "link": "https://www.threads.com/search?q=%E8%83%96%E5%A5%87&serp_type=trends&trend_fbid=1206648748558288"
     },
     {
-      "title": "台灣368領土戰第2季開打",
-      "description": "網頁遊戲《台灣368領土戰》第2季晚間開打，各縣市玩家展開鄉鎮攻防",
-      "count": "97 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E7%81%A3368%E9%A0%98%E5%9C%9F%E6%88%B0&serp_type=trends&trend_fbid=1921264345573378"
+      "title": "美股四大指數全面收紅",
+      "description": "那斯達克指數在科技股領漲下揚升1.92%，標普與道瓊指數亦同步收高",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E8%82%A1&serp_type=trends&trend_fbid=1495697101909707"
     },
     {
-      "title": "秦慧珠指民眾黨索資胡搞瞎搞",
-      "description": "民眾黨團向台北大學索取沈伯洋資料，台北市議員秦慧珠直言此舉展現對憲政的無知",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%A7%A6%E6%85%A7%E7%8F%A0&serp_type=trends&trend_fbid=1185820257273449"
-    },
-    {
-      "title": "VOOID與洪申豪連辦三天演出",
-      "description": "樂團VOOID與主唱洪申豪在台北公館THE WALL完成連三天的專場及個人演出",
-      "count": "143 則貼文",
-      "link": "https://www.threads.com/search?q=VOOID&serp_type=trends&trend_fbid=1510436931186232"
-    },
-    {
-      "title": "黃偉哲將卸任台南市長",
-      "description": "黃偉哲發布回顧影片告別八年任期，在地店家與民眾聚餐感謝付出",
-      "count": "641 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%81%89%E5%93%B2&serp_type=trends&trend_fbid=2273089936885915"
-    },
-    {
-      "title": "影迷求購《花束般的戀愛》票券",
-      "description": "影迷在台北高雄等地求購轉讓《花束般的戀愛》放映票券，並分享重溫感觸",
-      "count": "115 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%B1%E6%9D%9F%E8%88%AC%E7%9A%84%E6%88%80%E6%84%9B&serp_type=trends&trend_fbid=1677970237399268"
-    },
-    {
-      "title": "《侵蝕2》更新第五集",
-      "description": "AI BL劇《侵蝕2》迎來第五集更新，展現軍方實驗伏筆與電影級配樂場景",
-      "count": "149 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E4%BE%B5%E8%9D%952%E3%80%8B&serp_type=trends&trend_fbid=1481864420687902"
-    },
-    {
-      "title": "Procreate推節慶免費筆刷",
-      "description": "Procreate推出節慶免費筆刷與模板，創作者運用燙金與3D效果繪製立體卡片",
+      "title": "劉德華展開紅館跨年巡演",
+      "description": "劉德華在香港體育館展開20場演出，獻唱經典曲目並邀鄭秀文等嘉賓登台助陣",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=Procreate&serp_type=trends&trend_fbid=1154913144056119"
-    },
-    {
-      "title": "T.O.P高雄巨蛋辦見面會",
-      "description": "崔勝鉉在高雄舉辦個人見面會，帶來精彩演出並與歌迷進行近距離互動",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=T.O.P&serp_type=trends&trend_fbid=1242444418345451"
+      "link": "https://www.threads.com/search?q=%E5%8A%89%E5%BE%B7%E8%8F%AF&serp_type=trends&trend_fbid=1149718297968856"
     }
   ]
 }
