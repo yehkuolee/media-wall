@@ -1,17 +1,11 @@
 {
-  "updated_at": "2026-12-22T09:05:16.035829+08:00",
+  "updated_at": "2026-12-22T10:05:15.411542+08:00",
   "topics": [
     {
       "title": "王義川高中索取禁刊信件曝光",
       "description": "鄭南榕基金會整理檔案時，發現立委王義川高中曾寫信索取《台灣新憲法草案》",
-      "count": "891 則貼文",
+      "count": "890 則貼文",
       "link": "https://www.threads.com/search?q=%E7%8E%8B%E7%BE%A9%E5%B7%9D&serp_type=trends&trend_fbid=3796119687201724"
-    },
-    {
-      "title": "《皮克敏》伺服器連線異常",
-      "description": "手機遊戲《皮克敏》伺服器異常，玩家回報卡頓、無法登入及多項功能受阻",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9A%AE%E5%85%8B%E6%95%8F&serp_type=trends&trend_fbid=1219464454369934"
     },
     {
       "title": "HOOK發布霧社事件新影片",
@@ -20,28 +14,16 @@
       "link": "https://www.threads.com/search?q=HOOK&serp_type=trends&trend_fbid=1929037031313016"
     },
     {
-      "title": "移工團體遊行爭取看護調薪",
-      "description": "為爭取外籍家庭看護調薪與休假保障，移工團體日前於台北車站發起集會遊行",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A4%96%E7%B1%8D%E7%9C%8B%E8%AD%B7&serp_type=trends&trend_fbid=1723178156060944"
+      "title": "52名立委曾提案死刑減刑",
+      "description": "2013年國民黨與親民黨共52位立委曾連署《罪犯減刑條例》草案，主張將死刑減為無期徒刑",
+      "count": "262 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BD%AA%E7%8A%AF%E6%B8%9B%E5%88%91%E6%A2%9D%E4%BE%8B&serp_type=trends&trend_fbid=2174530909823887"
     },
     {
-      "title": "那斯達克重返25000點大關",
-      "description": "美股連四日收紅由大型科技股領漲，那斯達克指數上漲0.52%重返25000點",
-      "count": "525 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%82%A3%E6%96%AF%E9%81%94%E5%85%8B&serp_type=trends&trend_fbid=3047376795614110"
-    },
-    {
-      "title": "聯發科大漲5.51%站上月線",
-      "description": "外資買超力挺聯發科上漲至3830元，攜手電子權值股帶動台股大漲千點",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%81%AF%E7%99%BC%E7%A7%91&serp_type=trends&trend_fbid=2075843813090545"
-    },
-    {
-      "title": "iPhone現假安全更新彈窗",
-      "description": "許多iPhone用戶近期收到偽冒官方的安全警告彈窗與扣款簡訊",
-      "count": "12 萬則貼文",
-      "link": "https://www.threads.com/search?q=iPhone&serp_type=trends&trend_fbid=1197963076083379"
+      "title": "Apple釋出iOS安全更新",
+      "description": "新版本修復MobileBackup漏洞與iCloud私密轉送洩漏IP等安全問題",
+      "count": "798 則貼文",
+      "link": "https://www.threads.com/search?q=iOS%2027.3.1&serp_type=trends&trend_fbid=2644804995999077"
     },
     {
       "title": "TXT發布最新團體綜藝影音",
@@ -50,16 +32,10 @@
       "link": "https://www.threads.com/search?q=TXT&serp_type=trends&trend_fbid=1870986730897236"
     },
     {
-      "title": "美眾院全票通過出口管制法案",
-      "description": "美國眾議院通過法案收緊AI晶片出口與設備管制，已送交川普等待簽署",
-      "count": "525 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88&serp_type=trends&trend_fbid=1655162538963780"
-    },
-    {
-      "title": "《大嘻哈時代3》正式開播",
-      "description": "台灣饒舌選秀《大嘻哈時代3》開播，官方人氣票選活動同步展開",
-      "count": "445 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A4%A7%E5%98%BB%E5%93%88%E6%99%82%E4%BB%A33&serp_type=trends&trend_fbid=1758964748996870"
+      "title": "iPhone現假安全更新彈窗",
+      "description": "許多iPhone用戶近期收到偽冒官方的安全警告彈窗與扣款簡訊",
+      "count": "12 萬則貼文",
+      "link": "https://www.threads.com/search?q=iPhone&serp_type=trends&trend_fbid=1197963076083379"
     },
     {
       "title": "Nike終止Durant合約",
@@ -68,28 +44,52 @@
       "link": "https://www.threads.com/search?q=Kevin%20Durant&serp_type=trends&trend_fbid=1523019373034969"
     },
     {
-      "title": "7-Eleven開賣花小兔吊飾",
-      "description": "香港7-Eleven開賣三麗鷗花小兔冰雪藍系列吊飾，吸引大批民眾前往門市搶購",
+      "title": "《皮克敏》伺服器連線異常",
+      "description": "手機遊戲《皮克敏》伺服器異常，玩家回報卡頓、無法登入及多項功能受阻",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%B1%E5%B0%8F%E5%85%94&serp_type=trends&trend_fbid=1150140487834926"
+      "link": "https://www.threads.com/search?q=%E7%9A%AE%E5%85%8B%E6%95%8F&serp_type=trends&trend_fbid=1219464454369934"
     },
     {
-      "title": "楓之谷 Artale推困難炎魔",
-      "description": "《楓之谷 Artale》維護更新推出困難殘暴炎魔，玩家積極組隊準備拓荒",
-      "count": "140 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A5%93%E4%B9%8B%E8%B0%B7%20Artale&serp_type=trends&trend_fbid=1536808905024914"
+      "title": "聯發科大漲5.51%站上月線",
+      "description": "外資買超力挺聯發科上漲至3830元，攜手電子權值股帶動台股大漲千點",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%81%AF%E7%99%BC%E7%A7%91&serp_type=trends&trend_fbid=2075843813090545"
     },
     {
-      "title": "Anthropic入那指收跌",
-      "description": "Anthropic於12月21日正式納入那斯達克100指數，生效首日收跌逾4%",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=Anthropic&serp_type=trends&trend_fbid=1800411117696601"
+      "title": "美眾院全票通過出口管制法案",
+      "description": "美國眾議院通過法案收緊AI晶片出口與設備管制，已送交川普等待簽署",
+      "count": "791 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88&serp_type=trends&trend_fbid=1655162538963780"
     },
     {
-      "title": "《信號2》第6集震撼反轉",
-      "description": "韓劇《信號2》第6集呈現時空跳躍反轉，編劇金銀姬劇本功力獲觀眾高度肯定",
-      "count": "386 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E4%BF%A1%E8%99%9F2%E3%80%8B&serp_type=trends&trend_fbid=1202683528882353"
+      "title": "家事移工遊行訴求納勞基法",
+      "description": "移工團體在台北車站發起遊行，訴求保障固定休假、調整薪資並納入《勞基法》",
+      "count": "822 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%A7%BB%E5%B7%A5%E5%9C%98%E9%AB%94&serp_type=trends&trend_fbid=1947421539847493"
+    },
+    {
+      "title": "劉宇寧三度亮相星光大賞紅毯",
+      "description": "劉宇寧出席星光大賞獲獎並三度走上紅毯，同時透露《開始推理吧》第五季即將展開",
+      "count": "752 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8A%89%E5%AE%87%E5%AF%A7&serp_type=trends&trend_fbid=1086789811097826"
+    },
+    {
+      "title": "SpaceX星艦第16次試飛成功",
+      "description": "發射塔機械臂成功捕獲V3助推器，上層星艦順利入軌並部署24顆Starlink衛星",
+      "count": "7 千則貼文",
+      "link": "https://www.threads.com/search?q=SpaceX&serp_type=trends&trend_fbid=1182757297595813"
+    },
+    {
+      "title": "《不悅的美學》外傳回歸",
+      "description": "漫畫《不悅的美學》外傳正式回歸，平台同步祭出限定特價活動吸引讀者收藏",
+      "count": "173 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%8D%E6%82%85%E7%9A%84%E7%BE%8E%E5%AD%B8&serp_type=trends&trend_fbid=29569676016033858"
+    },
+    {
+      "title": "A-Lin推出新專輯《你》",
+      "description": "A-Lin無預警上架第十張個人專輯《你》，首波主打歌MV同步公開並採現場錄音製作",
+      "count": "8 千則貼文",
+      "link": "https://www.threads.com/search?q=A-Lin&serp_type=trends&trend_fbid=1523250203199214"
     }
   ]
 }
