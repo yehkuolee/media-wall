@@ -1,95 +1,95 @@
 {
-  "updated_at": "2026-12-22T10:05:15.411542+08:00",
+  "updated_at": "2026-12-22T11:05:14.277997+08:00",
   "topics": [
-    {
-      "title": "王義川高中索取禁刊信件曝光",
-      "description": "鄭南榕基金會整理檔案時，發現立委王義川高中曾寫信索取《台灣新憲法草案》",
-      "count": "890 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E7%BE%A9%E5%B7%9D&serp_type=trends&trend_fbid=3796119687201724"
-    },
-    {
-      "title": "HOOK發布霧社事件新影片",
-      "description": "YouTuber HOOK實地走訪現場，從殖民壓迫與人物處境切入詮釋霧社事件",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=HOOK&serp_type=trends&trend_fbid=1929037031313016"
-    },
     {
       "title": "52名立委曾提案死刑減刑",
       "description": "2013年國民黨與親民黨共52位立委曾連署《罪犯減刑條例》草案，主張將死刑減為無期徒刑",
-      "count": "262 則貼文",
+      "count": "295 則貼文",
       "link": "https://www.threads.com/search?q=%E7%BD%AA%E7%8A%AF%E6%B8%9B%E5%88%91%E6%A2%9D%E4%BE%8B&serp_type=trends&trend_fbid=2174530909823887"
+    },
+    {
+      "title": "HOOK發布霧社事件影片",
+      "description": "YouTuber HOOK推出歷史影片探討霧社事件，帶動大眾聚焦賽德克族歷史與多元視角",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=HOOK&serp_type=trends&trend_fbid=1495078762814024"
+    },
+    {
+      "title": "冰島警方射殺兩頭上岸北極熊",
+      "description": "冰島北部發現兩頭疑似母子的北極熊上岸，當地警方以公共安全為由出動直升機將其射殺",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8C%97%E6%A5%B5%E7%86%8A&serp_type=trends&trend_fbid=1742993600593184"
+    },
+    {
+      "title": "CHANMINA協議離婚爭女",
+      "description": "CHANMINA透露正與ASH ISLAND協議離婚，並控訴男方帶走女兒陷入監護權糾紛",
+      "count": "252 則貼文",
+      "link": "https://www.threads.com/search?q=CHANMINA&serp_type=trends&trend_fbid=1503847151932100"
+    },
+    {
+      "title": "紅白湯圓捏成小花應景冬至",
+      "description": "民眾將解凍的紅白湯圓組裝成花朵形狀下鍋水煮，搭配紅茶或紅豆湯享用",
+      "count": "547 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B0%8F%E8%8A%B1%E6%B9%AF%E5%9C%93&serp_type=trends&trend_fbid=1515969180480230"
+    },
+    {
+      "title": "Nike終止Durant代言",
+      "description": "因投資聯賽產生商業競爭，Nike終止與Kevin Durant近20年代言合作",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Kevin%20Durant&serp_type=trends&trend_fbid=2377873886389801"
     },
     {
       "title": "Apple釋出iOS安全更新",
       "description": "新版本修復MobileBackup漏洞與iCloud私密轉送洩漏IP等安全問題",
-      "count": "798 則貼文",
+      "count": "899 則貼文",
       "link": "https://www.threads.com/search?q=iOS%2027.3.1&serp_type=trends&trend_fbid=2644804995999077"
     },
     {
-      "title": "TXT發布最新團體綜藝影音",
-      "description": "TOMORROW X TOGETHER發布最新團綜，製作組為崔杋圭與成員策劃節目環節",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=TXT&serp_type=trends&trend_fbid=1870986730897236"
-    },
-    {
-      "title": "iPhone現假安全更新彈窗",
-      "description": "許多iPhone用戶近期收到偽冒官方的安全警告彈窗與扣款簡訊",
-      "count": "12 萬則貼文",
-      "link": "https://www.threads.com/search?q=iPhone&serp_type=trends&trend_fbid=1197963076083379"
-    },
-    {
-      "title": "Nike終止Durant合約",
-      "description": "因Kevin Durant投資競爭聯賽，Nike宣布即刻終止雙方的終身代言合約",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=Kevin%20Durant&serp_type=trends&trend_fbid=1523019373034969"
-    },
-    {
-      "title": "《皮克敏》伺服器連線異常",
-      "description": "手機遊戲《皮克敏》伺服器異常，玩家回報卡頓、無法登入及多項功能受阻",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%9A%AE%E5%85%8B%E6%95%8F&serp_type=trends&trend_fbid=1219464454369934"
-    },
-    {
-      "title": "聯發科大漲5.51%站上月線",
-      "description": "外資買超力挺聯發科上漲至3830元，攜手電子權值股帶動台股大漲千點",
+      "title": "聯發科早盤強漲帶動大盤反彈",
+      "description": "聯發科延續前日大漲動能早盤急拉，上演軋空行情並帶動開低的大盤迅速反彈",
       "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%81%AF%E7%99%BC%E7%A7%91&serp_type=trends&trend_fbid=2075843813090545"
+      "link": "https://www.threads.com/search?q=%E8%81%AF%E7%99%BC%E7%A7%91&serp_type=trends&trend_fbid=1067874913008983"
     },
     {
-      "title": "美眾院全票通過出口管制法案",
-      "description": "美國眾議院通過法案收緊AI晶片出口與設備管制，已送交川普等待簽署",
-      "count": "791 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88&serp_type=trends&trend_fbid=1655162538963780"
+      "title": "劉宇寧出席星光大賞領獎",
+      "description": "劉宇寧出席星光大賞代表《開始推理吧》領取榮譽，並預告節目第五季即將展開",
+      "count": "758 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8A%89%E5%AE%87%E5%AF%A7&serp_type=trends&trend_fbid=1216801954247132"
     },
     {
-      "title": "家事移工遊行訴求納勞基法",
-      "description": "移工團體在台北車站發起遊行，訴求保障固定休假、調整薪資並納入《勞基法》",
-      "count": "822 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%A7%BB%E5%B7%A5%E5%9C%98%E9%AB%94&serp_type=trends&trend_fbid=1947421539847493"
+      "title": "TXT綜藝策劃丟包崔杋圭",
+      "description": "TXT成員崔杋圭在休息站買零食時，製作組安排其他成員先行開車離開將他獨自留下",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B4%94%E6%9D%8B%E5%9C%AD&serp_type=trends&trend_fbid=40883269047954604"
     },
     {
-      "title": "劉宇寧三度亮相星光大賞紅毯",
-      "description": "劉宇寧出席星光大賞獲獎並三度走上紅毯，同時透露《開始推理吧》第五季即將展開",
-      "count": "752 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8A%89%E5%AE%87%E5%AF%A7&serp_type=trends&trend_fbid=1086789811097826"
+      "title": "《信號2》第6集迎重大轉折",
+      "description": "韓劇《信號2》第6集劇情進入高潮，全劇共8集即將迎來最終收尾",
+      "count": "410 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BF%A1%E8%99%9F2&serp_type=trends&trend_fbid=1638868618440447"
     },
     {
-      "title": "SpaceX星艦第16次試飛成功",
-      "description": "發射塔機械臂成功捕獲V3助推器，上層星艦順利入軌並部署24顆Starlink衛星",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=SpaceX&serp_type=trends&trend_fbid=1182757297595813"
+      "title": "楓之谷Artale推困難炎魔",
+      "description": "《楓之谷 Artale》更新推出困難殘暴炎魔與昭和村，玩家組團備戰拓荒",
+      "count": "141 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A5%93%E4%B9%8B%E8%B0%B7%20Artale&serp_type=trends&trend_fbid=4543971109079593"
     },
     {
-      "title": "《不悅的美學》外傳回歸",
-      "description": "漫畫《不悅的美學》外傳正式回歸，平台同步祭出限定特價活動吸引讀者收藏",
-      "count": "173 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%B8%8D%E6%82%85%E7%9A%84%E7%BE%8E%E5%AD%B8&serp_type=trends&trend_fbid=29569676016033858"
+      "title": "Anthropic推Claude 5.6",
+      "description": "Anthropic推出Claude 5.6系列模型，定價維持不變並提供限時雙倍用量",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=Anthropic&serp_type=trends&trend_fbid=30899457499654379"
     },
     {
-      "title": "A-Lin推出新專輯《你》",
-      "description": "A-Lin無預警上架第十張個人專輯《你》，首波主打歌MV同步公開並採現場錄音製作",
-      "count": "8 千則貼文",
-      "link": "https://www.threads.com/search?q=A-Lin&serp_type=trends&trend_fbid=1523250203199214"
+      "title": "星艦第16次試飛成功升空",
+      "description": "SpaceX星艦順利升空，發射塔機械臂成功接住助推器並部署衛星",
+      "count": "298 則貼文",
+      "link": "https://www.threads.com/search?q=SpaceX%E6%98%9F%E8%89%A6&serp_type=trends&trend_fbid=1007024052127614"
+    },
+    {
+      "title": "《大嘻哈時代3》正式開播",
+      "description": "《大嘻哈時代3》展開60秒考核競賽，選手人氣票選活動同步開跑",
+      "count": "448 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A4%A7%E5%98%BB%E5%93%88%E6%99%82%E4%BB%A33&serp_type=trends&trend_fbid=1513712824053418"
     }
   ]
 }
