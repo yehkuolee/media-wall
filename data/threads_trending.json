@@ -1,53 +1,47 @@
 {
-  "updated_at": "2026-12-23T20:05:16.272179+08:00",
+  "updated_at": "2026-12-23T21:05:18.546318+08:00",
   "topics": [
     {
-      "title": "台南殺警案改判無期民眾遊行",
-      "description": "針對林信吾殺警案二審改判無期徒刑，民眾在台南發起遊行悼念殉職警員並赴法院陳情抗議",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E6%AE%BA%E8%AD%A6%E6%A1%88&serp_type=trends&trend_fbid=1504110965200127"
-    },
-    {
-      "title": "DNS誤封CloudFront",
-      "description": "台灣DNS機制疑將CloudFront列入封鎖，致全台多個網站與遊戲連線異常",
-      "count": "552 則貼文",
-      "link": "https://www.threads.com/search?q=CloudFront&serp_type=trends&trend_fbid=2235059407413247"
-    },
-    {
-      "title": "劉建國發表立法院畢業感言",
-      "description": "即將就任雲林縣長的劉建國最後一次出席衛環委員會，發表感言告別17年立委生涯",
-      "count": "486 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8A%89%E5%BB%BA%E5%9C%8B&serp_type=trends&trend_fbid=1485157487126826"
+      "title": "三重員警闖紅燈撞死男大生",
+      "description": "新北三重員警支援案件時鳴笛闖紅燈撞上機車，導致21歲男大生傷重不治",
+      "count": "477 則貼文",
+      "link": "https://www.threads.com/search?q=%E4%B8%89%E9%87%8D%E5%93%A1%E8%AD%A6&serp_type=trends&trend_fbid=1553463353348062"
     },
     {
       "title": "金宣虎高允貞傳熱戀",
       "description": "金宣虎與高允貞因愛心符號互動傳交往，外界期盼Dispatch元旦公開戀情",
-      "count": "284 則貼文",
+      "count": "301 則貼文",
       "link": "https://www.threads.com/search?q=%E9%87%91%E5%AE%A3%E8%99%8E&serp_type=trends&trend_fbid=1187407624040920"
     },
     {
-      "title": "IShowSpeed任BTS開場",
-      "description": "實況主IShowSpeed現身BTS新加坡演唱會擔任開場嘉賓，並在後台與全員合跳《Hooligan》",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=IShowSpeed&serp_type=trends&trend_fbid=2723980684689011"
+      "title": "民眾發起正義守夜集會",
+      "description": "民眾在台北愛國西路發起正義守夜集會，點亮燭光致敬殉職警察並訴求支持死刑",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%AD%A3%E7%BE%A9%E5%AE%88%E5%A4%9C&serp_type=trends&trend_fbid=2101104870585030"
     },
     {
-      "title": "王世堅重申反對廢死立場",
-      "description": "王世堅澄清死刑表決立場，強調反對違法公投不等於支持廢死，執行死刑為行政職責",
+      "title": "DNS誤封CloudFront",
+      "description": "台灣DNS機制疑將CloudFront列入封鎖，致全台多個網站與遊戲連線異常",
+      "count": "711 則貼文",
+      "link": "https://www.threads.com/search?q=CloudFront&serp_type=trends&trend_fbid=2235059407413247"
+    },
+    {
+      "title": "新疆通報3例MERS致1死",
+      "description": "烏魯木齊出現3起MERS確診病例且感染源待釐清，衛生單位已加強邊境檢疫",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E4%B8%96%E5%A0%85&serp_type=trends&trend_fbid=1190982920057706"
+      "link": "https://www.threads.com/search?q=MERS&serp_type=trends&trend_fbid=2798829877237841"
     },
     {
-      "title": "張禹宣揭單親媽生前遭追繳補助",
-      "description": "張禹宣指出台北單親媽因無法證明母親在世遭要求繳回補助，質疑市府未以戶政查證",
-      "count": "307 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E7%A6%B9%E5%AE%A3&serp_type=trends&trend_fbid=4756593747997900"
+      "title": "無妄合作社登高雄聖誕生活節",
+      "description": "高雄聖誕生活節登場，無妄合作社在中央公園與粗大Band接力開唱",
+      "count": "96 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%84%A1%E5%A6%84%E5%90%88%E4%BD%9C%E7%A4%BE&serp_type=trends&trend_fbid=1670095941521039"
     },
     {
-      "title": "LINE Pay傳系統故障",
-      "description": "LINE Pay應用程式異常無法開啟，影響民眾店家結帳、外送與乘車碼使用",
-      "count": "6 千則貼文",
-      "link": "https://www.threads.com/search?q=LINE%20Pay&serp_type=trends&trend_fbid=1712667780246139"
+      "title": "王世堅重申反廢死立場",
+      "description": "王世堅澄清反對不符法定要件公投不等於支持廢死，強調立場始終如一",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%8E%8B%E4%B8%96%E5%A0%85&serp_type=trends&trend_fbid=1519893483573127"
     },
     {
       "title": "中科大市集掀草莓牛奶排隊潮",
@@ -56,40 +50,46 @@
       "link": "https://www.threads.com/search?q=%E4%B8%AD%E7%A7%91%E5%A4%A7&serp_type=trends&trend_fbid=1154146840579131"
     },
     {
-      "title": "玉澤演抵台將登台南耶誕開唱",
-      "description": "韓國藝人玉澤演現身台南，將於12月24日搖滾耶誕演唱會登台演出",
-      "count": "169 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%89%E6%BE%A4%E6%BC%94&serp_type=trends&trend_fbid=1650912092848648"
+      "title": "IVE將在東京國立競技場開唱",
+      "description": "IVE宣布2027年7月在東京國立競技場舉辦個唱，創海外藝人最快登台紀錄",
+      "count": "27 萬則貼文",
+      "link": "https://www.threads.com/search?q=IVE&serp_type=trends&trend_fbid=3390938094627999"
     },
     {
-      "title": "事後避孕藥試辦採雙軌制",
-      "description": "衛福部食藥署規劃事後避孕藥試辦計畫，滿16歲經藥師評估可至指定藥局免處方領藥",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%8B%E5%BE%8C%E9%81%BF%E5%AD%95%E8%97%A5&serp_type=trends&trend_fbid=1984759215832089"
+      "title": "IShowSpeed任BTS開場",
+      "description": "實況主IShowSpeed現身BTS新加坡演唱會擔任開場嘉賓，並在後台與全員合跳《Hooligan》",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=IShowSpeed&serp_type=trends&trend_fbid=2723980684689011"
     },
     {
-      "title": "7-Eleven推三麗鷗盲盒",
-      "description": "7-Eleven開賣三麗鷗奢華盲盒，包含耳機收納包等款式，吸引粉絲購買收藏與交換",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=7-Eleven&serp_type=trends&trend_fbid=1125451103858950"
+      "title": "鄭浩均與啦啦隊員瑄爆戀情",
+      "description": "中信兄弟投手鄭浩均被拍到與啦啦隊成員瑄牽手逛街，經紀人表示不特別禁止正常交友",
+      "count": "626 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%84%AD%E6%B5%A9%E5%9D%87&serp_type=trends&trend_fbid=2670672893374952"
     },
     {
-      "title": "員林火鍋店遭惡搞獲賠500萬",
-      "description": "彰化員林火鍋店遭男顧客惡搞，涉案人家屬一次付清500萬和解金並捐助街貓",
-      "count": "679 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%93%A1%E6%9E%97%E7%81%AB%E9%8D%8B%E5%BA%97&serp_type=trends&trend_fbid=1892552198752986"
+      "title": "《獵人只想安靜生活》特裝版售罄",
+      "description": "《獵人只想安靜生活》小說與漫畫親簽特裝版開賣迅速售罄，出現讀者轉讓與交換需求",
+      "count": "130 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E7%8D%B5%E4%BA%BA%E5%8F%AA%E6%83%B3%E5%AE%89%E9%9D%9C%E7%94%9F%E6%B4%BB%E3%80%8B&serp_type=trends&trend_fbid=1719873743053884"
     },
     {
-      "title": "鄭浩均與啦啦隊員瑄傳戀情",
-      "description": "中信兄弟投手鄭浩均與啦啦隊成員瑄牽手逛街，經紀人表示不特別禁止正常交友",
-      "count": "606 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%84%AD%E6%B5%A9%E5%9D%87&serp_type=trends&trend_fbid=1198459709233659"
+      "title": "米哈遊多款遊戲連線異常",
+      "description": "米哈遊遊戲與官網發生異常無法登入，LINE Pay 等網路服務也傳故障",
+      "count": "460 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B1%B3%E5%93%88%E9%81%8A&serp_type=trends&trend_fbid=1195880479795653"
     },
     {
-      "title": "瑪奇Mobile首季配裝攻略",
-      "description": "玩家整理《瑪奇 Mobile》深淵壺符文抽取與8星裝備策略，並分享生活系養成玩法",
-      "count": "50 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%91%AA%E5%A5%87%20Mobile&serp_type=trends&trend_fbid=1717378376661712"
+      "title": "LINE Pay傳系統故障",
+      "description": "LINE Pay應用程式異常無法開啟，影響民眾店家結帳、外送與乘車碼使用",
+      "count": "6 千則貼文",
+      "link": "https://www.threads.com/search?q=LINE%20Pay&serp_type=trends&trend_fbid=1330257582615867"
+    },
+    {
+      "title": "Anthropic推新模型",
+      "description": "Anthropic推出Claude Opus 5.6，具備空間理解與程式自檢能力",
+      "count": "7 千則貼文",
+      "link": "https://www.threads.com/search?q=Claude%20Opus&serp_type=trends&trend_fbid=1489009416753737"
     }
   ]
 }
