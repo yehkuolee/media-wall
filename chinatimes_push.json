@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-23T10:18:44+08:00",
+ "updated_at": "2026-12-23T10:23:50+08:00",
  "items": [
+  {
+   "title": "台股盤中暴跌逾千點 台積電慘摔60元",
+   "link": "https://www.chinatimes.com/realtimenews/20261223001430-260410",
+   "first_seen": "2026-12-23T09:12:27+08:00"
+  },
+  {
+   "title": "大馬19歲女來台失聯 竟因涉詐遭羈押",
+   "link": "https://www.chinatimes.com/realtimenews/20261223001755-260402",
+   "first_seen": "2026-12-23T10:23:50+08:00"
+  },
   {
    "title": "費仔加盟韓華鷹 與王彥程再續前緣",
    "link": "https://www.chinatimes.com/realtimenews/20261223001732-260403",
@@ -17,19 +27,9 @@
    "first_seen": "2026-12-23T10:03:27+08:00"
   },
   {
-   "title": "台股2原因跳水逾800點 台積電跌50元",
-   "link": "https://www.chinatimes.com/realtimenews/20261223001430-260410",
-   "first_seen": "2026-12-23T09:12:27+08:00"
-  },
-  {
    "title": "新營移工宿舍大火 3人無生命徵象",
    "link": "https://www.chinatimes.com/realtimenews/20261223001497-260402",
    "first_seen": "2026-12-23T09:37:56+08:00"
-  },
-  {
-   "title": "輝達慘遭標普降評 3危機蔓延AI供應鏈",
-   "link": "https://www.chinatimes.com/realtimenews/20261223001488-260410",
-   "first_seen": "2026-12-23T09:27:44+08:00"
   }
  ]
 }
