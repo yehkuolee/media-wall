@@ -117,7 +117,7 @@ def build_tips() -> dict:
     by_muse = {(m["platform"], m["title"]): t for t, g in pairs for m in g if m["kind"] == "muse"}
     in_news = {(m["platform"], m["title"]) for t, g in pairs for m in g
                if m["kind"] == "muse" and any(x["kind"] in ("news", "latest") for x in g)}
-    muse_items = mw.fetch_muse()["items"]
+    muse_items = [v for v in mw.fetch_muse()["items"] if v["platform"] != "threads"]  # Threads 走 th_items
     extra = [{"title": x["title"], "link": x.get("link", "")} for x in th_items if x["title"] not in by_threads]
     extra += [{"title": v["topic"], "link": v["posts"][0]["url"]} for v in muse_items
               if (v["platform"], v["topic"]) not in by_muse]

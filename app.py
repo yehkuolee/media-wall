@@ -893,6 +893,15 @@ def fetch_ptt(board: str = "Gossiping", limit: int = 10) -> list[dict]:
 
 @st.cache_data(ttl=300, show_spinner=False)
 def fetch_threads_trending() -> dict:
+    """Threads 熱搜：優先用 Muse 送來的 Threads 熱門榜（24 小時內）；沒有才退回爬蟲存的檔案"""
+    try:
+        import social
+        muse = fetch_muse()
+        topics = social.threads_topics(muse)
+        if topics:
+            return {"updated_at": muse.get("received_at"), "topics": topics, "source": "muse"}
+    except Exception as e:
+        print("threads via muse error:", type(e).__name__)
     json_path = Path(__file__).parent / "data" / "threads_trending.json"
     if not json_path.exists():
         return {"updated_at": None, "topics": []}

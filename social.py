@@ -152,10 +152,24 @@ def current(state: Path, now: datetime | None = None) -> dict:
 
 # ── 併群與計分（topics.py 呼叫）──────────────────────────────────
 
+def threads_topics(data: dict, limit: int = 15) -> list[dict]:
+    """Muse 的 Threads 熱門榜 → 原本爬蟲的格式 {title, description, count, link}（熱度高的在前）"""
+    out = []
+    for v in sorted((x for x in data.get("items", []) if x["platform"] == "threads"),
+                    key=lambda x: -(x["heat"] or 0)):
+        h = v["heat"]
+        count = "" if h is None else (f"{h / 10000:.1f} 萬則貼文" if h >= 10000 else f"{h} 則貼文")
+        out.append({"title": v["topic"], "description": v["summary"], "count": count,
+                    "link": v["posts"][0]["url"]})
+    return out[:limit]
+
+
 def signals(data: dict) -> list[dict]:
     rank: dict[str, int] = {}
     out = []
     for v in data.get("items", []):
+        if v["platform"] == "threads":   # Threads 話題已經走「Threads 熱搜」那條路，不重複計分
+            continue
         rank[v["platform"]] = rank.get(v["platform"], 0) + 1
         out.append({"kind": "muse", "title": v["topic"], "link": v["posts"][0]["url"],
                     "source": f"Muse {LABEL[v['platform']]}", "rank": rank[v["platform"]],
