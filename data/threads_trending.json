@@ -1,35 +1,65 @@
 {
-  "updated_at": "2026-12-27T11:05:16.976604+08:00",
+  "updated_at": "2026-12-27T12:05:19.500060+08:00",
   "topics": [
     {
-      "title": "新自強號柳營站出軌擦撞月台",
-      "description": "台鐵132次列車在台南柳營站出軌致旅客受傷，全線延誤開放退費",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F&serp_type=trends&trend_fbid=3140612802945689"
+      "title": "台鐵新自強號台南出軌",
+      "description": "台鐵EMU3000型新自強號於柳營出軌，搶修後恢復通車並提供一年內退票",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F&serp_type=trends&trend_fbid=2271115460147259"
+    },
+    {
+      "title": "黃國昌澄清台鐵軌道預算未刪減",
+      "description": "針對台鐵出軌被指曾刪凍安全經費，黃國昌表示預算未刪減且款項早已解凍",
+      "count": "9 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%BB%83%E5%9C%8B%E6%98%8C&serp_type=trends&trend_fbid=3471274113172200"
+    },
+    {
+      "title": "藝聲台北開唱婉拒觀眾遞物",
+      "description": "Super Junior藝聲台北開唱遇觀眾違規離座送帽，當場示意對方坐下並婉拒收禮",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%97%9D%E8%81%B2&serp_type=trends&trend_fbid=1732275448457813"
     },
     {
       "title": "北市跨年封路9天觀傳局回應",
       "description": "台北市跨年活動規劃封路9天搭舞台，觀傳局強調活動規模與選前之夜不同",
-      "count": "3 千則貼文",
+      "count": "4 千則貼文",
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8C%97%E8%B7%A8%E5%B9%B4&serp_type=trends&trend_fbid=1180035731283011"
+    },
+    {
+      "title": "陽明山追雪湧現塞車潮",
+      "description": "寒流帶動陽明山等雪人潮，二子坪周邊路段塞車且警方實施交管",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%BD%E6%98%8E%E5%B1%B1&serp_type=trends&trend_fbid=2091296228095455"
     },
     {
       "title": "K-WONDER演唱會林口登場",
       "description": "K-WONDER BAND演唱會在林口體育館登場，場外湧現求票與拼車需求",
-      "count": "742 則貼文",
+      "count": "746 則貼文",
       "link": "https://www.threads.com/search?q=K-WONDER%20BAND&serp_type=trends&trend_fbid=1153856624080341"
+    },
+    {
+      "title": "盧秀燕交接致詞遭民眾嗆下台",
+      "description": "卸任台中市長盧秀燕在交接典禮回顧政績致詞時，遭現場民眾鼓譟並發出噓聲",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9B%A7%E7%A7%80%E7%87%95&serp_type=trends&trend_fbid=2183350556400882"
+    },
+    {
+      "title": "IShowSpeed登歌謠大祭典",
+      "description": "網紅IShowSpeed將登上韓國《MBC歌謠大祭典》，與嘻哈男團LNGSHOT帶來合作演出",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=IShowSpeed&serp_type=trends&trend_fbid=1177337628348316"
     },
     {
       "title": "鳥屎直播模仿馬英九",
       "description": "實況團隊LNG成員鳥屎在配音直播中，生動揣摩馬英九語氣與招牌咳嗽聲",
-      "count": "530 則貼文",
+      "count": "554 則貼文",
       "link": "https://www.threads.com/search?q=%E9%B3%A5%E5%B1%8E&serp_type=trends&trend_fbid=1692928385633088"
     },
     {
-      "title": "粉絲轉售K-MONSTAR周邊",
-      "description": "粉絲在K-MONSTAR活動後轉售福袋與小卡等偶像周邊，熱門商品迅速售出",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=K-MONSTAR&serp_type=trends&trend_fbid=1167593402573136"
+      "title": "合歡山武嶺湧追雪車潮",
+      "description": "台14甲線昆陽路段結冰須掛雪鏈，民眾湧入武嶺追雪但未見降雪",
+      "count": "969 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%AD%A6%E5%B6%BA&serp_type=trends&trend_fbid=1985668026083613"
     },
     {
       "title": "《世界計畫》演唱會登場影城轉播",
@@ -40,56 +70,26 @@
     {
       "title": "台中插畫博覽會最後一天湧人潮",
       "description": "2026台中國際插畫博覽會展期最後一天，吸引大批民眾排隊並帶動周邊宣傳與代購需求",
-      "count": "668 則貼文",
+      "count": "652 則貼文",
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%9C%8B%E9%9A%9B%E6%8F%92%E7%95%AB%E5%8D%9A%E8%A6%BD%E6%9C%83&serp_type=trends&trend_fbid=2658087924694088"
     },
     {
-      "title": "QWER李始燕在台北開直播",
-      "description": "李始燕在台北飯店開直播向粉絲說明狀況，身穿聖誕斗篷變換聲線唱歌互動",
-      "count": "195 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E5%A7%8B%E7%87%95&serp_type=trends&trend_fbid=1896973474788611"
+      "title": "白沙屯媽祖移駕屏東市遶境",
+      "description": "白沙屯拱天宮媽祖屏東贊境進入尾聲，神轎自東港前往屏東市賜福吸引信眾排隊鑽轎底",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96&serp_type=trends&trend_fbid=1533818775619802"
     },
     {
-      "title": "終末地台北快閃湧現排隊人潮",
-      "description": "為領取限定周邊，大批玩家低溫徹夜排隊參與《明日方舟：終末地》台北每日限額快閃活動",
-      "count": "193 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%EF%BC%9A%E7%B5%82%E6%9C%AB%E5%9C%B0%E3%80%8B&serp_type=trends&trend_fbid=1182040450857223"
+      "title": "Tibo宣布重置Codex額度",
+      "description": "OpenAI的Codex負責人Tibo宣布假期額度重置，並排除先前延遲狀況",
+      "count": "763 則貼文",
+      "link": "https://www.threads.com/search?q=Tibo&serp_type=trends&trend_fbid=2880088319052742"
     },
     {
       "title": "BTS V生日應援現排隊人潮",
       "description": "粉絲清晨前往COMPOSE COFFEE臺北門市，領取每日限量百份的BTS成員V生日禮物",
       "count": "3 千則貼文",
       "link": "https://www.threads.com/search?q=BTS%20V&serp_type=trends&trend_fbid=2236546586894560"
-    },
-    {
-      "title": "合歡山武嶺湧追雪潮暫未降雪",
-      "description": "台14甲線翠峰至大禹嶺路段恢復通行，昆陽至小風口因路面結冰限掛雪鏈通行",
-      "count": "119 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%AD%A6%E5%B6%BA%E8%BF%BD%E9%9B%AA&serp_type=trends&trend_fbid=2204501956822483"
-    },
-    {
-      "title": "李聖傑彰化歲末晚會壓軸開唱",
-      "description": "李聖傑出席彰化北斗歲末晚會並擔任壓軸嘉賓，現場演唱《手放開》等多首經典歌曲",
-      "count": "333 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E8%81%96%E5%82%91&serp_type=trends&trend_fbid=1168494619307469"
-    },
-    {
-      "title": "SEVENTEEN全圓佑即將退伍",
-      "description": "南韓男團SEVENTEEN成員全圓佑兵役進入倒數階段，預計下週正式退伍回歸",
-      "count": "196 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%A8%E5%9C%93%E4%BD%91&serp_type=trends&trend_fbid=1981284349520011"
-    },
-    {
-      "title": "André 3000現身台灣",
-      "description": "Outkast成員André 3000現身台灣街頭，有民眾外出巧遇並在路上交談",
-      "count": "206 則貼文",
-      "link": "https://www.threads.com/search?q=Andr%C3%A9%203000&serp_type=trends&trend_fbid=1590896492986433"
-    },
-    {
-      "title": "高流聖誕趴連三天免費開唱",
-      "description": "高雄流行音樂中心舉辦聖誕趴，邀請麋先生與洪佩瑜等歌手接力演出並設市集",
-      "count": "203 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%AB%98%E6%B5%81%E8%81%96%E8%AA%95%E8%B6%B4&serp_type=trends&trend_fbid=1869373487537773"
     }
   ]
 }
