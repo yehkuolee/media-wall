@@ -1,17 +1,35 @@
 {
-  "updated_at": "2026-12-28T23:05:14.209927+08:00",
+  "updated_at": "2026-12-29T00:05:13.172215+08:00",
   "topics": [
     {
-      "title": "藝人林玉書台北民宅離世",
-      "description": "曾參與《全明星運動會4》的藝人林玉書在台北離世，檢警已排除外力介入",
-      "count": "743 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9E%97%E7%8E%89%E6%9B%B8&serp_type=trends&trend_fbid=1169232286021176"
+      "title": "女星林玉書離世享年33歲",
+      "description": "曾參與《全明星運動會4》的林玉書在台北民宅身亡，檢警相驗排除他殺",
+      "count": "839 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9E%97%E7%8E%89%E6%9B%B8&serp_type=trends&trend_fbid=29476815892010368"
+    },
+    {
+      "title": "教育部大幅調升公幼教保員薪資",
+      "description": "教育部修正待遇辦法調升公立幼兒園教保員薪資，部分待遇調整可能超越公立教師",
+      "count": "105 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%85%AC%E5%B9%BC%E6%95%99%E4%BF%9D%E5%93%A1&serp_type=trends&trend_fbid=1685915679933438"
+    },
+    {
+      "title": "五月天演唱會電影跨年上映",
+      "description": "《五月天 5525 大電影：昨日重現》將於12月31日全球上映並開放預售",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%94%E6%9C%88%E5%A4%A9&serp_type=trends&trend_fbid=1688399896105618"
+    },
+    {
+      "title": "美國空襲古巴軍事設施",
+      "description": "美方對哈瓦那軍事設施發動空襲，邁阿密古巴裔民眾上街慶祝",
+      "count": "654 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E5%9C%8B%E7%A9%BA%E8%A5%B2&serp_type=trends&trend_fbid=1204025692309435"
     },
     {
       "title": "台南警聲請搜索票救陽台貴賓犬",
       "description": "飼主拒開門配合查訪，台南警方已向法院聲請搜索票以入內救援陽台受凍犬",
-      "count": "387 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%99%BD%E5%8F%B0%E8%B2%B4%E8%B3%93%E7%8A%AC&serp_type=trends&trend_fbid=1190521103946201"
+      "count": "403 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%BD%E5%8F%B0%E8%B2%B4%E8%B3%93%E7%8A%AC&serp_type=trends&trend_fbid=2679540289223730"
     },
     {
       "title": "蝦皮資料遭異常存取發放補償",
@@ -20,16 +38,34 @@
       "link": "https://www.threads.com/search?q=%E8%9D%A6%E7%9A%AE%E8%B3%BC%E7%89%A9&serp_type=trends&trend_fbid=1514329440899854"
     },
     {
+      "title": "泰星Orm出席活動亮相新造型",
+      "description": "泰國女星Orm以靈動清冷的貓系風格出席活動，全新形象讓粉絲直呼難以辨認",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Orm&serp_type=trends&trend_fbid=1816824076091928"
+    },
+    {
+      "title": "eplus傳封鎖海外IP",
+      "description": "日本售票系統eplus傳出阻擋海外IP，用戶須透過VPN或日本網路才能開啟電子票券",
+      "count": "227 則貼文",
+      "link": "https://www.threads.com/search?q=eplus&serp_type=trends&trend_fbid=1200438395854388"
+    },
+    {
+      "title": "台鐵新自強號台南出軌",
+      "description": "台鐵132次新自強號在柳營站出軌，相關單位正調查肇因，朝野聚焦預算責任",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5%E5%87%BA%E8%BB%8C&serp_type=trends&trend_fbid=29958796610398387"
+    },
+    {
+      "title": "台大醫院澄清未阻擋住院醫師離職",
+      "description": "針對住院醫師離世，台大醫院聲明未阻擋其離職，並成立調查小組檢視訓練制度",
+      "count": "315 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%A4%A7%E9%86%AB%E9%99%A2&serp_type=trends&trend_fbid=1697512168525304"
+    },
+    {
       "title": "羅智強合體盧秀燕發送明信片",
       "description": "國民黨立委羅智強發起光榮台灣活動，與盧秀燕赴台中水安宮發送明信片",
       "count": "2 千則貼文",
       "link": "https://www.threads.com/search?q=%E7%BE%85%E6%99%BA%E5%BC%B7&serp_type=trends&trend_fbid=1196524679548559"
-    },
-    {
-      "title": "eplus電子票疑限海外連線",
-      "description": "日本售票系統eplus電子票頻傳錯誤，海外粉絲反映須透過VPN才能順利開啟",
-      "count": "233 則貼文",
-      "link": "https://www.threads.com/search?q=eplus&serp_type=trends&trend_fbid=1168701795962585"
     },
     {
       "title": "《Flashlight》更新",
@@ -38,58 +74,22 @@
       "link": "https://www.threads.com/search?q=%E3%80%8AFlashlight%E3%80%8B&serp_type=trends&trend_fbid=1721582066223490"
     },
     {
-      "title": "全家便利商店開賣新年福袋",
-      "description": "全家開賣249元及品牌聯名款新年福袋，民眾可透過官方APP查詢分店庫存",
-      "count": "630 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%A8%E5%AE%B6%E7%A6%8F%E8%A2%8B&serp_type=trends&trend_fbid=29479321321738107"
+      "title": "民進黨告北市府音樂侵權",
+      "description": "北市府活動涉未授權播放蔡英文進場樂，民進黨正式提告侵害著作財產權",
+      "count": "3 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E6%B0%91%E9%80%B2%E9%BB%A8&serp_type=trends&trend_fbid=1675811514567422"
     },
     {
-      "title": "milet小巨蛋門票復活抽選",
-      "description": "歌手milet台北小巨蛋門票進行復活抽選，落選歌迷陸續收到中選通知獲得購票資格",
-      "count": "566 則貼文",
-      "link": "https://www.threads.com/search?q=milet&serp_type=trends&trend_fbid=1492567626425037"
-    },
-    {
-      "title": "LINE流傳假稅務審查惡意檔案",
-      "description": "LINE流傳假借稅務審查的惡意壓縮檔，點開將使電腦中毒並自動轉發好友",
-      "count": "24 則貼文",
-      "link": "https://www.threads.com/search?q=LINE%E6%83%A1%E6%84%8F%E6%AA%94%E6%A1%88&serp_type=trends&trend_fbid=29982705404700997"
-    },
-    {
-      "title": "美國空襲古巴軍事設施",
-      "description": "美方對哈瓦那軍事設施發動空襲，邁阿密古巴裔民眾上街慶祝",
-      "count": "550 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%BE%8E%E5%9C%8B%E7%A9%BA%E8%A5%B2&serp_type=trends&trend_fbid=1204025692309435"
+      "title": "HBO《哈利波特》影集上線",
+      "description": "HBO《哈利波特》影集版推出前兩集，吸引觀眾收看並帶動重溫原著小說與電影",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%BD%B1%E9%9B%86&serp_type=trends&trend_fbid=3299119933624206"
     },
     {
       "title": "帕帕艾西度飾演新版石內卜",
       "description": "HBO新版《哈利波特》影集選定帕帕艾西度出演石內卜，觀眾對比艾倫瑞克曼版本",
       "count": "5 千則貼文",
       "link": "https://www.threads.com/search?q=%E7%9F%B3%E5%85%A7%E5%8D%9C&serp_type=trends&trend_fbid=1356867039898984"
-    },
-    {
-      "title": "民進黨提告北市府侵權",
-      "description": "民進黨指控北市府活動未授權播放蔡英文進場音樂，北市府稱廠商疏失將配合釐清",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B0%91%E9%80%B2%E9%BB%A8&serp_type=trends&trend_fbid=1177402385169122"
-    },
-    {
-      "title": "台大醫院澄清未阻擋住院醫師離職",
-      "description": "針對住院醫師離世，台大醫院聲明未阻擋其離職，並成立調查小組檢視訓練制度",
-      "count": "320 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%A4%A7%E9%86%AB%E9%99%A2&serp_type=trends&trend_fbid=1909393290234732"
-    },
-    {
-      "title": "Ado《Ao》影音產品開放預購",
-      "description": "Ado日產體育場演唱會《Ao》將於2027年發行影音產品，劇音版也將在日本戲院上映",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=Ado&serp_type=trends&trend_fbid=1216884474361887"
-    },
-    {
-      "title": "鄭正鈐國會辦公室遭檢調搜索",
-      "description": "新北地檢署指揮搜索立委鄭正鈐辦公室及服務處，鄭正鈐表示盼司法勿成政治工具",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%84%AD%E6%AD%A3%E9%88%90&serp_type=trends&trend_fbid=3181418075535381"
     }
   ]
 }
