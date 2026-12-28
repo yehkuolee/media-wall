@@ -1,17 +1,35 @@
 {
-  "updated_at": "2026-12-28T14:05:15.349958+08:00",
+  "updated_at": "2026-12-28T15:05:12.305284+08:00",
   "topics": [
     {
-      "title": "男子在麥當勞潑飲料遭員工提告",
-      "description": "新北男子不滿土城麥當勞員工換垃圾袋而潑灑飲料，受害員工已報案提告",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%9C%9F%E5%9F%8E%E9%BA%A5%E7%95%B6%E5%8B%9E&serp_type=trends&trend_fbid=1476530561263428"
+      "title": "麥當勞店員遭潑飲料提告",
+      "description": "新北土城麥當勞員工遭男客潑飲料辱罵，公司法務陪同報案提告捍衛權益",
+      "count": "4 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E9%BA%A5%E7%95%B6%E5%8B%9E&serp_type=trends&trend_fbid=1232557236084546"
     },
     {
-      "title": "統促黨布局全台25個宗教據點",
-      "description": "統促黨幹部出任職務或參與廟務，於全台9縣市布局25處宮廟據點",
-      "count": "663 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%B5%B1%E4%BF%83%E9%BB%A8&serp_type=trends&trend_fbid=1144727871719958"
+      "title": "《天賦》第八集上演熱血劇情",
+      "description": "棒球韓劇《天賦》第八集播出，劇中小人物全力以赴的熱血情節打動人心",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E5%A4%A9%E8%B3%A6%E3%80%8B&serp_type=trends&trend_fbid=4713812345520948"
+    },
+    {
+      "title": "民眾用AI製作鋼鐵人變裝影片",
+      "description": "許多人輸入特定提示詞將小孩與寵物轉化為鋼鐵人動畫，並分享創作指令",
+      "count": "20 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%8B%BC%E9%90%B5%E4%BA%BA%E8%AE%8A%E8%A3%9D&serp_type=trends&trend_fbid=1814508459608174"
+    },
+    {
+      "title": "hololive粉絲俱樂部改制",
+      "description": "Cover宣布2027年起調整hololive官方俱樂部制度，會員將劃分日本與海外方案",
+      "count": "579 則貼文",
+      "link": "https://www.threads.com/search?q=hololive&serp_type=trends&trend_fbid=1849581759628056"
+    },
+    {
+      "title": "統促黨布局全台25處宮廟",
+      "description": "國安情資指統促黨成員透過出任管理階層與志工，深入全台25個宮廟據點",
+      "count": "917 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B5%B1%E4%BF%83%E9%BB%A8&serp_type=trends&trend_fbid=1180510134703583"
     },
     {
       "title": "賈永婕回應抵制台北101",
@@ -20,76 +38,58 @@
       "link": "https://www.threads.com/search?q=%E8%B3%88%E6%B0%B8%E5%A9%95&serp_type=trends&trend_fbid=1184257044584578"
     },
     {
-      "title": "全球百大最美臉孔榜單公布",
-      "description": "TC Candler公布全球百大最美臉孔，Karina獲第2名、周子瑜奪第12名",
-      "count": "273 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%99%BE%E5%A4%A7%E6%9C%80%E7%BE%8E%E8%87%89%E5%AD%94&serp_type=trends&trend_fbid=2243952482858950"
-    },
-    {
-      "title": "台南警聲請令狀救受凍貴賓犬",
-      "description": "台南一隻貴賓犬疑遭長期關陽台受凍，飼主拒絕配合，警方已聲請搜索票準備入內救援",
-      "count": "76 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E8%99%90%E7%8A%AC&serp_type=trends&trend_fbid=1560643252572275"
-    },
-    {
       "title": "七王爺線上靈籤吸引海外求籤",
       "description": "東港鎮海宮七王爺線上靈籤吸引福建與馬來西亞等海外民眾跨海求籤並分享靈驗經歷",
-      "count": "108 則貼文",
+      "count": "97 則貼文",
       "link": "https://www.threads.com/search?q=%E4%B8%83%E7%8E%8B%E7%88%BA%E7%B7%9A%E4%B8%8A%E9%9D%88%E7%B1%A4&serp_type=trends&trend_fbid=3060840794265533"
+    },
+    {
+      "title": "石川祐希現身米蘭男排主場觀戰",
+      "description": "日本排球選手石川祐希休假重返義大利，身穿黑色高領上衣現身前東家米蘭主場觀戰",
+      "count": "115 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%9F%B3%E5%B7%9D%E7%A5%90%E5%B8%8C&serp_type=trends&trend_fbid=1374353178081515"
+    },
+    {
+      "title": "米津玄師巡演台北大巨蛋開唱",
+      "description": "米津玄師以台北大巨蛋為巡演首站，演唱《Lemon》等曲目並呈現特色舞台",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1594012092493814"
     },
     {
       "title": "鄭正鈐國會辦公室遭檢調搜索",
       "description": "新北地檢署指揮檢調搜索立委鄭正鈐辦公室，立法院派員配合調查",
-      "count": "984 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%84%AD%E6%AD%A3%E9%88%90&serp_type=trends&trend_fbid=4493808217535817"
-    },
-    {
-      "title": "全家開賣聯名福袋民眾頻撲空",
-      "description": "全家開賣順順與寶可夢聯名福袋，多間門市缺貨且APP系統難精準查詢",
-      "count": "426 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%A8%E5%AE%B6%E7%A6%8F%E8%A2%8B&serp_type=trends&trend_fbid=2657823417964029"
-    },
-    {
-      "title": "台鐵新左營站號誌故障多班延誤",
-      "description": "適逢週一通勤尖峰，台鐵新左營站號誌控制盤故障致多班列車延誤",
-      "count": "60 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5%E6%96%B0%E5%B7%A6%E7%87%9F%E7%AB%99&serp_type=trends&trend_fbid=2413587489376005"
-    },
-    {
-      "title": "米津玄師台北大巨蛋開唱",
-      "description": "日本歌手米津玄師於台北大巨蛋展開巡演，並在演出談話環節稱讚台灣超商塑膠袋",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1224647683238141"
-    },
-    {
-      "title": "《哈利波特》影集版開播",
-      "description": "HBO《哈利波特》影集版正式上線，重現斜角巷與古靈閣等經典場景",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9&serp_type=trends&trend_fbid=1196988036113484"
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%84%AD%E6%AD%A3%E9%88%90&serp_type=trends&trend_fbid=1093983040376027"
     },
     {
       "title": "特斯拉在台啟動TAD路測",
       "description": "特斯拉在台北與高雄啟動TAD路測，須完成至少5,600公里並挑戰40種交通路況",
-      "count": "111 則貼文",
+      "count": "113 則貼文",
       "link": "https://www.threads.com/search?q=%E7%89%B9%E6%96%AF%E6%8B%89TAD&serp_type=trends&trend_fbid=1704368181224853"
     },
     {
-      "title": "卿卿我我釋出年度回顧",
-      "description": "AI對話應用程式卿卿我我推出年度回顧，統計玩家角色好感度與互動數據",
-      "count": "384 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8D%BF%E5%8D%BF%E6%88%91%E6%88%91&serp_type=trends&trend_fbid=1253893127089794"
+      "title": "台鐵新左營站號誌故障多班延誤",
+      "description": "適逢週一通勤尖峰，台鐵新左營站號誌控制盤故障致多班列車延誤",
+      "count": "61 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5%E6%96%B0%E5%B7%A6%E7%87%9F%E7%AB%99&serp_type=trends&trend_fbid=2413587489376005"
     },
     {
-      "title": "NMIXX台北演出Lily展現唱功",
-      "description": "南韓女團NMIXX於台北開唱，成員Lily以強勁現場實力帶來多首曲目",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=Lily&serp_type=trends&trend_fbid=1644192923670415"
+      "title": "盧秀燕拋2028藍白聯合執政",
+      "description": "盧秀燕提2028藍白聯合執政，黃國昌指藍營情緒勒索並拍板自推立委補選人選",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%97%8D%E7%99%BD%E5%90%88&serp_type=trends&trend_fbid=4695369637448316"
     },
     {
-      "title": "五月天5525電影跨年上映",
-      "description": "《五月天 5525 大電影：昨日重現》將於跨年上映，各大影城陸續開賣預售票",
-      "count": "589 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%9B%BB%E5%BD%B1&serp_type=trends&trend_fbid=1171502335863285"
+      "title": "北市跨年封路191小時搭設舞台",
+      "description": "台北跨年搭舞台封閉道路191小時，徐巧芯與羅智強昔日發言遭翻出對比",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8C%97%E8%B7%A8%E5%B9%B4&serp_type=trends&trend_fbid=2268964050637029"
+    },
+    {
+      "title": "milet演唱會展開復活抽選",
+      "description": "日本歌手milet台北小巨蛋門票展開復活抽選，落選歌迷陸續收到中選通知",
+      "count": "418 則貼文",
+      "link": "https://www.threads.com/search?q=milet&serp_type=trends&trend_fbid=1214610071029508"
     }
   ]
 }
