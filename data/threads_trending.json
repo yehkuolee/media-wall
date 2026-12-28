@@ -1,17 +1,29 @@
 {
-  "updated_at": "2026-12-28T07:05:12.593828+08:00",
+  "updated_at": "2026-12-28T08:05:13.739427+08:00",
   "topics": [
     {
-      "title": "于朦朧奪全球百大最帥面孔榜首",
-      "description": "TC Candler公布2026年榜單，已故藝人于朦朧獲選全球百大最帥面孔冠軍",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BA%8E%E6%9C%A6%E6%9C%A7&serp_type=trends&trend_fbid=1474636694879802"
+      "title": "台鐵新左營站號誌故障多班延誤",
+      "description": "台鐵新左營站因號誌故障導致列車進出受阻，晨間通勤自強號及區間車出現延誤",
+      "count": "74 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%B0%E5%B7%A6%E7%87%9F%E7%AB%99&serp_type=trends&trend_fbid=1741705304198465"
     },
     {
-      "title": "台鐵新自強號柳營出軌",
-      "description": "台鐵132次新自強號在柳營站出軌致延誤，軌道安全預算執行情況受到檢視",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5%E5%87%BA%E8%BB%8C&serp_type=trends&trend_fbid=1163594639903773"
+      "title": "台大醫院PGY醫師離世",
+      "description": "台大醫院一名PGY醫師經搶救不治離世，醫界呼籲健全受訓醫師心理支持與輔導機制",
+      "count": "280 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%A4%A7PGY%E9%86%AB%E5%B8%AB&serp_type=trends&trend_fbid=1706817467487513"
+    },
+    {
+      "title": "台鐵新自強號柳營站出軌",
+      "description": "台鐵132次新自強號於台南柳營站發生出軌事故，造成列車延誤與部分班次停駛",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E9%90%B5&serp_type=trends&trend_fbid=1135090566226289"
+    },
+    {
+      "title": "于朦朧登全球百大最帥面孔榜首",
+      "description": "TC Candler公布2026年全球百大最帥面孔名單，已故演員于朦朧奪得第一名",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E4%BA%8E%E6%9C%A6%E6%9C%A7&serp_type=trends&trend_fbid=1214780084845335"
     },
     {
       "title": "米津玄師大巨蛋開唱",
@@ -20,76 +32,64 @@
       "link": "https://www.threads.com/search?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB&serp_type=trends&trend_fbid=1204932595447727"
     },
     {
-      "title": "排球選手李尼希米宣布退役",
-      "description": "曾效力桃園雲豹的李尼希米宣布退役，發文表示已準備好邁入人生新篇章",
-      "count": "32 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E5%B0%BC%E5%B8%8C%E7%B1%B3&serp_type=trends&trend_fbid=1079271151863697"
-    },
-    {
-      "title": "台大醫院PGY醫師重傷不治",
-      "description": "一名25歲台大醫院PGY住院醫師在宿舍重傷不治，院方將釐清生前疑遭霸凌經過",
-      "count": "513 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%A4%A7PGY&serp_type=trends&trend_fbid=2443930009682045"
-    },
-    {
       "title": "台南貴賓犬遭不當飼養警介入",
       "description": "台南南區民宅傳貴賓犬低溫放陽台不當飼養，飼主拒配合使警方研議聲請搜索票救援",
-      "count": "496 則貼文",
+      "count": "514 則貼文",
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E8%B2%B4%E8%B3%93%E7%8A%AC&serp_type=trends&trend_fbid=1070601939417432"
-    },
-    {
-      "title": "權喜原傳離隊並退追李多慧",
-      "description": "味全龍啦啦隊韓籍成員權喜原傳出新球季可能離隊，並取消追蹤同隊成員李多慧",
-      "count": "387 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%AC%8A%E5%96%9C%E5%8E%9F&serp_type=trends&trend_fbid=1570391688231595"
-    },
-    {
-      "title": "Lily演出展現高音唱功獲讚",
-      "description": "NMIXX五人登台開唱，成員Lily在演唱會展現高音與清唱實力獲觀眾讚賞",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=Lily&serp_type=trends&trend_fbid=1154703020703507"
     },
     {
       "title": "ANK遭TEN完封奪AIC亞軍",
       "description": "《傳說對決》AIC總決賽中，台灣ANK以0比4遭泰國TEN擊敗拿下亞軍",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=ANK&serp_type=trends&trend_fbid=1967253427979675"
-    },
-    {
-      "title": "美秀集團高雄開唱首演新歌",
-      "description": "樂團於2026高雄聖誕生活節壓軸演出，吸引大批觀眾並首度公開演唱新歌《書籤》",
-      "count": "693 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%BE%8E%E7%A7%80%E9%9B%86%E5%9C%98&serp_type=trends&trend_fbid=2690473438122743"
-    },
-    {
-      "title": "進藤喜彥宣布向女友求婚成功",
-      "description": "YouTuber進藤喜彥在澳洲向交往13年的女友梅根求婚成功，發布影片分享喜訊",
-      "count": "358 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%80%B2%E8%97%A4%E5%96%9C%E5%BD%A5&serp_type=trends&trend_fbid=1887558359154244"
-    },
-    {
-      "title": "東港鎮海宮線上求籤吸引信眾",
-      "description": "東港鎮海宮七王爺提供線上求籤服務，吸引海內外信眾請示姻緣與各類生活運勢",
-      "count": "225 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%B1%E6%B8%AF%E9%8E%AE%E6%B5%B7%E5%AE%AE&serp_type=trends&trend_fbid=1063405380144719"
+      "link": "https://www.threads.com/search?q=ANK&serp_type=trends&trend_fbid=30319977950943740"
     },
     {
       "title": "張衛健與蘇永康首度合體開唱",
       "description": "兩人在高雄流行音樂中心舉辦演唱會，帶來《你愛我像誰》等多首經典曲目",
-      "count": "53 則貼文",
+      "count": "68 則貼文",
       "link": "https://www.threads.com/search?q=%E5%BC%B5%E8%A1%9B%E5%81%A5%E8%88%87%E8%98%87%E6%B0%B8%E5%BA%B7&serp_type=trends&trend_fbid=1478349307234317"
+    },
+    {
+      "title": "東港鎮海宮線上求籤吸引信眾",
+      "description": "東港鎮海宮七王爺提供線上求籤服務，吸引海內外信眾請示姻緣與各類生活運勢",
+      "count": "226 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%B1%E6%B8%AF%E9%8E%AE%E6%B5%B7%E5%AE%AE&serp_type=trends&trend_fbid=1895367325134764"
+    },
+    {
+      "title": "排球選手李尼希米宣布退役",
+      "description": "告別賽場，排球選手李尼希米宣布退役，球迷回顧其過往表現並送上祝福",
+      "count": "32 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E5%B0%BC%E5%B8%8C%E7%B1%B3&serp_type=trends&trend_fbid=2092042374827823"
+    },
+    {
+      "title": "進藤喜彥宣布向女友求婚成功",
+      "description": "YouTuber進藤喜彥在澳洲向交往13年的女友梅根求婚成功，發布影片分享喜訊",
+      "count": "361 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%80%B2%E8%97%A4%E5%96%9C%E5%BD%A5&serp_type=trends&trend_fbid=1887558359154244"
+    },
+    {
+      "title": "《大嘻哈時代3》播出奪名試煉",
+      "description": "《大嘻哈時代3》迎來新集數，VINCE硯與林潔心等多位選手登台對決",
+      "count": "514 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A4%A7%E5%98%BB%E5%93%88%E6%99%82%E4%BB%A33&serp_type=trends&trend_fbid=2611456419348292"
     },
     {
       "title": "Frank Ocean發布新歌",
       "description": "Frank Ocean公開未命名新歌，融入聖誕主題並由泰勒羅素獻聲開場",
       "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=Frank%20Ocean&serp_type=trends&trend_fbid=2011348773177653"
+      "link": "https://www.threads.com/search?q=Frank%20Ocean&serp_type=trends&trend_fbid=1509350380521053"
     },
     {
-      "title": "《大嘻哈時代3》播出前兩集",
-      "description": "饒舌節目《大嘻哈時代3》開播，比杰與ZENBØ等選手展開舞台對決並分享心得",
-      "count": "515 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A4%A7%E5%98%BB%E5%93%88%E6%99%82%E4%BB%A33&serp_type=trends&trend_fbid=1863705901440731"
+      "title": "葉元之預算提案雷同羅廷瑋",
+      "description": "葉元之文化部預算凍結提案與羅廷瑋高度雷同，他回應稱文字由離職助理處理",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%91%89%E5%85%83%E4%B9%8B&serp_type=trends&trend_fbid=1494668335468593"
+    },
+    {
+      "title": "飛輪海迎出道21週年",
+      "description": "台灣男團飛輪海迎來出道21週年，粉絲重溫回憶並寫下經典應援口號獻上祝福",
+      "count": "809 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%A3%9B%E8%BC%AA%E6%B5%B7&serp_type=trends&trend_fbid=3492328030939328"
     }
   ]
 }
