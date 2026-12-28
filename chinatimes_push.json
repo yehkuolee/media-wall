@@ -1,6 +1,11 @@
 {
- "updated_at": "2026-12-28T11:47:13+08:00",
+ "updated_at": "2026-12-28T11:52:18+08:00",
  "items": [
+  {
+   "title": "台大住院醫師過世 院方：未阻擋離職",
+   "link": "https://www.chinatimes.com/realtimenews/20261228002107-260405",
+   "first_seen": "2026-12-28T11:52:18+08:00"
+  },
   {
    "title": "張忠謀說中了 中芯：擴大落後台積五六年",
    "link": "https://www.chinatimes.com/realtimenews/20261228001548-260410",
@@ -25,11 +30,6 @@
    "title": "台股盤中重摔逾800點 台積電砍30元",
    "link": "https://www.chinatimes.com/realtimenews/20261228001244-260410",
    "first_seen": "2026-12-28T09:39:14+08:00"
-  },
-  {
-   "title": "川普不簽沒用 晶片出口管制法元旦生效",
-   "link": "https://www.chinatimes.com/realtimenews/20261228001220-260408",
-   "first_seen": "2026-12-28T09:13:29+08:00"
   }
  ]
 }
