@@ -1,35 +1,23 @@
 {
-  "updated_at": "2026-12-30T04:05:16.806833+08:00",
+  "updated_at": "2026-12-30T05:05:15.959272+08:00",
   "topics": [
+    {
+      "title": "桃機地勤人力不足致行李延誤",
+      "description": "桃園機場因地勤人力調配不足，造成多班航班旅客等候行李超過兩小時",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%A1%83%E5%9C%92%E6%A9%9F%E5%A0%B4&serp_type=trends&trend_fbid=983269761388629"
+    },
+    {
+      "title": "勇士送走格林換得戴維斯",
+      "description": "金州勇士與巫師完成交易，送出Draymond Green並換來Anthony Davis",
+      "count": "268 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E5%B7%9E%E5%8B%87%E5%A3%AB&serp_type=trends&trend_fbid=1568133401807573"
+    },
     {
       "title": "沈伯洋推薦《區判》完售",
       "description": "沈伯洋在直播推薦衛城出版的《區判》漫畫，該書隨後在博客來等網路通路完售",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=4664146107132115"
-    },
-    {
-      "title": "桃園機場行李提領嚴重延誤",
-      "description": "受地勤人力調配不足影響，桃園機場部分航班旅客等候行李逾一至兩小時",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%A1%83%E5%9C%92%E6%A9%9F%E5%A0%B4&serp_type=trends&trend_fbid=952826147826171"
-    },
-    {
-      "title": "運動幣12月31日截止使用",
-      "description": "面額500元的運動幣將於12月31日到期，中獎者可至合作通路折抵消費或兌換商品",
-      "count": "477 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%81%8B%E5%8B%95%E5%B9%A3&serp_type=trends&trend_fbid=1694358199402461"
-    },
-    {
-      "title": "美波台北演唱會掀搶票潮",
-      "description": "部分歌迷搶購美波台北演唱會門票遇系統延遲，透過重整頁面成功購得",
-      "count": "440 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%BE%8E%E6%B3%A2&serp_type=trends&trend_fbid=1227277953295747"
-    },
-    {
-      "title": "鎮海宮七王爺線上求籤塞爆網站",
-      "description": "屏東東港鎮海宮七王爺線上求籤吸引海外信眾，網站一度因湧入人潮而塞爆",
-      "count": "185 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%B1%E6%B8%AF%E9%8E%AE%E6%B5%B7%E5%AE%AE&serp_type=trends&trend_fbid=4324827724481863"
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=3559771160863108"
     },
     {
       "title": "2027年文化幣元旦開放領取",
@@ -38,58 +26,70 @@
       "link": "https://www.threads.com/search?q=%E6%96%87%E5%8C%96%E5%B9%A3&serp_type=trends&trend_fbid=1058206429910615"
     },
     {
+      "title": "運動幣12月31日截止使用",
+      "description": "面額500元的運動幣將於12月31日到期，中獎者可至合作通路折抵消費或兌換商品",
+      "count": "484 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%81%8B%E5%8B%95%E5%B9%A3&serp_type=trends&trend_fbid=2278654729358587"
+    },
+    {
+      "title": "鎮海宮七王爺線上求籤塞爆網站",
+      "description": "屏東東港鎮海宮七王爺線上求籤吸引海外信眾，網站一度因湧入人潮而塞爆",
+      "count": "186 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%B1%E6%B8%AF%E9%8E%AE%E6%B5%B7%E5%AE%AE&serp_type=trends&trend_fbid=4324827724481863"
+    },
+    {
+      "title": "民進黨提立委補選7席名單",
+      "description": "民進黨提名小組提出立委補選7席建議名單，包含劉方慈與王義川等人代表參選",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8&serp_type=trends&trend_fbid=1195558543202690"
+    },
+    {
+      "title": "LNG配音遊戲精華獲封經典",
+      "description": "實況團體LNG成員蘇志翔等人投入配音與即興合唱，生動搞笑表現獲讚為年末經典精華",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=LNG&serp_type=trends&trend_fbid=1629453332281680"
+    },
+    {
+      "title": "YOASOBI大巨蛋演唱會倒數",
+      "description": "YOASOBI亞洲巡演台北站將於大巨蛋登場，歌迷練唱並自製小物準備場外發放",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=YOASOBI&serp_type=trends&trend_fbid=1940557580375843"
+    },
+    {
       "title": "MyData遭駭45萬戶籍外洩",
       "description": "數發部證實MyData遭駭客以AI繞過驗證，約45萬戶戶籍資料恐遭不當讀取",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=MyData&serp_type=trends&trend_fbid=2236400211085626"
+    },
+    {
+      "title": "藝聲林口體育館開唱",
+      "description": "Super Junior成員藝聲在林口體育館舉辦個人巡演，演唱多首代表作與聖誕曲目",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=MyData&serp_type=trends&trend_fbid=1737968061178501"
+      "link": "https://www.threads.com/search?q=%E8%97%9D%E8%81%B2&serp_type=trends&trend_fbid=1917628049683583"
+    },
+    {
+      "title": "美波台北演唱會掀搶票潮",
+      "description": "部分歌迷搶購美波台北演唱會門票遇系統延遲，透過重整頁面成功購得",
+      "count": "444 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E6%B3%A2&serp_type=trends&trend_fbid=1227277953295747"
+    },
+    {
+      "title": "張惠妹傳推新作《AMIT3》",
+      "description": "環球唱片釋出預告後傳出張惠妹將以阿密特身分推出新作《AMIT3》",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E6%83%A0%E5%A6%B9&serp_type=trends&trend_fbid=996605823326961"
     },
     {
       "title": "賈靜雯《紫色大麗花》熱播",
       "description": "賈靜雯在《紫色大麗花》飾演女總裁展現絕佳狀態，年下戀劇情吸引劇迷敲碗催更",
-      "count": "116 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E9%BA%97%E8%8A%B1&serp_type=trends&trend_fbid=1401633038606499"
+      "count": "117 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E9%BA%97%E8%8A%B1&serp_type=trends&trend_fbid=1857465112195418"
     },
     {
-      "title": "張惠妹將推新專輯《AMIT3》",
-      "description": "環球唱片釋出神秘預告，張惠妹將以分身阿密特睽違11年推出新專輯《AMIT3》",
-      "count": "995 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E6%83%A0%E5%A6%B9&serp_type=trends&trend_fbid=1944211776573098"
-    },
-    {
-      "title": "王義川獲建議徵召補選台南立委",
-      "description": "民進黨協調小組建議徵召立委王義川參選台南立委補選，多位支持者表態力挺",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E7%8E%8B%E7%BE%A9%E5%B7%9D&serp_type=trends&trend_fbid=1525486009482097"
-    },
-    {
-      "title": "台北101跨年煙火施放360秒",
-      "description": "迎接2027年台北101將施放360秒煙火，氣象單位建議至上風處觀賞避開煙霧",
+      "title": "台中公車自撞分隔島釀22傷",
+      "description": "台中客運324路公車在台灣大道自撞分隔島致22人受傷，市長何欣純指示全面檢討改善",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=101%E8%B7%A8%E5%B9%B4%E7%85%99%E7%81%AB&serp_type=trends&trend_fbid=947481345043540"
-    },
-    {
-      "title": "TWICE成員Sana迎生日",
-      "description": "歌迷發起線上點燈並前往各地廣告看板打卡，為TWICE成員Sana慶祝生日",
-      "count": "13 萬則貼文",
-      "link": "https://www.threads.com/search?q=Sana&serp_type=trends&trend_fbid=1659978138489913"
-    },
-    {
-      "title": "《我們這一攤3》台南夜市開攤",
-      "description": "苗可麗與蔡昌憲等藝人隨《我們這一攤3》到台南夜市擺攤，吸引大批民眾排隊",
-      "count": "313 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%88%91%E5%80%91%E9%80%99%E4%B8%80%E6%94%A43%E3%80%8B&serp_type=trends&trend_fbid=1385207216968458"
-    },
-    {
-      "title": "台中公車自撞護欄釀22傷",
-      "description": "台中客運324路公車在科博館站前自撞分隔島護欄，造成22名乘客受傷送醫",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%85%AC%E8%BB%8A&serp_type=trends&trend_fbid=1510060927927466"
-    },
-    {
-      "title": "洪知秀生日公開新歌MV",
-      "description": "SEVENTEEN成員洪知秀迎生日，公開新歌《24hours》MV並直播與粉絲互動",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B4%AA%E7%9F%A5%E7%A7%80&serp_type=trends&trend_fbid=1032639513254927"
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%85%AC%E8%BB%8A&serp_type=trends&trend_fbid=1739498123965018"
     }
   ]
 }
