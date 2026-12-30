@@ -1,11 +1,23 @@
 {
-  "updated_at": "2026-12-30T17:05:13.121686+08:00",
+  "updated_at": "2026-12-30T18:05:13.174741+08:00",
   "topics": [
     {
-      "title": "仁川機場湧現年末出境人潮",
-      "description": "韓國年末旅遊人潮湧現，旅客提醒自仁川機場出境宜提早3至4小時抵達",
-      "count": "494 則貼文",
-      "link": "https://www.threads.com/search?q=%E4%BB%81%E5%B7%9D%E6%A9%9F%E5%A0%B4&serp_type=trends&trend_fbid=1044104962086448"
+      "title": "張惠妹以阿密特釋出《木頭人》",
+      "description": "歌手張惠妹推出分身阿密特新曲《木頭人》，編曲融入轉奏與嘶吼展現強烈爆發力",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E6%83%A0%E5%A6%B9&serp_type=trends&trend_fbid=1568446578429974"
+    },
+    {
+      "title": "2026戀愛期末考掀風潮",
+      "description": "2026戀愛期末考設計10道情境題，吸引大批網友參與作答並分享分數",
+      "count": "450 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%88%80%E6%84%9B%E6%9C%9F%E6%9C%AB%E8%80%83&serp_type=trends&trend_fbid=1478620967776450"
+    },
+    {
+      "title": "愛爾達獲日職洋聯轉播代理",
+      "description": "愛爾達取得2027至2031年日職太平洋聯盟賽事台灣轉播總代理，將於多平台播出",
+      "count": "817 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%84%9B%E7%88%BE%E9%81%94&serp_type=trends&trend_fbid=1702006117971596"
     },
     {
       "title": "民進黨通過立委補選徵召名單",
@@ -14,58 +26,40 @@
       "link": "https://www.threads.com/search?q=%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8&serp_type=trends&trend_fbid=2195684991079566"
     },
     {
-      "title": "2026戀愛期末考掀風潮",
-      "description": "2026戀愛期末考設計10道情境題，吸引大批網友參與作答並分享分數",
-      "count": "433 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%88%80%E6%84%9B%E6%9C%9F%E6%9C%AB%E8%80%83&serp_type=trends&trend_fbid=1478620967776450"
+      "title": "古巴宣布與美國斷交",
+      "description": "美軍空襲哈瓦那軍事設施，安理會召開緊急會議，古巴拒絕施壓談判並與美斷交",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%A4%E5%B7%B4&serp_type=trends&trend_fbid=2460304521453132"
     },
     {
-      "title": "大港開唱公布第八波陣容",
-      "description": "2027大港開唱公布新陣容，黃奇斌將搭檔洪榮宏，並邀舒米恩與跨國音樂人演出",
-      "count": "242 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%A4%A7%E6%B8%AF%E9%96%8B%E5%94%B1&serp_type=trends&trend_fbid=30256229760647263"
+      "title": "堂本光一宣布升格當爸",
+      "description": "男團DOMOTO成員堂本光一發表聲明宣布迎來第一個孩子，正式成為人父",
+      "count": "548 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%A0%82%E6%9C%AC%E5%85%89%E4%B8%80&serp_type=trends&trend_fbid=1544042204286811"
     },
     {
-      "title": "阿密特新歌〈放在我肩上〉上線",
-      "description": "張惠妹以阿密特身分回歸推出新專輯，新歌〈放在我肩上〉已於各大平台正式上線",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%98%BF%E5%AF%86%E7%89%B9&serp_type=trends&trend_fbid=1544125117820003"
+      "title": "防彈少年團返抵仁川機場",
+      "description": "防彈少年團結束海外巡演後返抵韓國仁川機場，現場大批粉絲熱情守候接機",
+      "count": "424 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%98%B2%E5%BD%88%E5%B0%91%E5%B9%B4%E5%9C%98&serp_type=trends&trend_fbid=1165565919444338"
     },
     {
-      "title": "IU大巨蛋演唱會公布售票",
-      "description": "遠雄創藝公布IU台北大巨蛋演唱會售票資訊，並宣布提供特製實體紀念票卡",
-      "count": "769 則貼文",
-      "link": "https://www.threads.com/search?q=IU%E6%BC%94%E5%94%B1%E6%9C%83&serp_type=trends&trend_fbid=1901201961066001"
+      "title": "高中畢冊封面落選者公開致歉",
+      "description": "高中畢冊封面徵選獲獎作品被指涉AI繪圖，落選參賽者針對指控黑箱評選言論道歉",
+      "count": "771 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%95%A2%E5%86%8A%E5%B0%81%E9%9D%A2&serp_type=trends&trend_fbid=4626369187651008"
     },
     {
-      "title": "《進擊的巨人》快閃店松菸登場",
-      "description": "《進擊的巨人》快閃店於台北松菸開幕，打造地鳴造景並販售抽卡機與主題周邊",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E9%80%B2%E6%93%8A%E7%9A%84%E5%B7%A8%E4%BA%BA&serp_type=trends&trend_fbid=1439005158310899"
-    },
-    {
-      "title": "美波台北演唱會釋出門票",
-      "description": "日本創作歌手美波台北演唱會釋出部分門票，歌迷紛紛至售票系統購得座位",
-      "count": "477 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%BE%8E%E6%B3%A2&serp_type=trends&trend_fbid=4808251122785204"
-    },
-    {
-      "title": "日團台北快閃店預約額滿",
-      "description": "Mrs. GREEN APPLE宣布台北快閃店在松菸登場，雙電影也將於秀泰影城上映",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=Mrs.%20GREEN%20APPLE&serp_type=trends&trend_fbid=2238193100455403"
+      "title": "金容仙抵台備戰台南跨年",
+      "description": "MAMAMOO成員金容仙抵達台灣，在機場親切為粉絲簽名並準備登台開唱",
+      "count": "260 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E5%AE%B9%E4%BB%99&serp_type=trends&trend_fbid=1490539089855674"
     },
     {
       "title": "大新竹跨年晚會展開彩排",
       "description": "新竹縣府廣場晚會規劃美食市集、藝人接力演出與倒數煙火秀迎接2027年",
-      "count": "25 則貼文",
+      "count": "26 則貼文",
       "link": "https://www.threads.com/search?q=%E5%A4%A7%E6%96%B0%E7%AB%B9%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83&serp_type=trends&trend_fbid=3211005419243843"
-    },
-    {
-      "title": "美軍空襲後古巴宣布與美斷交",
-      "description": "聯合國安理會就美軍空襲召開緊急會議，古巴於遇襲後宣布與美國斷交",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8F%A4%E5%B7%B4&serp_type=trends&trend_fbid=1542912178022643"
     },
     {
       "title": "台南貴賓犬疑遭虐飼主被拘提",
@@ -74,22 +68,28 @@
       "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8D%97%E8%B2%B4%E8%B3%93%E7%8A%AC&serp_type=trends&trend_fbid=1222937717078750"
     },
     {
-      "title": "頌樂抵台參加台南跨年",
-      "description": "MAMAMOO成員頌樂抵達高雄，準備在台南好Young跨年晚會帶來演出",
-      "count": "410 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%A0%8C%E6%A8%82&serp_type=trends&trend_fbid=1174580241948397"
+      "title": "美波台北巡演周邊開放預購",
+      "description": "歌手美波台北巡演周邊於12月30日開放線上預購，統一採宅配出貨",
+      "count": "477 則貼文",
+      "link": "https://www.threads.com/search?q=%E7%BE%8E%E6%B3%A2&serp_type=trends&trend_fbid=1584276430126031"
     },
     {
-      "title": "沈伯洋直播試玩《活俠傳》",
-      "description": "立委沈伯洋直播試玩國產武俠遊戲《活俠傳》，帶動該作再度登上暢銷榜",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1868962180999594"
+      "title": "《龍淵九決》DVD超商開賣",
+      "description": "金光布袋戲新作實體DVD於全家開賣，未買到現貨者可透過機台預購",
+      "count": "255 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E5%85%89%E5%B8%83%E8%A2%8B%E6%88%B2&serp_type=trends&trend_fbid=2358620098262068"
     },
     {
-      "title": "勞保紓困貸款陸續撥款入帳",
-      "description": "勞保紓困貸款最高可貸10萬元，審核通過者款項已陸續撥款並預計春節前入帳",
-      "count": "162 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%8B%9E%E4%BF%9D%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE&serp_type=trends&trend_fbid=1163422306394164"
+      "title": "IU大巨蛋演唱會公布售票",
+      "description": "遠雄創藝公布IU台北大巨蛋演唱會售票資訊，並宣布提供特製實體紀念票卡",
+      "count": "754 則貼文",
+      "link": "https://www.threads.com/search?q=IU%E6%BC%94%E5%94%B1%E6%9C%83&serp_type=trends&trend_fbid=1417958453589966"
+    },
+    {
+      "title": "《進擊的巨人》快閃店台北登場",
+      "description": "快閃店在松山文創園區展出《進擊的巨人》主題造景，並推出多款限定周邊商品",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%80%B2%E6%93%8A%E7%9A%84%E5%B7%A8%E4%BA%BA&serp_type=trends&trend_fbid=1689647639313659"
     }
   ]
 }
