@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:05:17.801666+08:00",
+  "updated_at": "2026-12-30T11:05:12.600184+08:00",
   "topics": [
     {
       "title": "何欣純稱倒讚男非團隊幹部",
@@ -8,34 +8,58 @@
       "link": "https://www.threads.com/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94&serp_type=trends&trend_fbid=2200412380837398"
     },
     {
-      "title": "EXO三成員將終止合約退團",
-      "description": "SM娛樂宣布與EXO成員CHEN、伯賢及XIUMIN合約終止，三人將不再具成員身分",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=EXO&serp_type=trends&trend_fbid=1519804543442362"
-    },
-    {
       "title": "秋葉原月台牛奶專賣店熄燈",
       "description": "JR秋葉原站月台自昭和時期營運的牛奶專賣店於12月30日正式結束營業",
-      "count": "61 則貼文",
+      "count": "106 則貼文",
       "link": "https://www.threads.com/search?q=%E7%A7%8B%E8%91%89%E5%8E%9F%E7%89%9B%E5%A5%B6%E5%B0%88%E8%B3%A3%E5%BA%97&serp_type=trends&trend_fbid=1460125389438759"
     },
     {
       "title": "沈伯洋推薦《區判》登暢銷榜首",
-      "description": "因應沈伯洋直播推薦帶動《區判》熱銷奪冠，衛城出版正積極加刷",
+      "description": "沈伯洋直播推薦衛城出版《區判》，帶動搶購潮與圖書館預約借閱",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=2384340859020613"
+      "link": "https://www.threads.com/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B&serp_type=trends&trend_fbid=1887216142600047"
     },
     {
-      "title": "峮峮現身台南夜市錄影擺攤",
-      "description": "藝人峮峮隨《我們這一攤3》赴台南夜市擺攤販售小吃，親切互動吸引大批民眾排隊",
-      "count": "425 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%B3%AE%E5%B3%AE&serp_type=trends&trend_fbid=4643372045808965"
+      "title": "CHEN等3人確定退出EXO",
+      "description": "SM娛樂宣布CHEN、伯賢與XIUMIN合約將於2027年到期，屆時正式退出EXO",
+      "count": "2 萬則貼文",
+      "link": "https://www.threads.com/search?q=EXO&serp_type=trends&trend_fbid=2233838680893204"
     },
     {
-      "title": "7-11聯名MISAMO",
-      "description": "台灣7-ELEVEN聯名MISAMO，推出限定餐點與集點周邊並設主題店",
-      "count": "882 則貼文",
-      "link": "https://www.threads.com/search?q=MISAMO&serp_type=trends&trend_fbid=1185937497355331"
+      "title": "Gemini模型程式碼遭複製",
+      "description": "Google證實測試環境遭入侵，旗下兩款Gemini模型的程式碼副本遭攻擊者複製",
+      "count": "3 萬則貼文",
+      "link": "https://www.threads.com/search?q=Gemini&serp_type=trends&trend_fbid=1194587986447974"
+    },
+    {
+      "title": "李珠珢登台積電尾牙跳32撞",
+      "description": "韓籍啦啦隊員李珠珢受邀出席台積電尾牙，表演招牌應援舞並與員工互動",
+      "count": "694 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%9D%8E%E7%8F%A0%E7%8F%A2&serp_type=trends&trend_fbid=2609711189513016"
+    },
+    {
+      "title": "台中公車自撞護欄22人傷",
+      "description": "台中324路公車在台灣大道科博館站前自撞護欄，造成22人送醫",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E5%85%AC%E8%BB%8A&serp_type=trends&trend_fbid=2173844559903800"
+    },
+    {
+      "title": "台北跨年推北捷疏運與交管",
+      "description": "迎接2027跨年夜，台北捷運將連續營運42小時並配合信義區實施交通管制",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E5%8C%97%E8%B7%A8%E5%B9%B4&serp_type=trends&trend_fbid=1714638823398046"
+    },
+    {
+      "title": "BOYNEXTDOOR台北開唱",
+      "description": "男團BOYNEXTDOOR將在林口體育館開唱，歌迷準備自製應援物現場交流",
+      "count": "2 千則貼文",
+      "link": "https://www.threads.com/search?q=BOYNEXTDOOR&serp_type=trends&trend_fbid=2053963748621774"
+    },
+    {
+      "title": "民進黨徵召劉方慈出戰立委補選",
+      "description": "民進黨拍板台中市第七選區立委補選人選，推派民視主播劉方慈接棒何欣純角逐席次",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8A%89%E6%96%B9%E6%85%88&serp_type=trends&trend_fbid=1208663111550956"
     },
     {
       "title": "桃園機場行李提領延誤",
@@ -44,52 +68,28 @@
       "link": "https://www.threads.com/search?q=%E6%A1%83%E5%9C%92%E6%A9%9F%E5%A0%B4&serp_type=trends&trend_fbid=2101569270558359"
     },
     {
-      "title": "李珠珢出席台積電尾牙熱舞",
-      "description": "富邦啦啦隊員李珠珢出席台積電尾牙，現場表演三振舞並擔任摸彩嘉賓",
-      "count": "702 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9D%8E%E7%8F%A0%E7%8F%A2&serp_type=trends&trend_fbid=1159812080025971"
-    },
-    {
-      "title": "SpaceX申請部署月球網路",
-      "description": "SpaceX向FCC申請部署Lunarlink月球網路，規劃發射605顆衛星",
-      "count": "4 千則貼文",
-      "link": "https://www.threads.com/search?q=SpaceX&serp_type=trends&trend_fbid=4555478161331264"
-    },
-    {
-      "title": "安理會緊急因應美空襲古巴",
-      "description": "聯合國安理會召開會議處理美軍空襲哈瓦那局勢，多方呼籲克制且古巴已與美斷交",
-      "count": "116 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E7%90%86%E6%9C%83&serp_type=trends&trend_fbid=1175863401965545"
-    },
-    {
-      "title": "役男女友組群交流新訓消息",
-      "description": "役男入伍因部隊管制手機，許多女友苦等通話感到焦慮，紛紛加入群組交流營區消息",
-      "count": "",
-      "link": "https://www.threads.com/search?q=%E5%BD%B9%E7%94%B7%E5%A5%B3%E5%8F%8B&serp_type=trends&trend_fbid=1193429020348809"
-    },
-    {
-      "title": "勇士交易換來Davis",
-      "description": "勇士送出Green等人及首輪籤，向巫師換來明星長人Davis",
-      "count": "632 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E5%B7%9E%E5%8B%87%E5%A3%AB&serp_type=trends&trend_fbid=1184190341018626"
-    },
-    {
-      "title": "Gemini模型程式碼遭複製",
-      "description": "Google證實測試環境遭入侵，旗下兩款Gemini模型的程式碼副本遭攻擊者複製",
-      "count": "3 萬則貼文",
-      "link": "https://www.threads.com/search?q=Gemini&serp_type=trends&trend_fbid=2226859247921297"
-    },
-    {
-      "title": "LNG直播即興配音展現默契",
-      "description": "實況團隊LNG在直播中遊玩《Dub Night Live》，成員透過即興搞笑配音展現絕佳默契",
-      "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=LNG&serp_type=trends&trend_fbid=2249697108916123"
-    },
-    {
-      "title": "張惠妹傳發行阿密特新專輯",
-      "description": "歌手張惠妹傳出將以阿密特名義推出睽違11年的全新專輯《AMIT 3》",
+      "title": "張惠妹傳推阿密特新專輯",
+      "description": "唱片公司釋出預告，張惠妹傳出於12月30日以阿密特名義推出新專輯《AMIT3》",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%BC%B5%E6%83%A0%E5%A6%B9&serp_type=trends&trend_fbid=2393131684854050"
+      "link": "https://www.threads.com/search?q=%E5%BC%B5%E6%83%A0%E5%A6%B9&serp_type=trends&trend_fbid=2689920311523772"
+    },
+    {
+      "title": "2026文化幣將於年底到期",
+      "description": "青年尋求店家與線上消費管道，趕在12月31日文化幣歸零前用畢",
+      "count": "5 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%87%E5%8C%96%E5%B9%A3&serp_type=trends&trend_fbid=1607512514535940"
+    },
+    {
+      "title": "台中跨年晚會水湳中央公園登場",
+      "description": "台中市新聞局規劃三條接駁車路線，呼籲前往水湳中央公園跨年的民眾切勿夜排",
+      "count": "4 千則貼文",
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E8%B7%A8%E5%B9%B4&serp_type=trends&trend_fbid=1147439838088866"
+    },
+    {
+      "title": "LNG實況即興配音遊戲",
+      "description": "實況團隊LNG在《Dub Night Live》實況中帶來即興配音與歌曲合唱",
+      "count": "1 萬則貼文",
+      "link": "https://www.threads.com/search?q=LNG&serp_type=trends&trend_fbid=1478371250953557"
     }
   ]
 }
