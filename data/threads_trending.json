@@ -1,29 +1,47 @@
 {
-  "updated_at": "2026-12-31T16:05:14.095743+08:00",
+  "updated_at": "2026-12-31T17:05:12.430690+08:00",
   "topics": [
-    {
-      "title": "路易莎用AI生成宣傳海報",
-      "description": "連鎖咖啡品牌路易莎使用AI生成新餐點宣傳海報，傳出全面改以AI產出行銷圖",
-      "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B7%AF%E6%98%93%E8%8E%8E&serp_type=trends&trend_fbid=1848912706314699"
-    },
     {
       "title": "實況主茶茶直播疑自殘驚動警消",
       "description": "Twitch實況主茶茶開直播時房內留血跡疑自殘，警消與社工獲報介入",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8C%B6%E8%8C%B6&serp_type=trends&trend_fbid=2956512138053317"
+      "link": "https://www.threads.com/search?q=%E8%8C%B6%E8%8C%B6&serp_type=trends&trend_fbid=1710053254097950"
     },
     {
-      "title": "85度C草莓蛋糕混入麵線",
-      "description": "民眾將85度C草莓可可蛋糕攪碎加入大腸麵線，引來品牌官方小編現身回應",
+      "title": "草莓蛋糕加麵線引85度C回應",
+      "description": "民眾嘗試85度C草莓蛋糕加大腸麵線，吸引85度C與蝦皮官方小編留言互動",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=85%E5%BA%A6C%E8%8D%89%E8%8E%93%E8%9B%8B%E7%B3%95&serp_type=trends&trend_fbid=2276955682852187"
+    },
+    {
+      "title": "兩蔣遺體火化提案達標成案",
+      "description": "針對兩蔣遺體火化提案達標成案，國民黨團與蔣萬安均呼籲尊重家屬",
       "count": "2 千則貼文",
-      "link": "https://www.threads.com/search?q=85%E5%BA%A6C%E8%9B%8B%E7%B3%95&serp_type=trends&trend_fbid=1881131259665788"
+      "link": "https://www.threads.com/search?q=%E5%85%A9%E8%94%A3%E9%81%BA%E9%AB%94&serp_type=trends&trend_fbid=1184711450638786"
     },
     {
       "title": "沈伯洋推薦《區判》掀搶購潮",
       "description": "沈伯洋直播推薦《區判：品味與美學的知識漫畫》，通路迅速售罄且出版社宣布緊急加刷",
-      "count": "117 則貼文",
+      "count": "114 則貼文",
       "link": "https://www.threads.com/search?q=%E3%80%8A%E5%8D%80%E5%88%A4%EF%BC%9A%E5%93%81%E5%91%B3%E8%88%87%E7%BE%8E%E5%AD%B8%E7%9A%84%E7%9F%A5%E8%AD%98%E6%BC%AB%E7%95%AB%E3%80%8B&serp_type=trends&trend_fbid=3094629640897596"
+    },
+    {
+      "title": "陽台虐犬案飼主3萬元交保",
+      "description": "台南陽台虐犬案梁姓飼主涉違反動保法，法院裁定3萬元交保並限制住居",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%BD%E5%8F%B0%E8%B2%B4%E8%B3%93%E7%8A%AC&serp_type=trends&trend_fbid=1193784396470760"
+    },
+    {
+      "title": "薛仁雅發布2026年度總結",
+      "description": "韓國演員薛仁雅回顧過去一年生活片段與精選曲目，並置頂與合作導演的趣味互動",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%96%9B%E4%BB%81%E9%9B%85&serp_type=trends&trend_fbid=1870968127285174"
+    },
+    {
+      "title": "金容仙台南搭海盜船尖叫被認出",
+      "description": "MAMAMOO金容仙至台南準備跨年，逛夜市搭海盜船尖叫被粉絲認出獲封南部大聲公",
+      "count": "439 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%87%91%E5%AE%B9%E4%BB%99&serp_type=trends&trend_fbid=1483922320462347"
     },
     {
       "title": "50嵐北區門市調漲飲品價格",
@@ -32,10 +50,34 @@
       "link": "https://www.threads.com/search?q=50%E5%B5%90&serp_type=trends&trend_fbid=1534837908744041"
     },
     {
-      "title": "SUGA遭私生飯跟蹤傳戀愛謠言",
-      "description": "BTS成員SUGA遭私生飯跟蹤傳出戀情，粉絲出面澄清駁斥謠言",
+      "title": "全台跨年晚會卡司陣容登場",
+      "description": "台北場由A-Lin與盧廣仲等人開唱，各縣市歌手接力演出陪伴民眾迎接2027年",
+      "count": "3 千則貼文",
+      "link": "https://www.threads.com/search?q=%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83&serp_type=trends&trend_fbid=2498076020601495"
+    },
+    {
+      "title": "新北跨河煙火淡水登場",
+      "description": "新北跨河煙火於淡水金色水岸登場，周邊實施交管並吸引民眾提前卡位",
+      "count": "193 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%B0%E5%8C%97%E8%B7%A8%E6%B2%B3%E7%85%99%E7%81%AB&serp_type=trends&trend_fbid=2183784948902614"
+    },
+    {
+      "title": "台中推跨年即時交通網站",
+      "description": "台中市府建置專屬網站，整合水湳跨年晚會周邊路況影像、接駁車及停車位資訊",
       "count": "9 千則貼文",
-      "link": "https://www.threads.com/search?q=SUGA&serp_type=trends&trend_fbid=1884835662842009"
+      "link": "https://www.threads.com/search?q=%E5%8F%B0%E4%B8%AD%E8%B7%A8%E5%B9%B4&serp_type=trends&trend_fbid=2743839429385900"
+    },
+    {
+      "title": "《檢察官的提案》確定製作第二季",
+      "description": "製作公司Studio OAK宣布韓劇《檢察官的提案》確定製作第二季，將以全新故事回歸",
+      "count": "162 則貼文",
+      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%AA%A2%E5%AF%9F%E5%AE%98%E7%9A%84%E6%8F%90%E6%A1%88%E3%80%8B&serp_type=trends&trend_fbid=1651303109621259"
+    },
+    {
+      "title": "國道五號跨年午後湧現車潮",
+      "description": "跨年日國道五號往宜蘭南下方向午後湧現出遊車潮，雪山隧道前出現壅塞回堵",
+      "count": "70 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%9C%8B%E9%81%93%E4%BA%94%E8%99%9F&serp_type=trends&trend_fbid=2245361772748150"
     },
     {
       "title": "林宜瑾未關麥私談官司曝光",
@@ -44,52 +86,10 @@
       "link": "https://www.threads.com/search?q=%E6%9E%97%E5%AE%9C%E7%91%BE&serp_type=trends&trend_fbid=1498940951722999"
     },
     {
-      "title": "民進黨徵召曾錦源參選立委",
-      "description": "民進黨宣布徵召執業律師曾錦源，角逐2027年3月的嘉義市立委補選",
-      "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%9B%BE%E9%8C%A6%E6%BA%90&serp_type=trends&trend_fbid=1811865743241223"
-    },
-    {
-      "title": "民眾登觀音山卡位跨年煙火",
-      "description": "許多民眾登新北觀音山賞景並卡位淡水跨河煙火，但現場低雲恐影響視野",
-      "count": "455 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%A7%80%E9%9F%B3%E5%B1%B1&serp_type=trends&trend_fbid=1173381205406353"
-    },
-    {
-      "title": "金容仙台南搭海盜船尖叫被認出",
-      "description": "MAMAMOO金容仙至台南準備跨年，逛夜市搭海盜船尖叫被粉絲認出獲封南部大聲公",
-      "count": "401 則貼文",
-      "link": "https://www.threads.com/search?q=%E9%87%91%E5%AE%B9%E4%BB%99&serp_type=trends&trend_fbid=1483922320462347"
-    },
-    {
       "title": "民進黨徵召劉方慈補選立委",
       "description": "主播劉方慈獲民進黨徵召出戰台中第七選區立委補選，賴清德與何欣純現身力挺",
       "count": "8 千則貼文",
       "link": "https://www.threads.com/search?q=%E5%8A%89%E6%96%B9%E6%85%88&serp_type=trends&trend_fbid=1198890686017211"
-    },
-    {
-      "title": "Gucci高層為失言公開致歉",
-      "description": "開雲集團與Gucci執行長內部會議發言外流，兩人針對不當言論公開致歉",
-      "count": "7 千則貼文",
-      "link": "https://www.threads.com/search?q=Gucci&serp_type=trends&trend_fbid=1899090404602872"
-    },
-    {
-      "title": "全台跨年晚會卡司陣容登場",
-      "description": "台北場由A-Lin與盧廣仲等人開唱，各縣市歌手接力演出陪伴民眾迎接2027年",
-      "count": "3 千則貼文",
-      "link": "https://www.threads.com/search?q=%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83&serp_type=trends&trend_fbid=2498076020601495"
-    },
-    {
-      "title": "《檢察官的提案》確定製作第二季",
-      "description": "製作公司Studio OAK宣布韓劇《檢察官的提案》確定製作第二季，將以全新故事回歸",
-      "count": "151 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E6%AA%A2%E5%AF%9F%E5%AE%98%E7%9A%84%E6%8F%90%E6%A1%88%E3%80%8B&serp_type=trends&trend_fbid=1651303109621259"
-    },
-    {
-      "title": "戀愛期末考推出免費補考",
-      "description": "因多數受測者不及格，線上測驗戀愛期末考在年末推出全新題目的免費補考版本",
-      "count": "326 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%88%80%E6%84%9B%E6%9C%9F%E6%9C%AB%E8%80%83&serp_type=trends&trend_fbid=29676760878651525"
     }
   ]
 }
