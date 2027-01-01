@@ -1,11 +1,23 @@
 {
-  "updated_at": "2027-01-01T17:05:14.307703+08:00",
+  "updated_at": "2027-01-01T18:05:14.380329+08:00",
   "topics": [
     {
       "title": "2027年文化幣開放領取",
-      "description": "13至22歲青年可透過APP領取最高2400點文化幣，用於藝文消費",
+      "description": "13至22歲青年可透過專屬App領取文化幣，指定偏遠地區最高可獲2,400點",
       "count": "1 萬則貼文",
-      "link": "https://www.threads.com/search?q=%E6%96%87%E5%8C%96%E5%B9%A3&serp_type=trends&trend_fbid=1499000965675623"
+      "link": "https://www.threads.com/search?q=%E6%96%87%E5%8C%96%E5%B9%A3&serp_type=trends&trend_fbid=1035075469559136"
+    },
+    {
+      "title": "MyData逾45萬戶個資外洩",
+      "description": "數位發展部開放民眾查詢受影響狀況，個資外洩者可免費換發身分證字號",
+      "count": "391 則貼文",
+      "link": "https://www.threads.com/search?q=MyData%E5%B9%B3%E5%8F%B0&serp_type=trends&trend_fbid=1483648643942336"
+    },
+    {
+      "title": "誠品推草莓主題會員書籤",
+      "description": "誠品書店2027年月讀一冊推出復古草莓書籤，元旦吸引讀者購書領取",
+      "count": "168 則貼文",
+      "link": "https://www.threads.com/search?q=%E8%AA%A0%E5%93%81%E6%9B%B8%E7%B1%A4&serp_type=trends&trend_fbid=1525015756389454"
     },
     {
       "title": "Dispatch尚未公布元旦情侶",
@@ -14,46 +26,40 @@
       "link": "https://www.threads.com/search?q=Dispatch&serp_type=trends&trend_fbid=1546793427514835"
     },
     {
+      "title": "台中新社香菇寮元旦發生火災",
+      "description": "台中新社一處香菇寮於元旦下午起火並竄出大量濃煙，消防人員已到場灌救",
+      "count": "45 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%96%B0%E7%A4%BE%E7%81%AB%E7%81%BD&serp_type=trends&trend_fbid=31207545218846378"
+    },
+    {
       "title": "李珠珢出席信義房屋尾牙演出",
       "description": "韓籍啦啦隊員李珠珢受邀出席信義房屋尾牙活動，於新年首日登台亮相演出",
-      "count": "725 則貼文",
+      "count": "750 則貼文",
       "link": "https://www.threads.com/search?q=%E6%9D%8E%E7%8F%A0%E7%8F%A2&serp_type=trends&trend_fbid=1744893500595260"
     },
     {
-      "title": "台中新社香菇寮元旦發生火災",
-      "description": "台中新社一處香菇寮於元旦下午起火並竄出大量濃煙，消防人員已到場灌救",
-      "count": "44 則貼文",
-      "link": "https://www.threads.com/search?q=%E6%96%B0%E7%A4%BE%E7%81%AB%E7%81%BD&serp_type=trends&trend_fbid=1750698556694424"
+      "title": "陳水扁談兩蔣遷葬五指山往事",
+      "description": "前總統陳水扁說明當年蔣家家屬已同意兩蔣移靈五指山，後因蔣孝嚴反對而告吹",
+      "count": "912 則貼文",
+      "link": "https://www.threads.com/search?q=%E9%99%B3%E6%B0%B4%E6%89%81&serp_type=trends&trend_fbid=1202358582158426"
     },
     {
-      "title": "傳說對決推出三麗鷗聯動造型",
-      "description": "《傳說對決》開放抽取「堇 雲端樂園」造型，玩家花費數千至上萬點券",
+      "title": "傳說對決推三麗鷗聯動造型",
+      "description": "《傳說對決》推出三麗鷗聯動限定造型「堇 雲端樂園」，並正式開放抽獎活動",
       "count": "1 千則貼文",
-      "link": "https://www.threads.com/search?q=%E5%82%B3%E8%AA%AA%E5%B0%8D%E6%B1%BA&serp_type=trends&trend_fbid=1209771078197271"
+      "link": "https://www.threads.com/search?q=%E5%82%B3%E8%AA%AA%E5%B0%8D%E6%B1%BA&serp_type=trends&trend_fbid=29625631297106883"
     },
     {
-      "title": "畢書盡高雄跨年合體閻奕格",
-      "description": "畢書盡登上高雄夢時代跨年晚會開唱，並與閻奕格同台對唱經典影視組曲",
-      "count": "362 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%95%A2%E6%9B%B8%E7%9B%A1&serp_type=trends&trend_fbid=1888192815558941"
+      "title": "漢神洲際辦跨年無人機秀",
+      "description": "台中漢神洲際出動400架無人機展現城市意象圖案，點亮夜空迎接新年",
+      "count": "856 則貼文",
+      "link": "https://www.threads.com/search?q=%E6%BC%A2%E7%A5%9E%E6%B4%B2%E9%9A%9B&serp_type=trends&trend_fbid=1741538594255400"
     },
     {
-      "title": "《辛亥隧道》舉辦跨年搶先場",
-      "description": "恐怖電影《辛亥隧道》舉行搶先場，主演李多慧演技獲觀眾好評",
-      "count": "235 則貼文",
-      "link": "https://www.threads.com/search?q=%E3%80%8A%E8%BE%9B%E4%BA%A5%E9%9A%A7%E9%81%93%E3%80%8B&serp_type=trends&trend_fbid=1188706630445964"
-    },
-    {
-      "title": "Kesho刷具降價掀門市搶購潮",
-      "description": "美妝品牌Kesho刷具祭出銅板特惠價，吸引民眾赴寶雅等通路掃貨造成售罄",
-      "count": "442 則貼文",
-      "link": "https://www.threads.com/search?q=Kesho&serp_type=trends&trend_fbid=3891133457691274"
-    },
-    {
-      "title": "兩蔣移靈未果陵寢年耗六千萬",
-      "description": "兩蔣移靈五指山過去因國葬主持問題告吹，陵寢至今每年需耗費近6000萬元公帑管理",
-      "count": "499 則貼文",
-      "link": "https://www.threads.com/search?q=%E5%85%A9%E8%94%A3%E7%A7%BB%E9%9D%88&serp_type=trends&trend_fbid=2537156910021114"
+      "title": "前兄弟投手徐基麟發文認錯",
+      "description": "前中信兄弟投手徐基麟於元旦發文坦承做錯事，並表示所有事情該浮上檯面了",
+      "count": "138 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%BE%90%E5%9F%BA%E9%BA%9F&serp_type=trends&trend_fbid=29546187098377409"
     },
     {
       "title": "川普簽署法案加速對台軍售",
@@ -62,34 +68,28 @@
       "link": "https://www.threads.com/search?q=%E5%B7%9D%E6%99%AE&serp_type=trends&trend_fbid=2303279087138381"
     },
     {
-      "title": "台中花烏鴉二手市集登場",
-      "description": "花烏鴉二手市集於元旦連假在台中西屯登場，現場集結約40攤選品與美食",
-      "count": "27 則貼文",
-      "link": "https://www.threads.com/search?q=%E8%8A%B1%E7%83%8F%E9%B4%89%E4%BA%8C%E6%89%8B%E5%B8%82%E9%9B%86&serp_type=trends&trend_fbid=1185833380979130"
+      "title": "星宇A330neo首降松機驗測",
+      "description": "星宇航空新交機A330neo元旦自法飛抵台灣，首降松山機場完成驗測後轉往桃園機場",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=%E6%98%9F%E5%AE%87%E8%88%AA%E7%A9%BA&serp_type=trends&trend_fbid=30168913896125699"
     },
     {
-      "title": "淡水跨年施放跨河煙火",
-      "description": "新北淡水金色水岸施放逾2公里煙火秀，長達13分14秒吸引大批民眾",
-      "count": "5 千則貼文",
-      "link": "https://www.threads.com/search?q=%E6%B7%A1%E6%B0%B4%E8%B7%A8%E5%B9%B4%E7%85%99%E7%81%AB&serp_type=trends&trend_fbid=2170007696983996"
+      "title": "李聖傑登屏東跨年晚會獻唱",
+      "description": "屏東跨年晚會登場，李聖傑與高爾宣等歌手輪番演出，陪伴樂迷齊聚倒數迎新年",
+      "count": "107 則貼文",
+      "link": "https://www.threads.com/search?q=%E5%B1%8F%E6%9D%B1%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83&serp_type=trends&trend_fbid=1500626404843911"
     },
     {
-      "title": "科博館元旦開放免費入館",
-      "description": "國立自然科學博物館迎41週年館慶，元旦當天本館展示場與所屬三大園區開放免費參觀",
-      "count": "423 則貼文",
-      "link": "https://www.threads.com/search?q=%E7%A7%91%E5%8D%9A%E9%A4%A8&serp_type=trends&trend_fbid=1952980469194085"
+      "title": "德國駭客接管偷拍網站",
+      "description": "德國駭客Martha Root接管偷拍犯罪網站，刪除檔案並將證據移交警方",
+      "count": "1 千則貼文",
+      "link": "https://www.threads.com/search?q=Martha%20Root&serp_type=trends&trend_fbid=2746494212450588"
     },
     {
       "title": "溫流登花蓮跨年演唱會開唱",
       "description": "SHINee隊長溫流受邀登台花蓮跨年演唱會，吸引眾多歌迷現場應援迎接新年",
       "count": "1 千則貼文",
       "link": "https://www.threads.com/search?q=%E6%BA%AB%E6%B5%81&serp_type=trends&trend_fbid=1541264231400908"
-    },
-    {
-      "title": "RIMO推出新年作品聯動影片",
-      "description": "創作者RIMO結合旗下《侵蝕》與《No Way Out》，推出角色跨世界互動的新年特別影片",
-      "count": "319 則貼文",
-      "link": "https://www.threads.com/search?q=RIMO&serp_type=trends&trend_fbid=1196611346065652"
     }
   ]
 }
